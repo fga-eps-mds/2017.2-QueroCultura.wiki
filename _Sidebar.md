@@ -1,4 +1,5 @@
-## **GPP**
+## Release 1
+### **GPP**
 * [Plano de Gerenciamento das Partes Interessadas](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/wiki/Plano-de-Gerenciamento-das-Partes-Interessadas)
 * [Plano de Gerenciamento de Aquisições ](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/wiki/Plano-de-Gerenciamento-de-Aquisi%C3%A7%C3%B5es)
 * [Plano de Gerenciamento de Comunicação](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o)
