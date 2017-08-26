@@ -1,6 +1,8 @@
-## Welcome to the 2017.2-Grupo7 wiki!
+## Sobre o Mapas Culturais do Ministério da Cultura
 
-## Equipe de Projeto
+## Sobre o Projeto Indicadores Culturais
+
+## Sobre a Equipe de Projeto
 
 Membro|Email|Github
 ----------------------- |--------------------| ---------------------
