@@ -1,6 +1,6 @@
 ## **Sobre**
 * [Visão Geral](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/wiki)
-* [Lincença]()
+* [Lincença](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/blob/master/LICENSE)
 * [Contatos](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/wiki/Contatos)
 
 ## **Gerência de Projeto**
