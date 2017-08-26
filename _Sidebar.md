@@ -14,3 +14,4 @@
 * [Termo de Abertura](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/wiki/Termo-de-Abertura-do-Projeto)
 
 ### **MDS**
+* [Documento de Visão](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/wiki/Documento-de-Vis%C3%A3o)
