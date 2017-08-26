@@ -1,3 +1,8 @@
+## **Sobre**
+* [Visão Geral](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/wiki)
+* [Lincença]()
+* [Contatos]()
+
 ## **Gerência de Projeto**
 
 * [Termo de Abertura](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/wiki/Termo-de-Abertura-do-Projeto)
