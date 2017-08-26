@@ -1,0 +1,1 @@
+## Documento de especificações de casos de uso
