@@ -15,3 +15,4 @@
 
 ### **MDS**
 * [Documento de Visão](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/wiki/Documento-de-Vis%C3%A3o)
+* [Especificação de Caso de Teste](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-teste)
