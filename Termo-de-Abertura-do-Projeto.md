@@ -9,7 +9,15 @@
 <p align="justify">Este projeto tem como propósito facilitar e incentivar todo e qualquer cidadão que deseja conhecer quais são os investimentos em projetos culturais por meio da Lei Rouanet, bem como as empresas que incentivam estes tipos de projetos. Tendo em vista o grande montante de dinheiro envolvido em tais projetos, que poderia estar indo para o tesouro nacional, é de extrema ajuda que os cidadãos brasileiros fiscalizem estes investimentos, tanto para desencorajar qualquer tipo de corrupção praticada por empresas privadas e agentes de cultura, como cobrar os responsáveis pela aprovação destes projetos culturais.</p>
 
 # **4. Restrições do projeto**
-As restrições do QueroCultura são:
+<p align="justify">As restrições do QueroCultura são:</p>
 * A aplicação esta restrita a utilizar os dados fornecidos pela API Salic do Ministério da Cultura
 * O projeto está restrito ao tempo da disciplina GPP/MDS (07/08/2017 a 14/12/2017)
 * O projeto está restrito a carga de 10 horas de trabalho semanais por membro
+
+# **5. Riscos do projeto**
+<p align="justify">Os principais riscos associados a este projeto são:</p>
+
+# **6. Custos do projeto**
+## **6.1. Recursos humanos**
+<p align="justify">De acordo com o Relatório de Gestão da UnB do ano de 2016, o custo anual de um estudante de engenharia de software é de **R$ 26.040,00**. Dessa forma, levando em consideração que um aluno do mesmo curso pega em média 48 créditos por ano e estimando que cada crédito corresponda a 15 horas de aula, estima-se que o custo por hora de um aluno de Engenharia de Software da UnB seja de aproximadamente **R$ 36,20**. Sabendo-se que a equipe possui 12 membros e que cada membro trabalhará 10 horas por dia, durante aproximadamente 4 meses, o custo total estimado para recursos humanos é de **R$ 69.504,00**
+</p>
