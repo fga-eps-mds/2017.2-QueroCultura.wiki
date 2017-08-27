@@ -1,10 +1,10 @@
 # **Sumário**
 1. [Introdução](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Termo-de-Abertura-do-Projeto/_edit#1-introdu%C3%A7%C3%A3o)
-2. [Descrição do projeto](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Termo-de-Abertura-do-Projeto/_edit#2-descri%C3%A7%C3%A3o-do-projeto)
-3. [Propósito e justificativa](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Termo-de-Abertura-do-Projeto/_edit#3-pr%C3%B3posito-e-justificativa)
-4. [Restrições de projeto](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Termo-de-Abertura-do-Projeto/_edit#4-restri%C3%A7%C3%B5es-do-projeto)
-5. [Riscos do projeto](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Termo-de-Abertura-do-Projeto/_edit#5-riscos-do-projeto)
-6. [Custos do projeto](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Termo-de-Abertura-do-Projeto/_edit#6-custos-do-projeto)
+2. [Descrição do projeto](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Termo-de-Abertura-do-Projeto#2-descri%C3%A7%C3%A3o-do-projeto)
+3. [Propósito e justificativa](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Termo-de-Abertura-do-Projeto#3-pr%C3%B3posito-e-justificativa)
+4. [Restrições de projeto](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Termo-de-Abertura-do-Projeto#4-restri%C3%A7%C3%B5es-do-projeto)
+5. [Riscos do projeto](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Termo-de-Abertura-do-Projeto#5-riscos-do-projeto)
+6. [Custos do projeto](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Termo-de-Abertura-do-Projeto#6-custos-do-projeto)
 # 1. Introdução 
 <p align="justify"> O presente documento tem a finalidade de formalizar o início do projeto QueroCultura, bem como apresentar uma breve descrição do projeto, seus riscos, custos e o estudo de viabilidade realizado pela equipe.</p>
 
