@@ -6,6 +6,6 @@ O aplicativo web tem por principal função aproximar os usuários aos eventos e
 
 
 |Necessidade| Problema | Solução atual | Solução proposta|
-|:-----:|:--------:|
+|:---------:|:--------:|:-------------:|:---------------:|
 |O usuário tem a necessidade de verificar de forma clara e objetiva os eventos disponíveis na região desejada|A dificuldade de saber os locais e eventos disponíveis para o entretenimento|
 |O usuário cadastrante tem a necessidade de apresentar os eventos para uma quantidade considerável com um baixo custo | Apresentar á uma quantidade considerável de pessoas, eventos disponíveis na região.
