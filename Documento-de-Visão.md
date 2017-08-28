@@ -56,3 +56,7 @@ Cidadão|Cidadão Brasileiro|Realizar consulta de informações sobre cultura.
 |:---------:|:--------:|:-------------:|:---------------:|
 |O usuário tem a necessidade de verificar de forma clara e objetiva os eventos disponíveis na região desejada|A dificuldade de saber os locais e eventos disponíveis para o entretenimento|
 |O usuário cadastrante tem a necessidade de apresentar os eventos para uma quantidade considerável com um baixo custo | Apresentar á uma quantidade considerável de pessoas, eventos disponíveis na região.
+
+### 2.3 Ambiente do usuário
+
+        O ambiente será uma plataforma web responsiva com o objetivo de consultar dados, sendo acessível em qualquer aparelho eletrônico com acesso a internet e a um navegador web. 
