@@ -2,11 +2,11 @@
 -------------------------
 Data|Versão|Descrição|Autor(es)
 ---- |----------------------- |--------------------|-----------
-26/08/2017|1|Abertura do documento| Caio Oliveira de Moraes,	Cleber José de Castro Júnior, Iago Neres Oliveira, Igor Guimarães Veludo,	Lucas Pereira de Andrade Macêdo,	Lucas Siqueira Rodrigues, Matheus Rodrigues do Nascimento.
+26/08/2017|1|Abertura do documento| Caio Oliveira de Moraes,	Cleber José de Castro Júnior, Iago Neres Oliveira, Igor Guimarães Veludo,	Lucas Pereira de Andrade Macêdo,	Lucas Siqueira Rodrigues, Matheus Rodrigues do Nascimento
 27/08/2017|1.1|Adição de Principais necessidades do usuário, Descrição do usuário|Matheus Rodrigues do Nascimento, Lucas pereira de Andrade Macêdo
 27/08/2017|1.2|Adição da Introdução|Iago Neres Oliveira
 28/08/2017|1.3|Adição de objetivos, Usuário, Ambiente do usuário, Envolvios |Caio Oliveira, Lucas Siqueira Rodrigues
-
+28/08/2017|1.4|Adição da Visão geral do produto |Lucas Pereira de Andrade Macêdo, Matheus Rodrigues do Nascimento
 
 ## 1. Introdução
 ---------------------------
@@ -85,3 +85,7 @@ Cidadão|Cidadão Brasileiro|Realizar consulta de informações sobre cultura.
 | Pablo Diego Silva da Silva | Membro da equipe de gerenciamento |Gerir o projeto, planejando e administrando o andamento a fim de garantir que o produto final seja conforme especificado. 
 | Rodrigo Oliveira Campos | Membro da equipe de gerenciamento |Gerir o projeto, planejando e administrando o andamento a fim de garantir que o produto final seja conforme especificado. 
 
+##4. Visão geral do produto
+-------------------------------------
+
+A principal funcionalidade da aplicação é a partir de dados brutos gerar indicadores culturais que possam auxiliar o Ministério da Cultura e a população em geral a direcionar esforços a áreas da cultura que estejam recebendo pouco incentivo ou até mesmo considerar como exemplo áreas que estejam obtendo exito para que a partir desse exito se possa de certa forma desenvolver as demais áreas.
