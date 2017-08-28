@@ -7,6 +7,7 @@ Data|Versão|Descrição|Autor(es)
 27/08/2017|1.2|Adição da Introdução|Iago Neres Oliveira
 28/08/2017|1.3|Adição de objetivos, Usuário, Ambiente do usuário, Envolvios |Caio Oliveira, Lucas Siqueira Rodrigues
 28/08/2017|1.4|Adição da Visão geral do produto |Lucas Pereira de Andrade Macêdo, Matheus Rodrigues do Nascimento
+28/08/2017|1.5|Adição da Declaração de posição do produto |Lucas Pereira de Andrade Macêdo, Matheus Rodrigues do Nascimento
 
 ## 1. Introdução
 ---------------------------
@@ -89,3 +90,16 @@ Cidadão|Cidadão Brasileiro|Realizar consulta de informações sobre cultura.
 -------------------------------------
 
 A principal funcionalidade da aplicação é a partir de dados brutos gerar indicadores culturais que possam auxiliar o Ministério da Cultura e a população em geral a direcionar esforços a áreas da cultura que estejam recebendo pouco incentivo ou até mesmo considerar como exemplo áreas que estejam obtendo exito para que a partir desse exito se possa de certa forma desenvolver as demais áreas.
+
+### 4.2. Declaração de posição do produto
+
+A tabela abaixo mostra a posição do produto:
+
+| Posição | Descrição
+| --------------- | -------------------------------
+| Para | Ministério da Cultura e população em geral
+| Que | Deseja obter indicadores a partir dos dados brutos do Ministério da Cultura
+| O | QueroCultura
+| Que | Gera informações a partir de fatos comprovados pela analise dos dados do Ministério da Cultura
+| Ao contrário | De outras aplicações (Versalic e Mapas Culturais) que apresentam dados brutos
+| Nosso produto | Entrega dados processados permitindo que o Ministério da Cultura e a população em geral possa propor soluções para áreas da cultura que estejam defasadas ou aplicar em outras vertentes da cultura iniciativas que foram benéficas para um determinado ramo.
