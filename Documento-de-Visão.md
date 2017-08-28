@@ -1,3 +1,12 @@
+## Histórico de Revisão
+-------------------------
+Data|Versão|Descrição|Autor(es)
+---- |----------------------- |--------------------|-----------
+26/08/2017|1|Abertura do documento| Caio Oliveira de Moraes,	Cleber José de Castro Júnior, Iago Neres Oliveira, Igor Guimarães Veludo,	Lucas Pereira de Andrade Macêdo,	Lucas Siqueira Rodrigues, Matheus Rodrigues do Nascimento.
+27/08/2017|1.1| Principais necessidades do usuário, Descrição do usuário|Matheus Rodrigues do Nascimento, Lucas pereira de Andrade Macêdo
+27/08/2017|1.2|Introdução|Iago Neres Oliveira
+
+
 ## 1. Introdução
 ---------------------------
 O documento de visão é o responsável por demonstrar a visão geral, as características e os objetivos do produto a ser produzido. Este documento também fornece uma visão unificada das expectativas do cliente em relação ao software, e ajuda a reduzir riscos.
