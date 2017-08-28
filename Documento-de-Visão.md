@@ -85,7 +85,7 @@ Cidadão|Cidadão Brasileiro|Realizar consulta de informações sobre cultura.
 | Pablo Diego Silva da Silva | Membro da equipe de gerenciamento |Gerir o projeto, planejando e administrando o andamento a fim de garantir que o produto final seja conforme especificado. 
 | Rodrigo Oliveira Campos | Membro da equipe de gerenciamento |Gerir o projeto, planejando e administrando o andamento a fim de garantir que o produto final seja conforme especificado. 
 
-##4. Visão geral do produto
+## 4. Visão geral do produto
 -------------------------------------
 
 A principal funcionalidade da aplicação é a partir de dados brutos gerar indicadores culturais que possam auxiliar o Ministério da Cultura e a população em geral a direcionar esforços a áreas da cultura que estejam recebendo pouco incentivo ou até mesmo considerar como exemplo áreas que estejam obtendo exito para que a partir desse exito se possa de certa forma desenvolver as demais áreas.
