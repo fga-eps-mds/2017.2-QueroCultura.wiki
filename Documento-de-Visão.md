@@ -59,4 +59,4 @@ Cidadão|Cidadão Brasileiro|Realizar consulta de informações sobre cultura.
 
 ### 2.3 Ambiente do usuário
 
-        O ambiente será uma plataforma web responsiva com o objetivo de consultar dados, sendo acessível em qualquer aparelho eletrônico com acesso a internet e a um navegador web. 
+   O ambiente será uma plataforma web responsiva com o objetivo de consultar dados, sendo acessível em qualquer aparelho eletrônico com acesso a internet e a um navegador web. 
