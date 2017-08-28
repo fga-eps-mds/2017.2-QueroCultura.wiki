@@ -6,8 +6,7 @@ Data|Versão|Descrição|Autor(es)
 27/08/2017|1.1|Adição de Principais necessidades do usuário, Descrição do usuário|Matheus Rodrigues do Nascimento, Lucas pereira de Andrade Macêdo
 27/08/2017|1.2|Adição da Introdução|Iago Neres Oliveira
 28/08/2017|1.3|Adição de objetivos, Usuário, Ambiente do usuário, Envolvios |Caio Oliveira, Lucas Siqueira Rodrigues
-28/08/2017|1.4|Adição da Visão geral do produto |Lucas Pereira de Andrade Macêdo, Matheus Rodrigues do Nascimento
-28/08/2017|1.5|Adição da Declaração de posição do produto |Lucas Pereira de Andrade Macêdo, Matheus Rodrigues do Nascimento
+28/08/2017|1.4|Adição da Visão geral do produto, Declaração de posição do produto |Lucas Pereira de Andrade Macêdo, Matheus Rodrigues do Nascimento
 
 ## 1. Introdução
 ---------------------------
