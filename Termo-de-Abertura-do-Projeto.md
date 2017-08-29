@@ -40,7 +40,25 @@ Sendo assim, o custo total com equipamentos e serviços durante o período de de
 1200 * 4 + 62,15 * 4 + 27.600 + 59,75 + 289,99 = R$ 33.518,34
 
 ## 6.3. Custo Total
-Somando os custos de recursos humanos e os custos de equipamentos e serviços temos:
+<p align="justify">Os custos de pessoas e de equipamentos/serviços somados resultaram em: </p>
+
 | Serviços/Produtos 	| Pessoas   	| Total      	|
 |-------------------	|-----------	|------------	|
 | R$ 33.518,34         	| R$ 69.504,00 	| R$ 103.022,34 |
+
+# 7. Partes interessadas
+## 7.1. Cliente
+Ministério da Cultura
+## 7.2 Equipe de Gestão
+Alunos da disciplina de Gestão de Portifólios e Projetos de Software (GPP) que tem a responsabilidade de planejar, monitorar e controlar o projeto, tomando decisões que norteiem a equipe.
+
+| Nome 	| E-mail   | GitHub |    
+|-------|----------|--------|
+|  Hugo neves de Carvalho  | hugonvsc@gmail.com | @hugonxc |
+|  Jeferson Alves Ferreira | jefersonalvesf2009@gmail.com | @Jefersonalves |
+|  Josué Nascimento | josuetk63@gmail.com | @josutk |
+|  Pablo Diego Silva da Silva | pablodiegoss@hotmail.com | @pablodiegoss |
+|  Rodrigo Oliveira Campos | rodrigo.redcode@gmail.com | @rodrigocam |
+
+
+## 7.3 Equipe de Desenvolvimento
