@@ -41,4 +41,6 @@ Sendo assim, o custo total com equipamentos e serviços durante o período de de
 
 ## 6.3. Custo Total
 Somando os custos de recursos humanos e os custos de equipamentos e serviços temos:
-69.504,00 + 33.518,34 = R$ 103.022,34
+| Serviços/Produtos 	| Pessoas   	| Total      	|
+|-------------------	|-----------	|------------	|
+| R$ 33.518,34         	| R$ 69.504,00 	| R$ 103.022,34 |
