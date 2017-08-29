@@ -51,7 +51,7 @@ Sendo assim, o custo total com equipamentos e serviços durante o período de de
 # 7. Partes interessadas
 ## 7.1. Cliente
 Ministério da Cultura
-## 7.2 Equipe de Gestão
+## 7.2. Equipe de Gestão
 <p align="justify">Alunos da disciplina de Gestão de Portifólios e Projetos de Software (GPP) que tem a responsabilidade de planejar, monitorar e controlar o projeto, tomando decisões que norteiem a equipe.</p>
 
 | Nome 	| E-mail   | GitHub |    
@@ -63,7 +63,7 @@ Ministério da Cultura
 |  Rodrigo Oliveira Campos | rodrigo.redcode@gmail.com | [@rodrigocam](https://github.com/rodrigocam) |
 
 
-## 7.3 Equipe de Desenvolvimento
+## 7.3. Equipe de Desenvolvimento
 <p align="justify">Alunos da disciplina de Métodos de Desenvolvimento de Software (MDS), que tem como responsabilidade a elaboração e a construção do produto, de acordo com a metodologia RUP.</p>
 
 | Nome 	| E-mail   | GitHub |    
@@ -75,3 +75,10 @@ Ministério da Cultura
 |  Lucas Pereira de Andrade Macêdo|lpalucas.10@gmail.com|[@Lukassxp](https://github.com/Lukassxp)
 |  Lucas Siqueira Rodrigues|lucassiqzro@gmail.com|[@lucassiqz](https://github.com/lucassiqz)
 |  Matheus Rodrigues do Nascimento|matheus.1nascimento58@gmail.com|[@mrodrigues](https://github.com/mrodrigues)
+
+# 7.4. Docente
+<p align="justify">Professor responsável por ministrar as disciplinas de GPP e MDS e avaliar os alunos integrantes do projeto.</p>
+
+| Nome 	| GitHub |    
+|-------|--------|
+| Carla Rocha | [@rochaCarla](https://github.com/RochaCarla) | 
