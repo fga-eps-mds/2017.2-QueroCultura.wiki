@@ -39,11 +39,11 @@ Acesso em: 27 de agosto de 2017.
 Disponível em: < http://demoiselle.sourceforge.net/process/ds/1.2.3-BETA1/ProcessoDemoisellePlugin/workproducts/documentoVisao_DFFF024D.html >
 Acesso em: 27 de agosto de 2017.
 
-### 1.4. Visão Geral
+### 1.5. Visão Geral
 
 O documento possui a estrutura das características de forma minuciosa do projeto, ou seja, por quais motivos foi criado, quem atende, seus requisitos, os envolvidos e as funcionalidades do mesmo.  
 
-### 1.5 Visão geral da solução
+### 1.6. Visão geral da solução
 O QueroCultura é uma plataforma Web que processa dados brutos do banco de dados "O sistema deverá utilizar como fonte de dados o Versalic ou o Mapas Culturais" , com uma boa usabilidade e uma interface acessível ao usuário.
 
 ## 2. Descrição do usuário
@@ -65,7 +65,7 @@ Cidadão|Cidadão Brasileiro|Realizar consulta de informações sobre cultura.
 |O usuário tem a necessidade de verificar de forma clara e objetiva os eventos disponíveis na região desejada|A dificuldade de saber os locais e eventos disponíveis para o entretenimento|
 |O usuário cadastrante tem a necessidade de apresentar os eventos para uma quantidade considerável com um baixo custo | Apresentar á uma quantidade considerável de pessoas, eventos disponíveis na região.
 
-### 2.3 Ambiente do usuário
+### 2.3. Ambiente do usuário
 
    O ambiente será uma plataforma web responsiva com o objetivo de consultar dados, sendo acessível em qualquer aparelho eletrônico com acesso a internet e a um navegador web. 
 
