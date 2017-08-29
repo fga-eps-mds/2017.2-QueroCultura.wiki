@@ -37,7 +37,7 @@ Os equipamentos e serviços levados em consideração e seus respectivos custos 
 * Cafeteira - R$ 59,75
 * Microondas - R$ 289,99
 Sendo assim, o custo total com equipamentos e serviços durante o período de desenvolvimento do projeto (aproximadamente 4 meses) é de:
-1200 * 4 + 62,15 * 4 + 27.600 + 59,75 + 289,99 = R$ 33518,34
+1200 * 4 + 62,15 * 4 + 27.600 + 59,75 + 289,99 = R$ 33.518,34
 
 ## 6.3. Custo Total
 Somando os custos de recursos humanos e os custos de equipamentos e serviços temos:
