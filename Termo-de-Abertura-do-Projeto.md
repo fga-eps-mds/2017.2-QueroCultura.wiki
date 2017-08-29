@@ -5,6 +5,8 @@
 4. [Restrições de projeto](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Termo-de-Abertura-do-Projeto#4-restri%C3%A7%C3%B5es-do-projeto)
 5. [Riscos do projeto](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Termo-de-Abertura-do-Projeto#5-riscos-do-projeto)
 6. [Custos do projeto](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Termo-de-Abertura-do-Projeto#6-custos-do-projeto)
+7. [Partes interessadas](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Termo-de-Abertura-do-Projeto#7-partes-interessadas)
+
 # 1. Introdução 
 <p align="justify"> O presente documento tem a finalidade de formalizar o início do projeto QueroCultura, bem como apresentar uma breve descrição do projeto, seus riscos, custos e o estudo de viabilidade realizado pela equipe.</p>
 
