@@ -27,3 +27,18 @@ As restrições do QueroCultura são:
 ## 6.1. Recursos humanos
 <p align="justify">De acordo com o Relatório de Gestão da UnB do ano de 2016, o custo anual de um estudante de engenharia de software é de R$ 26.040,00. Dessa forma, levando em consideração que um aluno do mesmo curso pega em média 48 créditos por ano e estimando que cada crédito corresponda a 15 horas de aula, estima-se que o custo por hora de um aluno de Engenharia de Software da UnB seja de aproximadamente R$ 36,20. Sabendo-se que a equipe possui 12 membros e que cada membro trabalhará 10 horas por dia, durante aproximadamente 4 meses, o custo total estimado para recursos humanos é de R$ 69.504,00.
 </p>
+
+## 6.2. Equipamentos e Serviços
+Os equipamentos e serviços levados em consideração e seus respectivos custos foram:
+* Aluguel de espaço de trabalho no Gama (180m²) - R$ 1.200,00 por mês
+* Energia Elétrica - Tendo em vista uma estimativa de consumo de 159.37 kWh por mês e uma média de preço de R$ 0,39 por kWh, calcula-se um total de 159,37 * 0,39 ≃ R$ 62,15 por mês.
+* Internet (15Mb) - R$ 130,00 
+* Notebooks - Utilizando uma média de preço de R$ 2.300,00 para cada notebook e levando em conta que cada um dos 12 membros precisará do seu próprio notebook, calcula-se um total de 2.300 * 12 = R$ 27.600,00
+* Cafeteira - R$ 59,75
+* Microondas - R$ 289,99
+Sendo assim, o custo total com equipamentos e serviços durante o período de desenvolvimento do projeto (aproximadamente 4 meses) é de:
+1200 * 4 + 62,15 * 4 + 27.600 + 59,75 + 289,99 = R$ 33518,34
+
+## 6.3. Custo Total
+Somando os custos de recursos humanos e os custos de equipamentos e serviços temos:
+69.504,00 + 33518,34 = R$ 103022,34
