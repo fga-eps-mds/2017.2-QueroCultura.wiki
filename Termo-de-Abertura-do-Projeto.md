@@ -93,4 +93,4 @@ Release 02 (14/12/2017): Projeto completo com todo o escopo que foi definido e s
 </p>
 
 # 9. Referências do documento
-<p align = "justify"> Relatório de Gestão 2016, Universidade de Brasília. Disponível em <a href="http://www.dpo.unb.br/index.php?option=com_phocadownload&view=category&download=558:relatorio-2016&id=1:relatorio-de-gestao&Itemid=675"> http://www.dpo.unb.br/index.php?option=com_phocadownload&view=category&download=558:relatorio-2016&id=1:relatorio-de-gestao&Itemid=675</a>. Acesso em 21 de agosto de 2017 às 22:13.</p>
+><p align = "justify"> Relatório de Gestão 2016, Universidade de Brasília. Disponível em <a href="http://www.dpo.unb.br/index.php?option=com_phocadownload&view=category&download=558:relatorio-2016&id=1:relatorio-de-gestao&Itemid=675"> http://www.dpo.unb.br/index.php?option=com_phocadownload&view=category&download=558:relatorio-2016&id=1:relatorio-de-gestao&Itemid=675</a>. Acesso em 21 de agosto de 2017 às 22:13.</p>
