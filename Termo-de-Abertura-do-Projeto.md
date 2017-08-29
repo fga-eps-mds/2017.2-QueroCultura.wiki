@@ -50,7 +50,7 @@ Sendo assim, o custo total com equipamentos e serviços durante o período de de
 
 # 7. Partes interessadas
 ## 7.1. Cliente
-Ministério da Cultura
+O cliente deste projeto é o departamento de tecnologia da informação do Ministério da Cultura.
 ## 7.2. Equipe de Gestão
 <p align="justify">Alunos da disciplina de Gestão de Portifólios e Projetos de Software (GPP) que tem a responsabilidade de planejar, monitorar e controlar o projeto, tomando decisões que norteiem a equipe.</p>
 
