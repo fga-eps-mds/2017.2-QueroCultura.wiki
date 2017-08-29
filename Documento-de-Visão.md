@@ -109,3 +109,18 @@ A tabela abaixo mostra a posição do produto:
 | Que | Gera informações a partir de fatos comprovados pela analise dos dados do Ministério da Cultura
 | Ao contrário | De outras aplicações (Versalic e Mapas Culturais) que apresentam dados brutos
 | Nosso produto | Entrega dados processados permitindo que o Ministério da Cultura e a população em geral possa propor soluções para áreas da cultura que estejam defasadas ou aplicar em outras vertentes da cultura iniciativas que foram benéficas para um determinado ramo.
+
+## 5. Requisitos não funcionais
+--------------------------------
+Os requisitos não funcionais são relacionados a: Usabilidade, Desempenho, Suportabilidade, Confiabilidade, entre outros. São eles:
+
+> - O sistema deverá ser executado em quaisquer navegadores;
+> - O sistema deverá ser responsivo, ou seja, deverá se adaptar aos diferentes tamanhos de tela;
+> - O sistema deverá manter-se disponível para uso a qualquer hora do dia;
+> - O usuário deverá ter acesso a quaisquer dados de origem pública;
+> - O sistema deverá ser desenvolvido em Python Django;
+> - O sistema deverá manter-se disponível independentemente da quantidade de acessos simultâneos;
+> - As informações privadas do usuário deverão ser protegidas;
+> - O sistema deverá ter uma interface amigável a todos os usuários;
+> - O sistema deverá manusear os dados e enviar a informação o mais rápido possível ao usuário;
+> - O sistema deverá utilizar como fonte de dados o Versalic, ou o Mapas Culturais, ou os dois. 
