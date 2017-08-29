@@ -7,6 +7,7 @@ Data|Versão|Descrição|Autor(es)
 27/08/2017|1.2|Adição da Introdução|Iago Neres Oliveira
 28/08/2017|1.3|Adição de objetivos, Usuário, Ambiente do usuário, Envolvios |Caio Oliveira, Lucas Siqueira Rodrigues
 28/08/2017|1.4|Adição da Visão geral do produto, Declaração de posição do produto |Lucas Pereira de Andrade Macêdo, Matheus Rodrigues do Nascimento
+29/08/2017|1.5|Adição da Perspectiva do produto, Visão geral da solução, Requisitos não funcionais|Cleber José de Castro Júnior, Igor Guimarães Veludo
 
 ## 1. Introdução
 ---------------------------
@@ -42,6 +43,8 @@ Acesso em: 27 de agosto de 2017.
 
 O documento possui a estrutura das características de forma minuciosa do projeto, ou seja, por quais motivos foi criado, quem atende, seus requisitos, os envolvidos e as funcionalidades do mesmo.  
 
+### 1.5 Visão geral da solução
+O QueroCultura é uma plataforma Web que processa dados brutos do banco de dados "O sistema deverá utilizar como fonte de dados o Versalic ou o Mapas Culturais" , com uma boa usabilidade e uma interface acessível ao usuário.
 
 ## 2. Descrição do usuário
 ---------------------------
@@ -89,6 +92,10 @@ Cidadão|Cidadão Brasileiro|Realizar consulta de informações sobre cultura.
 -------------------------------------
 
 A principal funcionalidade da aplicação é a partir de dados brutos gerar indicadores culturais que possam auxiliar o Ministério da Cultura e a população em geral a direcionar esforços a áreas da cultura que estejam recebendo pouco incentivo ou até mesmo considerar como exemplo áreas que estejam obtendo exito para que a partir desse exito se possa de certa forma desenvolver as demais áreas.
+
+### 4.1 Perspectiva do produto
+
+O projeto QueroCultura tem como objetivo trazer ao cidadão brasileiro informações sobre eventos e espaços  culturais, assim, aumentando o interesse do mesmo na cultura.
 
 ### 4.2. Declaração de posição do produto
 
