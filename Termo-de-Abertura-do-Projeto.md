@@ -50,7 +50,7 @@ Sendo assim, o custo total com equipamentos e serviços durante o período de de
 ## 7.1. Cliente
 Ministério da Cultura
 ## 7.2 Equipe de Gestão
-Alunos da disciplina de Gestão de Portifólios e Projetos de Software (GPP) que tem a responsabilidade de planejar, monitorar e controlar o projeto, tomando decisões que norteiem a equipe.
+<p align="justify">Alunos da disciplina de Gestão de Portifólios e Projetos de Software (GPP) que tem a responsabilidade de planejar, monitorar e controlar o projeto, tomando decisões que norteiem a equipe.</p>
 
 | Nome 	| E-mail   | GitHub |    
 |-------|----------|--------|
@@ -62,3 +62,14 @@ Alunos da disciplina de Gestão de Portifólios e Projetos de Software (GPP) que
 
 
 ## 7.3 Equipe de Desenvolvimento
+<p align="justify">Alunos da disciplina de Métodos de Desenvolvimento de Software (MDS), que tem como responsabilidade a elaboração e a construção do produto, de acordo com a metodologia RUP.</p>
+
+| Nome 	| E-mail   | GitHub |    
+|-------|----------|--------|
+|  Caio Oliveira de Moraes|caiooliv97@gmail.com|[@caiooliv](https://github.com/caiooliv)
+|  Cleber José de Castro Júnior|cjj.castro3@gmail.com|[@cjjcastro](https://github.com/cjjcastro)
+|  Iago Neres Oliveira|iagoneres100@gmail.com|[@iagoneres100](https://github.com/iagoneres100)
+|  Igor Guimarães Veludo|igorgvdf@gmail.com|[@IgorVeludo](https://github.com/IgorVeludo)
+|  Lucas Pereira de Andrade Macêdo|lpalucas.10@gmail.com|[@Lukassxp](https://github.com/Lukassxp)
+|  Lucas Siqueira Rodrigues|lucassiqzro@gmail.com|[@lucassiqz](https://github.com/lucassiqz)
+|  Matheus Rodrigues do Nascimento|matheus.1nascimento58@gmail.com|[@mrodrigues](https://github.com/mrodrigues)
