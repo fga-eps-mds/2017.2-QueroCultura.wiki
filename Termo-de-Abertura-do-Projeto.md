@@ -54,11 +54,11 @@ Alunos da disciplina de Gestão de Portifólios e Projetos de Software (GPP) que
 
 | Nome 	| E-mail   | GitHub |    
 |-------|----------|--------|
-|  Hugo neves de Carvalho  | hugonvsc@gmail.com | @hugonxc |
-|  Jeferson Alves Ferreira | jefersonalvesf2009@gmail.com | @Jefersonalves |
-|  Josué Nascimento | josuetk63@gmail.com | @josutk |
-|  Pablo Diego Silva da Silva | pablodiegoss@hotmail.com | @pablodiegoss |
-|  Rodrigo Oliveira Campos | rodrigo.redcode@gmail.com | @rodrigocam |
+|  Hugo neves de Carvalho  | hugonvsc@gmail.com | [@hugonxc](https://github.com/hugonxc) |
+|  Jeferson Alves Ferreira | jefersonalvesf2009@gmail.com | [@Jefersonalves](https://github.com/Jefersonalves) |
+|  Josué Nascimento | josuetk63@gmail.com | [@josutk](https://github.com/josutk) |
+|  Pablo Diego Silva da Silva | pablodiegoss@hotmail.com | [@pablodiegoss](https://github.com/pablodiegoss)|
+|  Rodrigo Oliveira Campos | rodrigo.redcode@gmail.com | [@rodrigocam](https://github.com/rodrigocam) |
 
 
 ## 7.3 Equipe de Desenvolvimento
