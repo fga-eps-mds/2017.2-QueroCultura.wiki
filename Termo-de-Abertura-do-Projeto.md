@@ -14,6 +14,7 @@
     * 7.2 [Equipe de Gestão](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Termo-de-Abertura-do-Projeto#72-equipe-de-gestão)
     * 7.3 [Equipe de desenvolvimento](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Termo-de-Abertura-do-Projeto#73-equipe-de-desenvolvimento)
     * 7.4 [Docente](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Termo-de-Abertura-do-Projeto#74-docente)
+    * 7.5 [Usuários](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Termo-de-Abertura-do-Projeto#75-usuários)
 8. [Resumo do cronograma de marcos](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Termo-de-Abertura-do-Projeto#8-cronograma-)
 9. [Referências](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Termo-de-Abertura-do-Projeto#9-referencias)
 
