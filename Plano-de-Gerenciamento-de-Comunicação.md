@@ -21,15 +21,15 @@ particularidades das equipes com o intuito de disponibilizar informações efici
 | Slack| logoSlack |Comunicação entre interna da equipe de GPP com Mds|
 | Hangout| logoHangout |Utilizado para realização de reuniões onlines|
 |Google Drive|logoGoogleDrive|Utilizado para disponibilização e elaboração e de documentos|
-|Telegram|logoTelegram|Utilizado para comunicação rapida com o cliente|
+|Telegram|logoTelegram|Utilizado para comunicação rapida com Minc|
 
 ## 3 Comunicação interna
 
-A comunicação interna refere-se a comunicação direta entre os gestores e os desenvolvedores
+A comunicação interna refere-se a comunicação direta entre os gestores(GPP) e os desenvolvedores(MDS)
 
-## 3.1 Reuniões 
+###  3.1 Reuniões 
 
-As reuniões acontecem de duas formas presenciais e online
+As reuniões acontecerão de duas formas presenciais e online
 
 Reunião fixa:
 
@@ -40,5 +40,11 @@ A reunião presencial tem por caracteristica alinhamento das equipes quanto ao d
 
 ## 4 Comunicação externa
 
-É a comunicação realizada com o interessado do projeto mas que não esta diretamente
-envolvido no projeto
+É a comunicação realizada entre a equipe de GPP com o Minc, as informações a respeito da elaboração do projeto serão disponibilizados via os artefatos produvidos levando em conta o Rational Unified Process(RUP)
+
+|Documento|Objetivo|
+|:----:|:------:|
+|Termo de abertura do Projeto||
+|Documento de Visão||
+|Documento de Arquitetura||
+|Planos de Gerencimento||
