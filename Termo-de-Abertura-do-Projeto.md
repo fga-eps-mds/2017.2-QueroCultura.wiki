@@ -32,6 +32,8 @@ As restrições do QueroCultura são:
 * A aplicação esta restrita a utilizar os dados fornecidos pela API Salic do Ministério da Cultura
 * O projeto está restrito ao tempo da disciplina GPP/MDS (07/08/2017 a 14/12/2017)
 * O projeto está restrito a carga de 10 horas de trabalho semanais por membro
+* O projeto está restrito a utilização da plataforma de big data fornecida pela disciplina
+* O projeto está restrito a plataforma web
 
 # 5. Riscos do projeto
 <p align="justify">Os principais riscos associados a este projeto são:</p>
