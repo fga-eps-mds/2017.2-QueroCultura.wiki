@@ -6,6 +6,12 @@
 5. [Riscos do projeto](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Termo-de-Abertura-do-Projeto#5-riscos-do-projeto)
 6. [Custos do projeto](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Termo-de-Abertura-do-Projeto#6-custos-do-projeto)
 7. [Partes interessadas](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Termo-de-Abertura-do-Projeto#7-partes-interessadas)
+    * 7.1 [Cliente](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Termo-de-Abertura-do-Projeto#7.1-cliente)
+    * 7.2 [Equipe de Gestão](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Termo-de-Abertura-do-Projeto#7.2-gestão)
+    * 7.3 [Equipe de desenvolvimento](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Termo-de-Abertura-do-Projeto#7.3-desenvolvimento)
+    * 7.4 [Docente](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Termo-de-Abertura-do-Projeto#7.4-docente)
+8. [Resumo do cronograma de marcos](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Termo-de-Abertura-do-Projeto#8-cronograma-)
+9. [Referências](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Termo-de-Abertura-do-Projeto#9-referencias)
 
 # 1. Introdução 
 <p align="justify"> O presente documento tem a finalidade de formalizar o início do projeto QueroCultura, bem como apresentar uma breve descrição do projeto, seus riscos, custos e o estudo de viabilidade realizado pela equipe.</p>
