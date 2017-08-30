@@ -36,6 +36,14 @@ As restrições do QueroCultura são:
 # 5. Riscos do projeto
 <p align="justify">Os principais riscos associados a este projeto são:</p>
 
+| **Risco** | **Plano de ação** |
+|-------|---------------|
+|Atraso na definição do escopo pelo cliente | Estruturação de uma visão genérica com o intuito de nortear o direcionamento da equipe|
+|Escassez de tempo livre para reuniões presenciais por parte de alguns membros da equipe | Utilização de reuniões remotas e uma reunião presencial fixa toda semana |
+|Não adaptação às tecnologia por parte da equipe de desenvolvimento | Treinamentos das tecnologias fundamentais para a execução do projeto |
+|Mau funcionamento das ferramentas utilizadas nos computadores da equipe | Padronização do ambiente de desenvolvimento com a ferramenta Docker
+|Plataforma de big data disponibilizada pela disciplina | Utilização de dados vindo diretamente da API fornecida pelo cliente |
+
 # 6. Custos do projeto
 ## 6.1. Recursos humanos
 <p align="justify">De acordo com o Relatório de Gestão da UnB do ano de 2016, o custo anual de um estudante de engenharia de software é de R$ 26.040,00. Dessa forma, levando em consideração que um aluno do mesmo curso pega em média 48 créditos por ano e estimando que cada crédito corresponda a 15 horas de aula, estima-se que o custo por hora de um aluno de Engenharia de Software da UnB seja de aproximadamente R$ 36,20. Sabendo-se que a equipe possui 12 membros e que cada membro trabalhará 10 horas por dia, durante aproximadamente 4 meses, o custo total estimado para recursos humanos é de R$ 69.504,00.
