@@ -112,10 +112,12 @@ O cliente deste projeto é o departamento de tecnologia da informação do Minis
 <p align="justify"> O público alvo deste projeto são todos os cidadãos brasileiros que desejam ter uma melhor visualização dos dados abertos fornecidos pelo ministério da cultura.</p>
 
 # 8. Resumo do cronograma de marcos
-<p align="justify">Este projeto se baseia nos dois marcos propostos pela disciplina, chamados respectivamente de Release 01 e Release 02.
-Release 01 (16/09/2017): Arquiterura definida com uma documentação que descreva o projeto, além de 3 casos de uso implementados.
-Release 02 (14/12/2017): Projeto completo com todo o escopo que foi definido e seu deploy, utilizando a metodologia ágil.
+<p align="justify">Este projeto se baseia nos dois marcos propostos pela disciplina, chamados respectivamente de Release 01 e Release 02. <br>
 </p>
+
+* Release 01 (16/09/2017): Arquiterura definida com uma documentação que descreva o projeto, além de 3 casos de uso implementados.
+
+* Release 02 (14/12/2017): Projeto completo com todo o escopo que foi definido e seu deploy, utilizando a metodologia ágil.
 
 # 9. Referências do documento
 ><p align = "justify"> Relatório de Gestão 2016, Universidade de Brasília. Disponível em <a href="http://www.dpo.unb.br/index.php?option=com_phocadownload&view=category&download=558:relatorio-2016&id=1:relatorio-de-gestao&Itemid=675"> http://www.dpo.unb.br/index.php?option=com_phocadownload&view=category&download=558:relatorio-2016&id=1:relatorio-de-gestao&Itemid=675</a>. Acesso em 21 de agosto de 2017 às 22:13.</p>
