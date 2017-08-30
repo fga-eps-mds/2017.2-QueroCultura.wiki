@@ -1,3 +1,7 @@
+| Data | Versão | Descrição | Autor |
+|:----:|:------:|:---------:|:-----:|
+| 29/08/2017 | 1.0 | Primeira versão completa do documento | Rodrigo Oliveira Campos |
+
 # **Sumário**
 1. [Introdução](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Termo-de-Abertura-do-Projeto#1-introdu%C3%A7%C3%A3o)
 2. [Descrição do projeto](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Termo-de-Abertura-do-Projeto#2-descri%C3%A7%C3%A3o-do-projeto)
