@@ -5,6 +5,10 @@
 4. [Restrições de projeto](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Termo-de-Abertura-do-Projeto#4-restri%C3%A7%C3%B5es-do-projeto)
 5. [Riscos do projeto](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Termo-de-Abertura-do-Projeto#5-riscos-do-projeto)
 6. [Custos do projeto](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Termo-de-Abertura-do-Projeto#6-custos-do-projeto)
+    * 6.1 [Recursos humanos](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Termo-de-Abertura-do-Projeto#61-recursos-humanos)
+    * 6.2 [Equipamentos e Serviços](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Termo-de-Abertura-do-Projeto#62-equipamentos-e-serviços)
+    * 6.3 [Custo Total](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Termo-de-Abertura-do-Projeto#63-custo-total)
+
 7. [Partes interessadas](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Termo-de-Abertura-do-Projeto#7-partes-interessadas)
     * 7.1 [Cliente](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Termo-de-Abertura-do-Projeto#71-cliente)
     * 7.2 [Equipe de Gestão](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Termo-de-Abertura-do-Projeto#72-equipe-de-gestão)
