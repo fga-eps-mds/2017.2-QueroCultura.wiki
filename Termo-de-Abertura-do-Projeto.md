@@ -15,8 +15,8 @@
     * 7.3 [Equipe de desenvolvimento](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Termo-de-Abertura-do-Projeto#73-equipe-de-desenvolvimento)
     * 7.4 [Docente](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Termo-de-Abertura-do-Projeto#74-docente)
     * 7.5 [Usuários](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Termo-de-Abertura-do-Projeto#75-usuários)
-8. [Resumo do cronograma de marcos](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Termo-de-Abertura-do-Projeto#8-cronograma-)
-9. [Referências](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Termo-de-Abertura-do-Projeto#9-referencias)
+8. [Resumo do cronograma de marcos](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Termo-de-Abertura-do-Projeto#8-resumo-do-cronograma-de-marcos)
+9. [Referências do documento](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Termo-de-Abertura-do-Projeto#9-referencias-do-documento)
 
 # 1. Introdução 
 <p align="justify"> O presente documento tem a finalidade de formalizar o início do projeto QueroCultura, bem como apresentar uma breve descrição do projeto, seus riscos, custos e o estudo de viabilidade realizado pela equipe.</p>
