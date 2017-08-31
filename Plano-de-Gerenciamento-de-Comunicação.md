@@ -18,10 +18,10 @@ particularidades das equipes com o intuito de disponibilizar informações efici
 ### 2.1 Tecnologias de Comunicação
 |Ferramenta | Logo | Descrição de Uso|
 |:----:|:------:|:---------:|
-| Slack| logoSlack |Comunicação entre interna da equipe de GPP com Mds|
-| Hangout| logoHangout |Utilizado para realização de reuniões onlines|
-|Google Drive|logoGoogleDrive|Utilizado para disponibilização e elaboração e de documentos|
-|Telegram|logoTelegram|Utilizado para comunicação rapida com Minc|
+| Slack| [[images/slack.png]] |Comunicação entre interna da equipe de GPP com Mds|
+| Hangout| [[images/hangout.png]] |Utilizado para realização de reuniões onlines|
+|Google Drive|[[images/logo-drive.png]]|Utilizado para disponibilização e elaboração e de documentos|
+|Telegram|[[images/telegram.jpeg]]|Utilizado para comunicação rapida com Minc|
 
 ## 3 Comunicação interna
 
