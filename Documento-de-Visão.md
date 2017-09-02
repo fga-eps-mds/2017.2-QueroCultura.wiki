@@ -8,6 +8,7 @@ Data|Versão|Descrição|Autor(es)
 28/08/2017|1.3|Adição de objetivos, Usuário, Ambiente do usuário, Envolvios |Caio Oliveira, Lucas Siqueira Rodrigues
 28/08/2017|1.4|Adição da Visão geral do produto, Declaração de posição do produto |Lucas Pereira de Andrade Macêdo, Matheus Rodrigues do Nascimento
 29/08/2017|1.5|Adição da Perspectiva do produto, Visão geral da solução, Requisitos não funcionais|Cleber José de Castro Júnior, Igor Guimarães Veludo
+2/09/2017|1.6|Atualização visual do documento | Lucas Siqueira
 
 ## 1. Introdução
 ---------------------------
