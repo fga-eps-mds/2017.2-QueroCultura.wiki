@@ -5,10 +5,11 @@ Data|Versão|Descrição|Autor(es)
 26/08/2017|1|Abertura do documento| Caio Oliveira de Moraes,	Cleber José de Castro Júnior, Iago Neres Oliveira, Igor Guimarães Veludo,	Lucas Pereira de Andrade Macêdo,	Lucas Siqueira Rodrigues, Matheus Rodrigues do Nascimento
 27/08/2017|1.1|Adição de Principais necessidades do usuário, Descrição do usuário|Matheus Rodrigues do Nascimento, Lucas pereira de Andrade Macêdo
 27/08/2017|1.2|Adição da Introdução|Iago Neres Oliveira
-28/08/2017|1.3|Adição de objetivos, Usuário, Ambiente do usuário, Envolvios |Caio Oliveira, Lucas Siqueira Rodrigues
+28/08/2017|1.3|Adição de objetivos, Usuário, Ambiente do usuário, Envolvidos |Caio Oliveira, Lucas Siqueira Rodrigues
 28/08/2017|1.4|Adição da Visão geral do produto, Declaração de posição do produto |Lucas Pereira de Andrade Macêdo, Matheus Rodrigues do Nascimento
 29/08/2017|1.5|Adição da Perspectiva do produto, Visão geral da solução, Requisitos não funcionais|Cleber José de Castro Júnior, Igor Guimarães Veludo
 2/09/2017|1.6|Atualização visual do documento | Lucas Siqueira
+2/09/2017|1.7|Criação do tópico: Recursos do produto | Lucas Siqueira
 
 ## 1. Introdução
 ---------------------------
@@ -98,7 +99,21 @@ A tabela abaixo mostra a posição do produto:
 | Ao contrário | De outras aplicações (Versalic e Mapas Culturais) que apresentam dados brutos
 | Nosso produto | Entrega dados processados permitindo que o Ministério da Cultura e a população em geral possa propor soluções para áreas da cultura que estejam defasadas ou aplicar em outras vertentes da cultura iniciativas que foram benéficas para um determinado ramo.
 
-## 5. Requisitos não funcionais
+## 5. Recursos do produto
+-----------------------------------
+A aplicação QueroCultura oferece ao usuário:
+
+Visualizar o mapa em tempo real: Essa funcionalidade permite o usuário visualizar o mapa do brasil em tempo real de acordo com edições realizadas no sistema.
+
+Compartilhar indicadores em redes sociais: Essa funcionalidade permite o usuário compartilhar informações sobre um indicador cultural.
+
+Visualizar indicadores: Essa funcionalidade permite ao usuário visualizar informações relacionadas aos projetos, espaços, eventos, museus, bibliotecas, agentes, e também informações nacionais, estaduais e municipais relacionadas a cultura.
+
+A aplicação oferece ao sistema:
+
+Atualizar dados refinados e dados brutos do sistema: Essa funcionalidade tem o objetivo de reduzir as redundâncias, ou seja não mostrar dados replicados existentes no banco de dados.
+
+## 6. Requisitos não funcionais
 --------------------------------
 Os requisitos não funcionais são relacionados a: Usabilidade, Desempenho, Suportabilidade, Confiabilidade, entre outros. São eles:
 
