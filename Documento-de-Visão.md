@@ -10,6 +10,7 @@ Data|Versão|Descrição|Autor(es)
 29/08/2017|1.5|Adição da Perspectiva do produto, Visão geral da solução, Requisitos não funcionais|Cleber José de Castro Júnior, Igor Guimarães Veludo
 2/09/2017|1.6|Atualização visual do documento | Lucas Siqueira
 2/09/2017|1.7|Criação do tópico: Recursos do produto | Lucas Siqueira
+2/09/2017|1.8|Atualização no tópico recursos do produto| Lucas Siqueira
 
 ## 1. Introdução
 ---------------------------
@@ -100,16 +101,16 @@ A tabela abaixo mostra a posição do produto:
 -----------------------------------
 A aplicação QueroCultura oferece ao usuário:
 
-Visualizar o mapa em tempo real: Essa funcionalidade permite o usuário visualizar o mapa do brasil em tempo real de acordo com edições realizadas no sistema.
+Visualizar o mapa em tempo real: Essa funcionalidade permite o usuário visualizar o mapa do brasil em tempo real de acordo com edições que acontecerem em eventos, agentes, espaços e projetos da plataforma mapas culturais
 
 Compartilhar indicadores em redes sociais: Essa funcionalidade permite o usuário compartilhar informações sobre um indicador cultural.
 
-Visualizar indicadores: Essa funcionalidade permite ao usuário visualizar informações relacionadas aos projetos, espaços, eventos, museus, bibliotecas, agentes, e também informações nacionais, estaduais e municipais relacionadas a cultura.
+Visualizar indicadores: Essa funcionalidade permite ao usuário visualizar informações relacionadas aos projetos, espaços, eventos, museus, bibliotecas, agentes, e também informalçoes nacionais, estaduais e municipais relacionadas a cultura.
 
 A aplicação oferece ao sistema:
 
-Atualizar dados refinados e dados brutos do sistema: Essa funcionalidade tem o objetivo de reduzir as redundâncias, ou seja não mostrar dados replicados existentes no banco de dados.
-
+Atualizar dados refinados e dados brutos do sistema: Essa funcionalidade tem o objetivo manter os dados brutos que são coletados da plataforma mapas culturais atualizados, para que sejam refinados e usados nos indicadores culturais da aplicação QueroCultura.
+ 
 ## 6. Requisitos não funcionais
 --------------------------------
 Os requisitos não funcionais são relacionados a: Usabilidade, Desempenho, Suportabilidade, Confiabilidade, entre outros. São eles:
