@@ -26,24 +26,12 @@ O Ministério da Cultura é um órgão da administração pública federal diret
 
 'O projeto QueroCultura permite que dados do Ministério da Cultura sejam convertidos em informações estatísticas para melhor proveito e otimização de eventos e espaços culturais no Brasil, aproximando os usuários aos eventos e locais culturais brasileiros.
 
-### 1.4. Referências bibliográficas
 
-> IBM Knowledge Center - Documento de Visão. 
-Disponível em: < https://www.ibm.com/support/knowledgecenter/pt-br/SSR27Q_4.0.7/com.ibm.rational.rrm.help.doc/topics/r_vision_doc.html > Acesso em: 27 de agosto de 2017.
-
-> O Ministério - Apresentação.
-Disponível em: < http://www.cultura.gov.br/o-ministerio >
-Acesso em: 27 de agosto de 2017.
-
-> Artefato - Documento de Visão.
-Disponível em: < http://demoiselle.sourceforge.net/process/ds/1.2.3-BETA1/ProcessoDemoisellePlugin/workproducts/documentoVisao_DFFF024D.html >
-Acesso em: 27 de agosto de 2017.
-
-### 1.5. Visão Geral
+### 1.4. Visão Geral
 
 O documento possui a estrutura das características de forma minuciosa do projeto, ou seja, por quais motivos foi criado, quem atende, seus requisitos, os envolvidos e as funcionalidades do mesmo.  
 
-### 1.6. Visão geral da solução
+### 1.5. Visão geral da solução
 O QueroCultura é uma plataforma Web que processa dados brutos do banco de dados "O sistema deverá utilizar como fonte de dados o Versalic ou o Mapas Culturais" , com uma boa usabilidade e uma interface acessível ao usuário.
 
 ## 2. Descrição do usuário
@@ -123,3 +111,16 @@ Os requisitos não funcionais são relacionados a: Usabilidade, Desempenho, Supo
 > - O sistema deverá ter uma interface amigável a todos os usuários;
 > - O sistema deverá manusear os dados e enviar a informação o mais rápido possível ao usuário;
 > - O sistema deverá utilizar como fonte de dados o Versalic, ou o Mapas Culturais, ou os dois. 
+
+### 6. Referências bibliográficas
+----------------------------------
+> IBM Knowledge Center - Documento de Visão. 
+Disponível em: < https://www.ibm.com/support/knowledgecenter/pt-br/SSR27Q_4.0.7/com.ibm.rational.rrm.help.doc/topics/r_vision_doc.html > Acesso em: 27 de agosto de 2017.
+
+> O Ministério - Apresentação.
+Disponível em: < http://www.cultura.gov.br/o-ministerio >
+Acesso em: 27 de agosto de 2017.
+
+> Artefato - Documento de Visão.
+Disponível em: < http://demoiselle.sourceforge.net/process/ds/1.2.3-BETA1/ProcessoDemoisellePlugin/workproducts/documentoVisao_DFFF024D.html >
+Acesso em: 27 de agosto de 2017.
