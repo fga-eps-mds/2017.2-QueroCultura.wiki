@@ -128,7 +128,7 @@ Os requisitos não funcionais são relacionados a: Usabilidade, Desempenho, Supo
 > - O sistema deverá manusear os dados e enviar a informação o mais rápido possível ao usuário;
 > - O sistema deverá utilizar como fonte de dados o Versalic, ou o Mapas Culturais, ou os dois. 
 
-### 6. Referências bibliográficas
+### 7. Referências bibliográficas
 ----------------------------------
 > IBM Knowledge Center - Documento de Visão. 
 Disponível em: < https://www.ibm.com/support/knowledgecenter/pt-br/SSR27Q_4.0.7/com.ibm.rational.rrm.help.doc/topics/r_vision_doc.html > Acesso em: 27 de agosto de 2017.
