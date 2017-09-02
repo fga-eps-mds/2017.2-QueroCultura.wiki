@@ -18,22 +18,19 @@ O documento de visão é o responsável por demonstrar a visão geral, as caract
 ### 1.1. Objetivo
 
  O documento de visão tem como propósito auxiliar os desenvolvedores definindo o escopo inicial e requisitos do projeto, para que se tenha uma visão geral das expectativas do cliente. O projeto Quero Cultura tem como principal objetivo trazer informações culturais aos usuários.
-### 1.2. Finalidade
 
-Este documento tem por finalidade mostrar o escopo e a visão geral do projeto QueroCultura. 
-
-### 1.3. Escopo
+### 1.2. Escopo
 
 O Ministério da Cultura é um órgão da administração pública federal direta que tem como áreas de competência a política nacional de cultura e a proteção do patrimônio histórico e cultural.
 
 'O projeto QueroCultura permite que dados do Ministério da Cultura sejam convertidos em informações estatísticas para melhor proveito e otimização de eventos e espaços culturais no Brasil, aproximando os usuários aos eventos e locais culturais brasileiros.
 
 
-### 1.4. Visão Geral
+### 1.3. Visão Geral
 
 O documento possui a estrutura das características de forma minuciosa do projeto, ou seja, por quais motivos foi criado, quem atende, seus requisitos, os envolvidos e as funcionalidades do mesmo.  
 
-### 1.5. Visão geral da solução
+### 1.4. Visão geral da solução
 O QueroCultura é uma plataforma Web que processa dados brutos do banco de dados "O sistema deverá utilizar como fonte de dados o Versalic ou o Mapas Culturais" , com uma boa usabilidade e uma interface acessível ao usuário.
 
 ## 2. Descrição do usuário
