@@ -97,17 +97,17 @@ A tabela abaixo mostra a posição do produto:
 
 ## 5. Recursos do produto
 -----------------------------------
-A aplicação QueroCultura oferece ao usuário:
+### A aplicação QueroCultura oferece ao usuário:
 
-Visualizar o mapa em tempo real: Essa funcionalidade permite o usuário visualizar o mapa do brasil em tempo real de acordo com edições que acontecerem em eventos, agentes, espaços e projetos da plataforma mapas culturais
+**Visualizar o mapa em tempo real:** Essa funcionalidade permite o usuário visualizar o mapa do brasil em tempo real de acordo com edições que acontecerem em eventos, agentes, espaços e projetos da plataforma mapas culturais
 
-Compartilhar indicadores em redes sociais: Essa funcionalidade permite o usuário compartilhar informações sobre um indicador cultural.
+**Compartilhar indicadores em redes sociais:** Essa funcionalidade permite o usuário compartilhar informações sobre um indicador cultural.
 
-Visualizar indicadores: Essa funcionalidade permite ao usuário visualizar informações relacionadas aos projetos, espaços, eventos, museus, bibliotecas, agentes, e também informalçoes nacionais, estaduais e municipais relacionadas a cultura.
+**Visualizar indicadores:** Essa funcionalidade permite ao usuário visualizar informações relacionadas aos projetos, espaços, eventos, museus, bibliotecas, agentes, e também informalçoes nacionais, estaduais e municipais relacionadas a cultura.
 
-A aplicação oferece ao sistema:
+### A aplicação oferece ao sistema:
 
-Atualizar dados refinados e dados brutos do sistema: Essa funcionalidade tem o objetivo manter os dados brutos que são coletados da plataforma mapas culturais atualizados, para que sejam refinados e usados nos indicadores culturais da aplicação QueroCultura.
+**Atualizar dados refinados e dados brutos do sistema:** Essa funcionalidade tem o objetivo manter os dados brutos que são coletados da plataforma mapas culturais atualizados, para que sejam refinados e usados nos indicadores culturais da aplicação QueroCultura.
  
 ## 6. Requisitos não funcionais
 --------------------------------
