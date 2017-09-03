@@ -8,26 +8,26 @@ Este documento tem como finalidade apresentar os requisitos não funcionais da a
 
 ### 1.2 Escopo
 
-A aplicação QueroCultura tem como objetivo converter os dados do Ministerio da Cultura contindos na plataforma Mapas Culturais em informação, ou seja, apresentar para o usuario de forma simples e objetiva os indicadores culturais.
+A aplicação QueroCultura tem como objetivo converter os dados do Ministério da Cultura contidos na plataforma Mapas Culturais em informação, ou seja, apresentar para o usuário de forma simples e objetiva os indicadores culturais.
 
 ## 2. Usabilidade
 ----------------
 ### 2.1 Facilidade de Uso
 
-A aplicação deve ser intuitiva, ou seja de facil entendimento para o usuario, não necessitando nenhum tipo de treinamento para usa-la.
+A aplicação deve ser intuitiva, ou seja de fácil entendimento para o usuário, não necessitando nenhum tipo de treinamento para usa-la.
 
 ## 2.2 Erros do sistema
 
-O sistema apresentará uma mensagem informativa para o usuário acusando que ocorreu um erro.
+O sistema apresentará uma mensagem informativa para o usuário acusando que ocorreu um erro e as ações a serem tomadas.
 
 ## 3. Portabilidade
 -----------------------
-A aplicação para ser utilizada depende da conexão com a internet e de um navegador web, portanto ela interage com o usuario a partir do navegador
+A aplicação para ser utilizada depende da conexão com a internet e de um navegador web, portanto ela interage com o usuário a partir do navegador.
 
 ## 4. Restrições de Desing
 ----------------------
 **Responsividade:**
-A aplicação web deverá ser responsiva, ela deve se adaptar ao dispositivo que o usuario estiver utilizando.
+A aplicação web deverá ser responsiva, ela deve se adaptar ao dispositivo que o usuário estiver utilizando.
 
 ## 5. Desempenho
 ----------------
@@ -43,11 +43,11 @@ A aplicação web deverá funcionar a todo momento, ou seja 24 horas por dia.
 =============================
 
 ### 7.2 Interfaces de Software
-Navegadores contidos em : computador , notebook, tablet, smartphone, e qualquer outro aparelho eletronico com acesso a internet.
+Navegadores contidos em : computador , notebook, tablet, smartphone, e qualquer outro aparelho eletrônico com acesso a internet.
 
 ## 8. Observações Legais e Direitos Autorais
 --------------------------------------------
-=============================================
+GNU GENERAL PUBLIC LICENSE, Version 3, 29 June 2007
 
 ## 9. Padrões Aplicáveis
 -------------------------
