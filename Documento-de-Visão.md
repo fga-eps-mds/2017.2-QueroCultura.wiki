@@ -9,6 +9,7 @@ Data|Versão|Descrição|Autor(es)
 28/08/2017|1.4|Adição da Visão geral do produto, Declaração de posição do produto |Lucas Pereira de Andrade Macêdo, Matheus Rodrigues do Nascimento
 29/08/2017|1.5|Adição da Perspectiva do produto, Visão geral da solução, Requisitos não funcionais|Cleber José de Castro Júnior, Igor Guimarães Veludo
 2/09/2017|1.6|Atualização visual do documento, Criação do tópico: Recursos do produto, Atualização no tópico recursos do produto, Atualização na visão geral do produto, Atualização dos tópicos 2.3 e 6| Lucas Siqueira
+2/09/2017|1.6|
 
 ## 1. Introdução
 ---------------------------
@@ -48,7 +49,7 @@ Cidadão|Cidadão Brasileiro|Realizar consulta de informações sobre cultura.
 
 |Necessidade| Problema | Solução atual | Solução proposta|
 |:---------:|:--------:|:-------------:|:---------------:|
-|O usuário tem a necessidade de verificar de forma clara e objetiva os eventos e espaços culturais disponíveis na região desejada|A dificuldade de saber os locais e eventos disponíveis para o entretenimento, de forma clara e detalhada|Uma aplicação web que exibe informações relacionadas aos eventos e espaços culturais|Uma aplicação web que gere indicadores culturais e auxilie na exibição de informações claras e objetivas
+|O usuário tem a necessidade de verificar de forma clara e objetiva os eventos e espaços culturais disponíveis na região desejada|A dificuldade de saber os locais e eventos disponíveis para o entretenimento, de forma clara e detalhada|Aplicação web "Mapas Culturais" que exibe informações relacionadas aos eventos e espaços culturais, de forma não clara|Uma aplicação web que gere indicadores culturais e auxilie na exibição de informações claras e objetivas
 
 ### 2.3. Ambiente do usuário
 
