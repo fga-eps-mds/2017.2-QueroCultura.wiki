@@ -9,6 +9,9 @@ Data|Versão|Descrição|Autor(es)
 28/08/2017|1.4|Adição da Visão geral do produto, Declaração de posição do produto |Lucas Pereira de Andrade Macêdo, Matheus Rodrigues do Nascimento
 29/08/2017|1.5|Adição da Perspectiva do produto, Visão geral da solução, Requisitos não funcionais|Cleber José de Castro Júnior, Igor Guimarães Veludo
 2/09/2017|1.6|Atualização visual do documento, Criação do tópico: Recursos do produto, Atualização no tópico recursos do produto, Atualização na visão geral do produto, Atualização dos tópicos 2.3 e 6| Lucas Siqueira Rodrigues
+3/09/2017|1.7|Atualização do objetivo, escopo e introdução| Caio Oliveira de Moraes
+
+
 
 ## 1. Introdução
 ---------------------------
@@ -16,20 +19,17 @@ O documento de visão é o responsável por demonstrar a visão geral, as caract
 
 ### 1.1. Objetivo
 
- O documento de visão tem como propósito auxiliar os desenvolvedores definindo o escopo inicial e requisitos do projeto, para que se tenha uma visão geral das expectativas do cliente. O projeto Quero Cultura tem como principal objetivo trazer informações culturais aos usuários.
-
-### 1.2. Escopo
-
 O Ministério da Cultura é um órgão da administração pública federal direta que tem como áreas de competência a política nacional de cultura e a proteção do patrimônio histórico e cultural.
 
-'O projeto QueroCultura permite que dados do Ministério da Cultura sejam convertidos em informações estatísticas para melhor proveito e otimização de eventos e espaços culturais no Brasil, aproximando os usuários aos eventos e locais culturais brasileiros.
+O projeto QueroCultura tem como principal objetivo transformar os dados brutos fornecidos pela plataforma mapas culturais, do ministério da cultura, em indicadores para a melhor vizualização das informações para os usuários  
 
 
-### 1.3. Visão Geral
+
+### 1.2. Visão Geral
 
 O documento possui a estrutura das características de forma minuciosa do projeto, ou seja, por quais motivos foi criado, quem atende, seus requisitos, os envolvidos e as funcionalidades do mesmo.  
 
-### 1.4. Visão geral da solução
+### 1.3. Visão geral da solução
 O QueroCultura é uma plataforma Web que processa dados brutos do banco de dados "O sistema deverá utilizar como fonte de dados o Versalic ou o Mapas Culturais" , com uma boa usabilidade e uma interface acessível ao usuário.
 
 ## 2. Descrição do usuário
