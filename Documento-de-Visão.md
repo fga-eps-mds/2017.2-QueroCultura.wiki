@@ -52,7 +52,7 @@ Cidadão|Cidadão Brasileiro|Realizar consulta de informações sobre cultura.
 
 ### 2.3. Ambiente do usuário
 
-   O ambiente será uma plataforma web responsiva, ou seja é adaptável ao dispositivo do usuário, e tem o objetivo de consultar informações, sendo acessível em qualquer aparelho eletrônico com acesso a internet e a um navegador web. 
+   O ambiente será uma plataforma web responsiva, ou seja é adaptável ao dispositivo do usuário, a escolha por uma aplicação web deve-se ao fato dos usuários já utilizarem a plataforma Mapas Culturais, que também utiliza-se desse tipo de aplicação, e assim não tirando-os de sua zona de conforto. Tendo como objetivo consultar informações relevantes contidas no banco de dados da aplicação Mapas Culturais, sendo acessível em qualquer aparelho eletrônico com acesso a internet e a um navegador web, e assim atingindo um número maior de usuários. 
 
 ## 3. Envolvidos 
 ---------------------------
