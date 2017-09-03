@@ -8,7 +8,7 @@ Data|Versão|Descrição|Autor(es)
 28/08/2017|1.3|Adição de objetivos, Usuário, Ambiente do usuário, Envolvidos |Caio Oliveira, Lucas Siqueira Rodrigues
 28/08/2017|1.4|Adição da Visão geral do produto, Declaração de posição do produto |Lucas Pereira de Andrade Macêdo, Matheus Rodrigues do Nascimento
 29/08/2017|1.5|Adição da Perspectiva do produto, Visão geral da solução, Requisitos não funcionais|Cleber José de Castro Júnior, Igor Guimarães Veludo
-2/09/2017|1.6|Atualização visual do documento, Criação do tópico: Recursos do produto, Atualização no tópico recursos do produto, Atualização na visão geral do produto | Lucas Siqueira
+2/09/2017|1.6|Atualização visual do documento, Criação do tópico: Recursos do produto, Atualização no tópico recursos do produto, Atualização na visão geral do produto, Atualização do tópico 2.3 | Lucas Siqueira
 
 ## 1. Introdução
 ---------------------------
@@ -52,7 +52,7 @@ Cidadão|Cidadão Brasileiro|Realizar consulta de informações sobre cultura.
 
 ### 2.3. Ambiente do usuário
 
-   O ambiente será uma plataforma web responsiva com o objetivo de consultar dados, sendo acessível em qualquer aparelho eletrônico com acesso a internet e a um navegador web. 
+   O ambiente será uma plataforma web responsiva, ou seja é adaptável ao dispositivo do usuário, e tem o objetivo de consultar informações, sendo acessível em qualquer aparelho eletrônico com acesso a internet e a um navegador web. 
 
 ## 3. Envolvidos 
 ---------------------------
