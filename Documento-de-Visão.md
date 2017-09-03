@@ -9,7 +9,7 @@ Data|Versão|Descrição|Autor(es)
 28/08/2017|1.4|Adição da Visão geral do produto, Declaração de posição do produto |Lucas Pereira de Andrade Macêdo, Matheus Rodrigues do Nascimento
 29/08/2017|1.5|Adição da Perspectiva do produto, Visão geral da solução, Requisitos não funcionais|Cleber José de Castro Júnior, Igor Guimarães Veludo
 2/09/2017|1.6|Atualização visual do documento, Criação do tópico: Recursos do produto, Atualização no tópico recursos do produto, Atualização na visão geral do produto, Atualização dos tópicos 2.3 e 6| Lucas Siqueira
-2/09/2017|1.6|
+2/09/2017|1.7|Atualização dos tópicos 2 e 2.2| Matheus Rodrigues
 
 ## 1. Introdução
 ---------------------------
