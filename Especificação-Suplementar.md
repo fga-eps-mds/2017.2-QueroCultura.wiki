@@ -1,4 +1,10 @@
 # Documento de Especificação Suplementar:
+## Histórico de Revisão
+-------------------------
+Data|Versão|Descrição|Autor(es) 
+---- |----------------------- |--------------------|-----------
+25/08/2017 | 1 | Abertura do Documento | Caio Oliveira de Moraes,	Cleber José de Castro Júnior, Iago Neres Oliveira, Igor Guimarães Veludo,	Lucas Pereira de Andrade Macêdo,	Lucas Siqueira Rodrigues, Matheus Rodrigues do Nascimento.
+3/09/2017| 1.1 | Criação e desenvolvimento dos tópicos| Lucas Siqueira Rodrigues
 
 ## 1. Introdução
 ------------------
