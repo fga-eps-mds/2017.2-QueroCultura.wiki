@@ -35,7 +35,7 @@ O QueroCultura é uma plataforma Web que processa dados brutos do banco de dados
 ## 2. Descrição do usuário
 ---------------------------
 
-O aplicativo web tem por principal função aproximar os usuários aos eventos e locais culturais da cidade, onde haverá usuários que cadastrarão os eventos e os usuários que poderão verificar os eventos cadastrados por região, desse modo a predominância será de usuários cadastrantes e usuários interessados em verificar os eventos. 
+O aplicativo web tem por principal função aproximar os usuários aos eventos e espaços culturais da cidade, onde os usuários poderão verificar as informações dos eventos e espaços culturais por meio dos indicadores gerados, desse modo a predominância de usuário será de cidadãos brasileiros, interessados em verificar eventos e locais culturais. 
 
 ### 2.1. Usuários
 
