@@ -103,7 +103,7 @@ A tabela abaixo mostra a posição do produto:
 
 **Compartilhar indicadores em redes sociais:** Essa funcionalidade permite o usuário compartilhar informações sobre um indicador cultural.
 
-**Visualizar indicadores:** Essa funcionalidade permite ao usuário visualizar informações relacionadas aos projetos, espaços, eventos, museus, bibliotecas, agentes, e também informalçoes nacionais, estaduais e municipais relacionadas a cultura.
+**Visualizar indicadores:** Essa funcionalidade permite ao usuário visualizar informações relacionadas aos projetos, espaços, eventos, museus, bibliotecas, agentes, e também informações nacionais, estaduais e municipais relacionadas a cultura.
 
 ### A aplicação oferece ao sistema:
 
