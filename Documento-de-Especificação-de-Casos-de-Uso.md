@@ -53,4 +53,4 @@ Data|Versão|Descrição|Autor(es)
 
 **Fluxo de Exceção:** Se não for estabelecido conexão com a rede, não serão atualizados os dados.
 
-**Pós Condições:** Dados refinados atualizados.
+**Pós Condição:** Dados refinados atualizados.
