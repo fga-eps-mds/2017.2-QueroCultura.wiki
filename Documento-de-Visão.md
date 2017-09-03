@@ -8,7 +8,7 @@ Data|Versão|Descrição|Autor(es)
 28/08/2017|1.3|Adição de objetivos, Usuário, Ambiente do usuário, Envolvidos |Caio Oliveira, Lucas Siqueira Rodrigues
 28/08/2017|1.4|Adição da Visão geral do produto, Declaração de posição do produto |Lucas Pereira de Andrade Macêdo, Matheus Rodrigues do Nascimento
 29/08/2017|1.5|Adição da Perspectiva do produto, Visão geral da solução, Requisitos não funcionais|Cleber José de Castro Júnior, Igor Guimarães Veludo
-2/09/2017|1.6|Atualização visual do documento, Criação do tópico: Recursos do produto, Atualização no tópico recursos do produto, Atualização na visão geral do produto, Atualização do tópico 2.3 | Lucas Siqueira
+2/09/2017|1.6|Atualização visual do documento, Criação do tópico: Recursos do produto, Atualização no tópico recursos do produto, Atualização na visão geral do produto, Atualização dos tópicos 2.3 e 6| Lucas Siqueira
 
 ## 1. Introdução
 ---------------------------
@@ -111,18 +111,7 @@ Atualizar dados refinados e dados brutos do sistema: Essa funcionalidade tem o o
  
 ## 6. Requisitos não funcionais
 --------------------------------
-Os requisitos não funcionais são relacionados a: Usabilidade, Desempenho, Suportabilidade, Confiabilidade, entre outros. São eles:
-
-> - O sistema deverá ser executado em quaisquer navegadores;
-> - O sistema deverá ser responsivo, ou seja, deverá se adaptar aos diferentes tamanhos de tela;
-> - O sistema deverá manter-se disponível para uso a qualquer hora do dia;
-> - O usuário deverá ter acesso a quaisquer dados de origem pública;
-> - O sistema deverá ser desenvolvido em Python Django;
-> - O sistema deverá manter-se disponível independentemente da quantidade de acessos simultâneos;
-> - As informações privadas do usuário deverão ser protegidas;
-> - O sistema deverá ter uma interface amigável a todos os usuários;
-> - O sistema deverá manusear os dados e enviar a informação o mais rápido possível ao usuário;
-> - O sistema deverá utilizar como fonte de dados o Versalic, ou o Mapas Culturais, ou os dois. 
+Os requisitos não funcionais são relacionados a: Usabilidade, Desempenho, Suportabilidade, Confiabilidade, entre outros, e serão detalhados no documento suplementar.
 
 ### 7. Referências bibliográficas
 ----------------------------------
