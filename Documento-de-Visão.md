@@ -48,7 +48,7 @@ Cidadão|Cidadão Brasileiro|Realizar consulta de informações sobre cultura.
 
 |Necessidade| Problema | Solução atual | Solução proposta|
 |:---------:|:--------:|:-------------:|:---------------:|
-|O usuário tem a necessidade de verificar de forma clara e objetiva os eventos disponíveis na região desejada|A dificuldade de saber os locais e eventos disponíveis para o entretenimento|
+|O usuário tem a necessidade de verificar de forma clara e objetiva os eventos e espaços culturais disponíveis na região desejada|A dificuldade de saber os locais e eventos disponíveis para o entretenimento, de forma clara e detalhada|Uma aplicação web que exibe informações relacionadas aos eventos e espaços culturais|Uma aplicação web que gere indicadores culturais e auxilie na exibição de informações claras e objetivas
 
 ### 2.3. Ambiente do usuário
 
