@@ -10,6 +10,7 @@ Data|Versão|Descrição|Autor(es)
 29/08/2017|1.5|Adição da Perspectiva do produto, Visão geral da solução, Requisitos não funcionais|Cleber José de Castro Júnior, Igor Guimarães Veludo
 2/09/2017|1.6|Atualização visual do documento, Criação do tópico: Recursos do produto, Atualização no tópico recursos do produto, Atualização na visão geral do produto, Atualização dos tópicos 2.3 e 6| Lucas Siqueira Rodrigues
 3/09/2017|1.7|Atualização do objetivo, escopo e introdução| Caio Oliveira de Moraes
+3/09/2017|1.8|Atualização da visão geral da solução| Cleber José de Castro Júnior
 
 
 
@@ -30,7 +31,7 @@ O projeto QueroCultura tem como principal objetivo transformar os dados brutos f
 O documento possui a estrutura das características de forma minuciosa do projeto, ou seja, por quais motivos foi criado, quem atende, seus requisitos, os envolvidos e as funcionalidades do mesmo.  
 
 ### 1.3. Visão geral da solução
-O QueroCultura é uma plataforma Web que processa dados brutos do banco de dados "O sistema deverá utilizar como fonte de dados o Versalic ou o Mapas Culturais" , com uma boa usabilidade e uma interface acessível ao usuário.
+O QueroCultura é uma plataforma Web responsiva de visualização de dados, que processa dados já existentes na plataforma "Mapas Culturais" gerando indicadores culturais de forma objetiva e transparente, com uma boa usabilidade e uma interface acessível aos usuários.
 
 ## 2. Descrição do usuário
 ---------------------------
