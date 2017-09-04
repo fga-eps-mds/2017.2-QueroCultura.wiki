@@ -66,15 +66,15 @@ Data|Versão|Descrição|Autor(es)
 
 **Fluxo Principal:** Este caso de uso é iniciado quando o cidadão clica no botão "Compartilhar" na tela de visualização do indicador que ele deseja compartilhar.
 
-> **1.** O sistema abre um modal de compartilhamento em redes sociais. [FA]
-> **2.** O cidadão clica sobre o ícone da rede social que deseja usar para compartilhar o indicador cultural. [FA]
-> **3.** O sistema abre uma nova guia ou aba redirecionando o cidadão para página da rede social já preparada para compartilhar o indicador cultural.[FE]
-> **4.** O modal é fechado e o caso de uso é encerrado.
+> - **1.** O sistema abre um modal de compartilhamento em redes sociais. [FA]
+> - **2.** O cidadão clica sobre o ícone da rede social que deseja usar para compartilhar o indicador cultural. [FA]
+> - **3.** O sistema abre uma nova guia ou aba redirecionando o cidadão para página da rede social já preparada para compartilhar o indicador cultural.[FE]
+> - **4.** O modal é fechado e o caso de uso é encerrado.
   
 **Fluxo alternativo:**
  
-> **1.** O cidadão clica no botão "X" ou "Fechar" do modal ou clica fora da área de tela que o modal ocupa.
-> **2.** O sistema vai para o passo 4 do fluxo principal.
+> - **1.** O cidadão clica no botão "X" ou "Fechar" do modal ou clica fora da área de tela que o modal ocupa.
+> - **2.** O sistema vai para o passo 4 do fluxo principal.
 
 **Fluxo de exceção:** Se não houver conexão com a internet ou se a conexão de internet for perdida durante o passo 3 do fluxo principal a página da rede social não será carregada na nova guia ou aba.
 
