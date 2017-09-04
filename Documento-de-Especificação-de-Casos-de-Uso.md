@@ -5,9 +5,10 @@
 Data|Versão|Descrição|Autor(es) 
 ---- |----------------------- |--------------------|-----------
 25/08/2017 | 1 | Abertura do Documento | Caio Oliveira de Moraes,	Cleber José de Castro Júnior, Iago Neres Oliveira, Igor Guimarães Veludo,	Lucas Pereira de Andrade Macêdo,	Lucas Siqueira Rodrigues, Matheus Rodrigues do Nascimento.
-3/09/2017 | 1.1| UC01 | Lucas Siqueira Rodrigues
-3/09/2017 | 1.2| UC02 | Caio Oliveira de Moraes
-3/04/2017 | 1.3| UC03 | Cleber José de Castro Júnior
+03/09/2017 | 1.1| UC01 | Lucas Siqueira Rodrigues
+03/09/2017 | 1.2| UC02 | Caio Oliveira de Moraes
+03/09/2017 | 1.3| UC03 | Cleber José de Castro Júnior
+04/09/2017 | 1.4| UC04 | Lucas Pereira de Andrade Macêdo
 
 ## UC01: Visualizar o mapa em tempo real
 -----------------------------------------
@@ -54,3 +55,28 @@ Data|Versão|Descrição|Autor(es)
 **Fluxo de Exceção:** Se não for estabelecido conexão com a rede, não serão atualizados os dados.
 
 **Pós Condição:** Dados refinados atualizados.
+
+## UC04: Compartilhar indicadores em redes sociais
+-----------------------------------------
+**Descrição:** Este caso de uso permite ao usuário compartilhar os indicadores culturais fornecidos pela aplicação em suas redes sociais.
+
+**Ator Principal:** Cidadão.
+
+**Pré Condições:** A tela de visualização do indicador deve ter sido carregada.
+
+**Fluxo Principal:** Este caso de uso é iniciado quando o cidadão clica no botão "Compartilhar" na tela de visualização do indicador que ele deseja compartilhar.
+
+> **1.** O sistema abre um modal de compartilhamento em redes sociais. [FA]
+> **2.** O cidadão clica sobre o ícone da rede social que deseja usar para compartilhar o indicador cultural. [FA]
+> **3.** O sistema abre uma nova guia ou aba redirecionando o cidadão para página da rede social já preparada para compartilhar o indicador cultural.[FE]
+> **4.** O modal é fechado e o caso de uso é encerrado.
+  
+**Fluxo alternativo:**
+ 
+> **1.** O cidadão clica no botão "X" ou "Fechar" do modal ou clica fora da área de tela que o modal ocupa.
+> **2.** O sistema vai para o passo 4 do fluxo principal.
+
+**Fluxo de exceção:** Se não houver conexão com a internet ou se a conexão de internet for perdida durante o passo 3 do fluxo principal a página da rede social não será carregada na nova guia ou aba.
+
+
+
