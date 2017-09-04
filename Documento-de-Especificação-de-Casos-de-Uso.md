@@ -9,6 +9,7 @@ Data|Versão|Descrição|Autor(es)
 03/09/2017 | 1.2| UC02 | Caio Oliveira de Moraes
 03/09/2017 | 1.3| UC03 | Cleber José de Castro Júnior
 04/09/2017 | 1.4| UC04 | Lucas Pereira de Andrade Macêdo
+04/09/2017 | 1.5| Correção do UC02 | Caio Oliveira de Moraes
 
 ## UC01: Visualizar o mapa em tempo real
 -----------------------------------------
@@ -29,13 +30,13 @@ Data|Versão|Descrição|Autor(es)
 
 **Descrição:** Neste caso o sistema irá obter dados da API do Ministério da Cultura para a API do QueroCultura. 
 
-**Atores Pricipais:** Sistema.
+**Ator Principal:** Sistema.
 
-**Pré Condição:** Conexão com API da plataforma mapas culturais.
+**Pré Condições:** Conexão com API da plataforma mapas culturais.
 
-**Fluxo Principal:** Estabelecer conexão com API dos mapas culturais .
+**Fluxo Principal:** Não há.
 
-**Fluxo Secundário:** Não há.
+**Fluxo Alternativo:** Não há.
 
 **Pós Condição:** Dados Atualizados
 
