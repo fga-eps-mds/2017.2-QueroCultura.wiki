@@ -59,16 +59,12 @@ GNU GENERAL PUBLIC LICENSE, Version 3, 29 June 2007
 -------------------------
 O padrão arquitetural utilizado na aplicação foi: MTV(MODEL - TEMPLATES - VIEW). 
 
-## 10. Considerações Finais
----------------------------
-===============================
-
-## 11. Bibliografia:
+## 10. Bibliografia:
 -------------------------
 http://www.funpar.ufpr.br:8080/rup/webtmpl/templates/req/rup_sspec.htm
 data 3/09/2017 1:40
 
-## 12. Referencias:
+## 11. Referencias:
 ----------------------
 1.Documento de visão
 
