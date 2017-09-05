@@ -25,8 +25,11 @@ Data|Versão|Descrição|Autor(es)
 
 ### CT002_02: Verificar se indicadores foram compartilhado nas redes sociais
 **Descrição:** Esse caso de teste irá verificar se o indicador foi compartilhado nas redes sociais.
+
 **Pré Condições:** Selecionar opção de compartilhar o indicador desejado. 
+
 **Pós Condições:**  O sistema irá compartilhar o indicador na rede social.
+
 **Dados Requeridos:** Login nas redes sociais.
 
 ## UC3 Visualizar indicadores de projetos
