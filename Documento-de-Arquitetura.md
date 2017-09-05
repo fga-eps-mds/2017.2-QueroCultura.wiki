@@ -36,7 +36,7 @@ Descrição das camadas de dados do MVT:
 > - **View:** É a camada encarregada de interpretar entradas vindas de outros sistemas ou da interface do próprio sistema(Template), distribuindo comandos que geram atualização, busca de dados ou requisições em outras partes do próprio sistema ou de outro sistema que esteja sendo consumido fazendo uso dos objetos definidos na camada de modelo(Model), tais comandos podem ser utilizados pela camada de visualização(Template) para interação. 
 > - **Template:** Camada incumbida retornar a visão para o usuário sendo responsável por todas as iterações que dizem respeito a ele. É composta de HTML, CSS e javascript, havendo possibilidade do uso de outras tecnologias menos conhecidas. Na maioria dos casos todas as tecnologias usadas são focadas na apresentação da aplicação ao usuário facilitando a iteração. 
 
-# 3. Visão de casos de uso:
+## 3. Visão de casos de uso:
 ------------------------------------
 ### 3.1 Atores:
 
@@ -74,15 +74,15 @@ Descrição das camadas de dados do MVT:
 
 **UC13 Atualizar dados refinados do sistema:** Essa funcionalidade tem o objetivo manter os dados que forem refinados, para serem utilizados nos outros casos de uso atualizados.
 
-### 4. Metas e restrições de arquitetura
+## 4. Metas e restrições de arquitetura
 --------------------------------------------------
 O sistema será funcional em navegadores de internet que tenham suporte as tecnologias HTML5, CSS3, JavaScript 1.8.x, (a designar)... . O Ambiente de desenvolvimento será o terminal de uma distribuição Linux com o auxílio de editores de texto, neste ambiente faremos uso da linguagem de programação Python além de tecnologias e ferramentas que nos permitam gerar uma visão agradável ao usuário, por exemplo CSS e JavaScript. A aplicação funcionará 100% online não sendo possível acessa-la offline, as funcionalidades serão implementadas por meio da comunicação com uma API que irá interagir com o sistema por meio de requisições para atualização e requisição de dados a base.
 
 O padrão MVT nos proporcionar uma organização que é essencial pois como a equipe é grande e tem conhecimentos bastante variados seguir um padrão é imprescindível para o sucesso do projeto. Outro ponto positivo é que na fase de desenvolvimento o MVT permitirá a todos ter um conhecimento total do que está sendo feito facilitando assim a manutenção do sistema que em tese poderá ser feita por qualquer membro da equipe dês de que ele tenha se dedicado a aprender a tecnologia.
 
-### 5. Visões arquiteturais
+## 5. Visões arquiteturais
 --------------------------------------------------
-## 5.1. Visão lógica
+### 5.1. Visão lógica
 
 Pode-se repartir a visão lógica em quatro fardos sendo eles: Model, View, Template e uma especie de DAO para controlar as transações com a API MapasCulturais.
 
