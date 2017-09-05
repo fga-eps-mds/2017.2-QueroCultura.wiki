@@ -73,7 +73,7 @@ Descrição das camadas de dados do MVT:
 
 **UC13 Atualizar dados refinados do sistema:** Essa funcionalidade tem o objetivo manter os dados que forem refinados, para serem utilizados nos outros casos de uso atualizados.
 
-###4. Metas e restrições de arquitetura
+### 4. Metas e restrições de arquitetura
 --------------------------------------------------
 O sistema será funcional em navegadores de internet que tenham suporte as tecnologias HTML5, CSS3, JavaScript 1.8.x, (a designar)... . O Ambiente de desenvolvimento será o terminal de uma distribuição Linux com o auxílio de editores de texto, neste ambiente faremos uso da linguagem de programação Python além de tecnologias e ferramentas que nos permitam gerar uma visão agradável ao usuário, por exemplo CSS e JavaScript. A aplicação funcionará 100% online não sendo possível acessa-la offline, as funcionalidades serão implementadas por meio da comunicação com uma API que irá interagir com o sistema por meio de requisições para atualização e requisição de dados a base.
 
