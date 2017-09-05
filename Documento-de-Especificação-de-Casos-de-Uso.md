@@ -207,3 +207,25 @@ Data|Versão|Descrição|Autor(es)
 **Fluxo alternativo:** Este caso de uso não possui fluxo alternativo.
 
 **Pós Condição:** O indicador é visualizado.
+
+## UC11: Visualizar indicadores nacionais
+-----------------------------------------
+
+**Descrição:** Este caso de uso permite ao cidadão visualizar os indicadores nacionais.
+
+**Ator principal:** Cidadão.
+
+**Pré Condições:** Conexão com a internet.
+
+**Fluxo principal:** Este caso se inicia quando o cidadão clica o campo "Indicadores Nacionais", localizado "a designar" do site.
+
+ - **FP01** - O cidadão clica no campo "Indicadores Nacionais".
+
+ - **FP02** - O sistema abre uma nova guia ou aba que mostrará as opções de indicadores, para visualização.
+ - **FP03** - Um indicador é selecionado.
+ - **FP04** - O indicador é apresentado na tela.
+ - **FP05** - O caso de uso é encerrado.
+
+**Fluxo alternativo:** Este caso de uso não possui fluxo alternativo.
+
+**Pós Condição:** O indicador é visualizado.
