@@ -4,7 +4,7 @@
 -------------------------
 Data|Versão|Descrição|Autor(es) 
 ---- |----------------------- |--------------------|-----------
-25/08/2017 | 1.o | Abertura do Documento | Caio Oliveira de Moraes,	Cleber José de Castro Júnior, Iago Neres Oliveira, Igor Guimarães Veludo,	Lucas Pereira de Andrade Macêdo,	Lucas Siqueira Rodrigues, Matheus Rodrigues do Nascimento.
+25/08/2017 | 1.0 | Abertura do Documento | Caio Oliveira de Moraes,	Cleber José de Castro Júnior, Iago Neres Oliveira, Igor Guimarães Veludo,	Lucas Pereira de Andrade Macêdo,	Lucas Siqueira Rodrigues, Matheus Rodrigues do Nascimento.
 03/09/2017 | 1.1| Adição da Introdução, Objetivo, Escopo, Visão geral e parte da Representação arquitetural | Lucas Pereira de Andrade Macêdo
 05/09/2017 | 1.2|Adição da visão de casos de uso |Lucas Siqueira Rodrigues
 
