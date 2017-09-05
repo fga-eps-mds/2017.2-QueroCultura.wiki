@@ -70,7 +70,7 @@ Descrição das camadas de dados do MVT:
 
 **UC12 Atualizar dados brutos do sistema:** Essa funcionalidade tem o objetivo manter os dados brutos que são coletados da plataforma mapas culturais atualizados.
 
-**UC13 Atualizar dados refinados do sistema:** Essa funcionalidade tem o objetivo manter os dados que forem refinados, ou seja, filtrados para serem utilizados nos outros casos de uso atualizados.
+**UC13 Atualizar dados refinados do sistema:** Essa funcionalidade tem o objetivo manter os dados que forem refinados, para serem utilizados nos outros casos de uso atualizados.
 
 
 
