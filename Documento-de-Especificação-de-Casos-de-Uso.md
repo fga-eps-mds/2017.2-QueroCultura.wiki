@@ -10,6 +10,7 @@ Data|Versão|Descrição|Autor(es)
 03/09/2017 | 1.3| UC03 | Cleber José de Castro Júnior
 04/09/2017 | 1.4| UC04 | Lucas Pereira de Andrade Macêdo
 04/09/2017 | 1.5| Correção do UC02 | Caio Oliveira de Moraes
+05/09/2017 | 1.6| UC05, UC06, UC07, UC08, UC09, UC10, UC11, UC12 | Matheus Rodrigues
 
 ## UC01: Visualizar o mapa em tempo real
 -----------------------------------------
