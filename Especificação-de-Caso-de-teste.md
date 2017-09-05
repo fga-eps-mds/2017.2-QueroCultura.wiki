@@ -20,12 +20,7 @@ Data|Versão|Descrição|Autor(es)
 ## UC2 Compartilhar indicadores em redes sociais
 
 ### CT002: 
-
-**Descrição:** 
-**Pré condições:**
-**Pós condições:**
-**Dados requeridos:**
-
+==============================
 
 ## UC3 Visualizar indicadores de projetos
 
