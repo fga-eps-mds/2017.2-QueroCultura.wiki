@@ -24,7 +24,6 @@
 ## **Desenvolvimento de Software**
 
 * [Documento de Visão](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/wiki/Documento-de-Vis%C3%A3o)
-* [Diagrama de Casos de Uso](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/wiki/Diagrama-de-Casos-de-Uso)
 * [Especificação de Casos de Uso](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/wiki/Documento-de-Especifica%C3%A7%C3%A3o-de-Casos-de-Uso)
 * [Documento de Arquitetura](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/wiki/Documento-de-Arquitetura)
 * [Especificação Suplementar](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/wiki/Especifica%C3%A7%C3%A3o-Suplementar)
