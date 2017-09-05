@@ -81,13 +81,13 @@ Data|Versão|Descrição|Autor(es)
 
 ## UC04: Visualizar indicadores de Projeto
 
-**Descrição: ** Este caso de uso permite ao cidadão visualizar os indicadores de projeto.
+**Descrição:** Este caso de uso permite ao cidadão visualizar os indicadores de projeto.
 
-**Ator principal: ** Cidadão.
+**Ator principal:** Cidadão.
 
-**Pré Condições: ** Conexão com a internet.
+**Pré Condições:** Conexão com a internet.
 
-**Fluxo principal: ** Este caso se inicia quando o cidadão seleciona o campo "Indicadores de Projeto", localizado "a designar" do site.
+**Fluxo principal:** Este caso se inicia quando o cidadão seleciona o campo "Indicadores de Projeto", localizado "a designar" do site.
 
  - **FP01** - O cidadão clica na opção "Indicadores de Projeto".
  - **FP02** - O sistema abre uma nova guia ou aba que mostrará as opções de indicadores, para visualização.
@@ -95,7 +95,7 @@ Data|Versão|Descrição|Autor(es)
  - **FP04** - O indicador é apresentado na tela.
  - **FP05** - O caso de uso é encerrado.
 
-**Fluxo alternativo: ** Este caso de uso não possui fluxo alternativo.
+**Fluxo alternativo:** Este caso de uso não possui fluxo alternativo.
 
-**Pós Condição: ** O indicador é visualizado.
+**Pós Condição:** O indicador é visualizado.
 
