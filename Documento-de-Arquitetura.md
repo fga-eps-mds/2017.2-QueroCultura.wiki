@@ -32,9 +32,9 @@ O padrão arquitetural da aplicação será o MVT(Model - View - Template) tendo
 
 Descrição das camadas de dados do MVT:
 
-> - **Model:** Está camada é responsável por gerir e modelar os dados tendo como principais funções controlar o estado dos dados, responder a instruções para mudança de estado de dados e modelar e gerenciar os dados do problema que se quer solucionar.
-> - **View:** É a camada encarregada de interpretar entradas vindas de outros sistemas ou da interface do próprio sistema(Template), distribuindo comandos que geram atualização, busca de dados ou requisições em outras partes do próprio sistema ou de outro sistema que esteja sendo consumido fazendo uso dos objetos definidos na camada de modelo(Model), tais comandos podem ser utilizados pela camada de visualização(Template) para interação. 
-> - **Template:** Camada incumbida retornar a visão para o usuário sendo responsável por todas as iterações que dizem respeito a ele. É composta de HTML, CSS e javascript, havendo possibilidade do uso de outras tecnologias menos conhecidas. Na maioria dos casos todas as tecnologias usadas são focadas na apresentação da aplicação ao usuário facilitando a iteração. 
+- **Model** - Está camada é responsável por gerir e modelar os dados tendo como principais funções controlar o estado dos dados, responder a instruções para mudança de estado de dados e modelar e gerenciar os dados do problema que se quer solucionar.
+- **View** - É a camada encarregada de interpretar entradas vindas de outros sistemas ou da interface do próprio sistema(Template), distribuindo comandos que geram atualização, busca de dados ou requisições em outras partes do próprio sistema ou de outro sistema que esteja sendo consumido fazendo uso dos objetos definidos na camada de modelo(Model), tais comandos podem ser utilizados pela camada de visualização(Template) para interação. 
+- **Template** - Camada incumbida retornar a visão para o usuário sendo responsável por todas as iterações que dizem respeito a ele. É composta de HTML, CSS e javascript, havendo possibilidade do uso de outras tecnologias menos conhecidas. Na maioria dos casos todas as tecnologias usadas são focadas na apresentação da aplicação ao usuário facilitando a iteração. 
 
 ## 3. Visão de casos de uso:
 ------------------------------------
