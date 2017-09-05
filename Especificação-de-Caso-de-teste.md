@@ -6,7 +6,7 @@
 Data|Versão|Descrição|Autor(es)
 ---- |----------------------- |--------------------|-----------
 26/08/2017|1|Abertura do documento| Caio Oliveira de Moraes,	Cleber José de Castro Júnior, Iago Neres Oliveira, Igor Guimarães Veludo,	Lucas Pereira de Andrade Macêdo,	Lucas Siqueira Rodrigues, Matheus Rodrigues do Nascimento
-5/09/2017|1.1|,CT3,CT4,CT1CT5,CT6,CT7,CT8,CT9,CT10,CT11| Lucas Siqueira Rodrigues
+5/09/2017|1.1|CT1,CT3,CT4,CT1CT5,CT6,CT7,CT8,CT9,CT10,CT11| Lucas Siqueira Rodrigues
 
 ## UC1: Visualizar o mapa em tempo real
 
