@@ -8,6 +8,7 @@ Data|Versão|Descrição|Autor(es)
 03/09/2017 | 1.1 | Adição da Introdução, Objetivo, Escopo, Visão geral e parte da Representação arquitetural | Lucas Pereira de Andrade Macêdo
 05/09/2017 | 1.2 | Adição da visão de casos de uso |Lucas Siqueira Rodrigues
 05/09/2017 | 1.3 | Adição das metas e restrições de arquitetura e correções de coesão textual no tópico 1.3 | Lucas Pereira de Andrade Macêdo
+05/09/2017 | 1.4 | Adição do primeiro tópico das visões arquiteturais do sistema | Lucas Pereira de Andrade Macêdo
 
 ## 1. Introdução
 --------------------------- 
