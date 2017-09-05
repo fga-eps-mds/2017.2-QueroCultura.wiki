@@ -13,8 +13,11 @@ Data|Versão|Descrição|Autor(es)
 ### CTOO1: Atualizar o mapa do brasil para interagir como novas atualizações.
 
 **Descrição:** Esse caso de teste verificará se existem novas atualizações na plataforma Mapas Culturais para que o mapa possa interagir da melhor forma.
+
 **Pré condições:** Não existem pré condições.
+
 **Pós condições:** O mapa irá interagir com os dados atualizados, mostrando para o usuario a localização onde os novos indicadores ocorrerão.
+
 **Dados requeridos:** Dados contindos na plataforma Mapas Culturais.
 
 ## UC2 Compartilhar indicadores em redes sociais
@@ -27,15 +30,21 @@ Data|Versão|Descrição|Autor(es)
 ### CT003_01: Clicar para visualizar o indicador de projetos.
 
 **Descrição:**  Este caso de teste verificará se o usuário foi redirecionado de forma correta para a pagina onde serão apresentadas as informações a cerca de projetos.
+
 **Pré condições:** Selecionar a opção para visualizar o indicador de projetos
+
 **Pós condições:** O sistema exibirá informações sobre os projetos.
+
 **Dados requeridos:** não existem dados requeridos.
 
 ### CT003_02: Verificar se os dados foram apresentados é diferente de nulos.
 
 **Descrição:** Este caso de teste irá verificar se todos os dados de projetos são diferentes de null.
+
 **Pré condições:** Não existem pré condições.
+
 **Pós condições:** O sistema deve apresentar os dados que forem diferente de nulos para o usuario.
+
 **Dados requeridos:** Não existem dados requeridos.
 
 
@@ -44,15 +53,21 @@ Data|Versão|Descrição|Autor(es)
 ### CT004_01: Clicar para visualizar o indicador de espaços.
 
 **Descrição:**  Este caso de teste verificará se o usuário foi redirecionado de forma correta para a pagina onde serão apresentadas as informações a cerca de espaços.
+
 **Pré condições:** Selecionar a opção para visualizar o indicador de espaços
+
 **Pós condições:** O sistema exibirá informações sobre espaços.
+
 **Dados requeridos:** não existem dados requeridos.
 
 ### CT004_02: Verificar se os dados foram apresentados é diferente de nulos.
 
 **Descrição:** Este caso de teste irá verificar se todos os dados de espaços são diferentes de null.
+
 **Pré condições:** Não existem pré condições.
+
 **Pós condições:** O sistema deve apresentar os dados que forem diferente de nulos para o usuario.
+
 **Dados requeridos:** Não existem dados requeridos.
 
 
@@ -61,15 +76,21 @@ Data|Versão|Descrição|Autor(es)
 ### CT005_01: Clicar para visualizar o indicador de eventos.
 
 **Descrição:**  Este caso de teste verificará se o usuário foi redirecionado de forma correta para a pagina onde serão apresentadas as informações a cerca de eventos.
+
 **Pré condições:** Selecionar a opção para visualizar o indicador de eventos.
+
 **Pós condições:** O sistema exibirá informações sobre os eventos.
+
 **Dados requeridos:** não existem dados requeridos.
 
 ### CT005_02: Verificar se os dados foram apresentados é diferente de nulos.
 
 **Descrição:** Este caso de teste irá verificar se todos os dados de eventos são diferentes de null.
+
 **Pré condições:** Não existem pré condições.
+
 **Pós condições:** O sistema deve apresentar os dados que forem diferente de nulos para o usuário.
+
 **Dados requeridos:** Não existem dados requeridos.
 
 ## UC6 Visualizar indicadores de museus
@@ -77,15 +98,21 @@ Data|Versão|Descrição|Autor(es)
 ### CT006_01: Clicar para visualizar o indicador de museus.
 
 **Descrição:**  Este caso de teste verificará se o usuário foi redirecionado de forma correta para a pagina onde serão apresentadas as informações a cerca de museus.
+
 **Pré condições:** Selecionar a opção para visualizar o indicador de museus.
+
 **Pós condições:** O sistema exibirá informações sobre os museus.
+
 **Dados requeridos:** não existem dados requeridos.
 
 ### CT006_02: Verificar se os dados foram apresentados é diferente de nulos.
 
 **Descrição:** Este caso de teste irá verificar se todos os dados de museus são diferentes de null.
+
 **Pré condições:** Não existem pré condições.
+
 **Pós condições:** O sistema deve apresentar os dados que forem diferente de nulos para o usuário.
+
 **Dados requeridos:** Não existem dados requeridos.
 
 ## UC7 Visualizar indicadores de bibliotecas
@@ -93,15 +120,21 @@ Data|Versão|Descrição|Autor(es)
 ### CT007_01: Clicar para visualizar o indicador de bibliotecas.
 
 **Descrição:**  Este caso de teste verificará se o usuário foi redirecionado de forma correta para a pagina onde serão apresentadas as informações a cerca de bibliotecas.
+
 **Pré condições:** Selecionar a opção para visualizar o indicador de bibliotecas.
+
 **Pós condições:** O sistema exibirá informações sobre bibliotecas.
+
 **Dados requeridos:** não existem dados requeridos.
 
 ### CT007_02: Verificar se os dados foram apresentados é diferente de nulos.
 
 **Descrição:** Este caso de teste irá verificar se todos os dados de bibliotecas são diferentes de null.
+
 **Pré condições:** Não existem pré condições.
+
 **Pós condições:** O sistema deve apresentar os dados que forem diferente de nulos para o usuário.
+
 **Dados requeridos:** Não existem dados requeridos.
 
 ## UC8 Visualizar indicadores de agentes
@@ -109,15 +142,21 @@ Data|Versão|Descrição|Autor(es)
 ### CT008_01: Clicar para visualizar o indicador de agentes.
 
 **Descrição:**  Este caso de teste verificará se o usuário foi redirecionado de forma correta para a pagina onde serão apresentadas as informações a cerca de agentes.
+
 **Pré condições:** Selecionar a opção para visualizar o indicador de agentes.
+
 **Pós condições:** O sistema exibirá informações sobre os agentes.
+
 **Dados requeridos:** não existem dados requeridos.
 
 ### CT008_02: Verificar se os dados foram apresentados é diferente de nulos.
 
 **Descrição:** Este caso de teste irá verificar se todos os dados de agentes são diferentes de null.
+
 **Pré condições:** Não existem pré condições.
+
 **Pós condições:** O sistema deve apresentar os dados que forem diferente de nulos para o usuário.
+
 **Dados requeridos:** Não existem dados requeridos.
 
 
@@ -126,15 +165,21 @@ Data|Versão|Descrição|Autor(es)
 ### CT009_01: Clicar para visualizar o indicadores nacionais.
 
 **Descrição:**  Este caso de teste verificará se o usuário foi redirecionado de forma correta para a pagina onde serão apresentadas as informações nacionais relacionadas a cultura.
+
 **Pré condições:** Selecionar a opção para visualizar os indicadores nacionais.
+
 **Pós condições:** O sistema exibirá informações nacionais relacionadas a cultura.
+
 **Dados requeridos:** não existem dados requeridos.
 
 ### CT009_02: Verificar se os dados foram apresentados é diferente de nulos.
 
 **Descrição:** Este caso de teste irá verificar se todos os dados são diferentes de null.
+
 **Pré condições:** Não existem pré condições.
+
 **Pós condições:** O sistema deve apresentar os dados que forem diferente de nulos para o usuário.
+
 **Dados requeridos:** Não existem dados requeridos.
 
 
@@ -143,15 +188,21 @@ Data|Versão|Descrição|Autor(es)
 ### CT010_01: Clicar para visualizar o indicadores estaduais.
 
 **Descrição:**  Este caso de teste verificará se o usuário foi redirecionado de forma correta para a pagina onde serão apresentadas as informações estaduais relacionadas a cultura.
+
 **Pré condições:** Selecionar a opção para visualizar os indicadores estaduais.
+
 **Pós condições:** O sistema exibirá informações estaduais relacionadas a cultura.
+
 **Dados requeridos:** não existem dados requeridos.
 
 ### CT010_02: Verificar se os dados foram apresentados é diferente de nulos.
 
 **Descrição:** Este caso de teste irá verificar se todos os dados são diferentes de null.
+
 **Pré condições:** Não existem pré condições.
+
 **Pós condições:** O sistema deve apresentar os dados que forem diferente de nulos para o usuário.
+
 **Dados requeridos:** Não existem dados requeridos.
 
 ## UC11 Visualizar indicadores municipais
@@ -159,13 +210,19 @@ Data|Versão|Descrição|Autor(es)
 ### CT011_01: Clicar para visualizar o indicadores municipais.
 
 **Descrição:**  Este caso de teste verificará se o usuário foi redirecionado de forma correta para a pagina onde serão apresentadas as informações municipais relacionadas a cultura.
+
 **Pré condições:** Selecionar a opção para visualizar os indicadores municipais.
+
 **Pós condições:** O sistema exibirá informações municipais relacionadas a cultura.
+
 **Dados requeridos:** não existem dados requeridos.
 
 ### CT011_02: Verificar se os dados foram apresentados é diferente de nulos.
 
 **Descrição:** Este caso de teste irá verificar se todos os dados são diferentes de null.
+
 **Pré condições:** Não existem pré condições.
+
 **Pós condições:** O sistema deve apresentar os dados que forem diferente de nulos para o usuário.
+
 **Dados requeridos:** Não existem dados requeridos.
