@@ -99,17 +99,37 @@ Data|Versão|Descrição|Autor(es)
 
 **Pós Condição:** O indicador é visualizado.
 
-## UC05: Visualizar indicadores de Espaços
+## UC06: Visualizar indicadores de Espaços
 
 **Descrição:** Este caso de uso permite ao cidadão visualizar os indicadores de espaços culturais.
 
-**Ator principal: ** Cidadão.
+**Ator principal:** Cidadão.
 
 **Pré Condições:** Conexão com a internet.
 
 **Fluxo principal:** Este caso se inicia quando o cidadão clica no campo "Espaços culturais", localizado "a designar" do site.
 
  - **FP01** - O cidadão seleciona na opção "Espaços culturais".
+ - **FP02** - O sistema abre uma nova guia ou aba que mostrará as opções de indicadores, para visualização.
+ - **FP03** - Um indicador é selecionado.
+ - **FP04** - O indicador é apresentado na tela.
+ - **FP05** - O caso de uso é encerrado.
+
+**Fluxo alternativo:** Este caso de uso não possui fluxo alternativo.
+
+**Pós Condição:** O indicador é visualizado.
+
+## UC07: Visualizar indicadores de Eventos
+
+**Descrição:** Este caso de uso permite ao cidadão visualizar os indicadores relacionados aos eventos culturais.
+
+**Ator principal:** Cidadão.
+
+**Pré Condições:** Conexão com a internet.
+
+**Fluxo principal:** Este caso se inicia quando o cidadão clica no campo "Eventos", localizado "a designar" do site.
+
+ - **FP01** - O cidadão clica no campo "Eventos".
  - **FP02** - O sistema abre uma nova guia ou aba que mostrará as opções de indicadores, para visualização.
  - **FP03** - Um indicador é selecionado.
  - **FP04** - O indicador é apresentado na tela.
