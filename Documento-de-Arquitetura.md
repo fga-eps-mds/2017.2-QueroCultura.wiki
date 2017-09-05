@@ -93,3 +93,5 @@ Pode-se repartir a visão lógica em quatro fardos sendo eles: Model, View, Temp
 - **Template** - Responsável pela iteração com o usuário, conterá as telas de apresentação dos indicadores, tela de apresentação do mapa de atualizações em tempo real e as demais páginas do sistema. 
 
 - **View** - Vai ser incumbida de gerenciar e fazer a comunicação entre as demais parte do sistema, alimentando as classes da Model através dos dados recebidos da "DAO" para que se possa por meio dos Templates apresentar as informações que o usuário deseja.  
+
+Destacando que como estamos utilizando o framework Django para desenvolver o projeto podemos ter aplicações desenvolvidas para a maioria dos indicadores e o mapa, o que nos levaria a ter uma estrutura de fardos como a descrita a cima para cada aplicação. 
