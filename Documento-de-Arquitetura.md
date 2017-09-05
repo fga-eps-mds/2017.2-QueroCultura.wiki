@@ -6,6 +6,7 @@ Data|Versão|Descrição|Autor(es)
 ---- |----------------------- |--------------------|-----------
 25/08/2017 | 1.o | Abertura do Documento | Caio Oliveira de Moraes,	Cleber José de Castro Júnior, Iago Neres Oliveira, Igor Guimarães Veludo,	Lucas Pereira de Andrade Macêdo,	Lucas Siqueira Rodrigues, Matheus Rodrigues do Nascimento.
 03/09/2017 | 1.1| Adição da Introdução, Objetivo, Escopo, Visão geral e parte da Representação arquitetural | Lucas Pereira de Andrade Macêdo
+05/09/2017 | 1.2|Adição da visão de casos de uso |Lucas Siqueira Rodrigues
 
 ## 1. Introdução
 --------------------------- 
@@ -32,3 +33,45 @@ Descrição das camadas de dados do MVT:
 > - **Model:** Está camada é responsável por gerir e modelar os dados tendo como principais funções controlar o estado dos dados, responder a instruções para mudança de estado de dados e modelar e gerenciar os dados do problema que se quer solucionar.
 > - **View:** É a camada encarregada de interpretar entradas vindas de outros sistemas ou da interface do próprio sistema(Template), distribuindo comandos que geram atualização, busca de dados ou requisições em outras partes do próprio sistema ou de outro sistema que esteja sendo consumido fazendo uso dos objetos definidos na camada de modelo(Model), tais comandos podem ser utilizados pela camada de visualização(Template) para interação. 
 > - **Template:** Camada incumbida retornar a visão para o usuário sendo responsável por todas as iterações que dizem respeito a ele. É composta de HTML, CSS e javascript, havendo possibilidade do uso de outras tecnologias menos conhecidas. Na maioria dos casos todas as tecnologias usadas são focadas na apresentação da aplicação ao usuário facilitando a iteração. 
+
+# 3. Visão de casos de uso:
+------------------------------------
+### 3.1 Atores:
+
+**Cidadão:** O cidadão pode visualizar o mapa em tempo real, compartilhar indicadores em redes sociais, visualizar indicadores de projetos, espaços, eventos, museus, bibliotecas, agentes. Visualizar indicadores nacionais,estaduais, municipais e mistos.
+
+**Sistema:** O sistema será responsável por atualizar os dados brutos do sistema e refina-los.
+
+### 3.2 Diagrama de casos de uso:
+====================================
+### 3.3 Descrição dos casos de uso: 
+
+**UC1 Visualizar o mapa em tempo real:** Essa funcionalidade permite o usuário visualizar o mapa do brasil em tempo real de acordo com edições que acontecerem em eventos, agentes, espaços e projetos da plataforma mapas culturais
+
+**UC2 Compartilhar indicadores em redes sociais:** Essa funcionalidade permite o usuário compartilhar informações sobre um indicador cultural.
+
+**UC3 Visualizar indicadores de projetos:** Essa funcionalidade permite ao usuário visualizar informações relacionadas aos projetos.
+
+**UC4 Visualizar indicadores de espaços:** Essa funcionalidade permite ao usuário visualizar informações relacionas aos espaços.
+
+**UC5 Visualizar indicadores de eventos:** Essa funcionalidade permite ao usuário visualizar informações relacionas aos eventos.
+
+**UC6 Visualizar indicadores de museus:** Essa funcionalidade permite ao usuário visualizar informações relacionas aos museus.
+
+**UC7 Visualizar indicadores de bibliotecas:** Essa funcionalidade permite ao usuário visualizar informações relacionas as bibliotecas.
+
+**UC8 Visualizar indicadores de agentes:** Essa funcionalidade permite ao usuário visualizar informações relacionas aos agentes.
+
+**UC9 Visualizar indicadores nacionais:** Essa funcionalidade permite ao usuário visualizar informações nacionais relacionadas a cultura.
+
+**UC10 Visualizar indicadores estaduais:** Essa funcionalidade permite ao usuário visualizar informações estaduais relacionas a cultura.
+
+**UC11 Visualizar indicadores municipais:** Essa funcionalidade permite ao usuário visualizar informações municipais relacionas a cultura.
+
+**UC12 Atualizar dados brutos do sistema:** Essa funcionalidade tem o objetivo manter os dados brutos que são coletados da plataforma mapas culturais atualizados.
+
+**UC12 Atualizar dados refinados do sistema:** Essa funcionalidade tem o objetivo manter os dados que forem refinados, ou seja, filtrados para serem utilizados nos outros casos de uso atualizados.
+
+
+
+
