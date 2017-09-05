@@ -5,8 +5,9 @@
 Data|Versão|Descrição|Autor(es) 
 ---- |----------------------- |--------------------|-----------
 25/08/2017 | 1.0 | Abertura do Documento | Caio Oliveira de Moraes,	Cleber José de Castro Júnior, Iago Neres Oliveira, Igor Guimarães Veludo,	Lucas Pereira de Andrade Macêdo,	Lucas Siqueira Rodrigues, Matheus Rodrigues do Nascimento.
-03/09/2017 | 1.1| Adição da Introdução, Objetivo, Escopo, Visão geral e parte da Representação arquitetural | Lucas Pereira de Andrade Macêdo
-05/09/2017 | 1.2|Adição da visão de casos de uso |Lucas Siqueira Rodrigues
+03/09/2017 | 1.1 | Adição da Introdução, Objetivo, Escopo, Visão geral e parte da Representação arquitetural | Lucas Pereira de Andrade Macêdo
+05/09/2017 | 1.2 | Adição da visão de casos de uso |Lucas Siqueira Rodrigues
+05/09/2017 | 1.3 | Adição das metas e restrições de arquitetura e correções de coesão textual no tópico 1.3 | Lucas Pereira de Andrade Macêdo
 
 ## 1. Introdução
 --------------------------- 
@@ -72,6 +73,10 @@ Descrição das camadas de dados do MVT:
 
 **UC13 Atualizar dados refinados do sistema:** Essa funcionalidade tem o objetivo manter os dados que forem refinados, para serem utilizados nos outros casos de uso atualizados.
 
+###4. Metas e restrições de arquitetura
+--------------------------------------------------
+O sistema será funcional em navegadores de internet que tenham suporte as tecnologias HTML5, CSS3, JavaScript 1.8.x, (a designar)... . O Ambiente de desenvolvimento será o terminal de uma distribuição Linux com o auxílio de editores de texto, neste ambiente faremos uso da linguagem de programação Python além de tecnologias e ferramentas que nos permitam gerar uma visão agradável ao usuário, por exemplo CSS e JavaScript. A aplicação funcionará 100% online não sendo possível acessa-la offline, as funcionalidades serão implementadas por meio da comunicação com uma API que irá interagir com o sistema por meio de requisições para atualização e requisição de dados a base.
 
+O padrão MVT nos proporcionar uma organização que é essencial pois como a equipe é grande e tem conhecimentos bastante variados seguir um padrão é imprescindível para o sucesso do projeto. Outro ponto positivo é que na fase de desenvolvimento o MVT permitirá a todos ter um conhecimento total do que está sendo feito facilitando assim a manutenção do sistema que em tese poderá ser feita por qualquer membro da equipe dês de que ele tenha se dedicado a aprender a tecnologia.
 
 
