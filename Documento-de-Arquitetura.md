@@ -21,7 +21,7 @@ Este documento destina-se a aplicação QueroCultura, sistema desenvolvido por a
 
 ### 1.3. Visão geral
 
-O documento é disposto através de três visões de arquitetura sendo elas visão dos casos de uso, visão lógica e visão da implementação.
+O documento é disposto de acordo com três visões de arquitetura sendo elas: a visão dos casos de uso, a visão lógica e a visão da implementação.
 
 ## 2. Representação arquitetural
 ------------------------------------------
