@@ -79,5 +79,23 @@ Data|Versão|Descrição|Autor(es)
 
 **Fluxo de exceção:** Se não houver conexão com a internet ou se a conexão de internet for perdida durante o passo 3 do fluxo principal a página da rede social não será carregada na nova guia ou aba.
 
+## UC04: Visualizar indicadores de Projeto
 
+**Descrição: ** Este caso de uso permite ao cidadão visualizar os indicadores de projeto.
+
+**Ator principal: ** Cidadão.
+
+**Pré Condições: ** Conexão com a internet.
+
+**Fluxo principal: ** Este caso se inicia quando o cidadão seleciona o campo "Indicadores de Projeto", localizado "a designar" do site.
+
+ - **FP01** - O cidadão clica na opção "Indicadores de Projeto".
+ - **FP02** - O sistema abre uma nova guia ou aba que mostrará as opções de indicadores, para visualização.
+ - **FP03** - Um indicador é selecionado.
+ - **FP04** - O indicador é apresentado na tela.
+ - **FP05** - O caso de uso é encerrado.
+
+**Fluxo alternativo: ** Este caso de uso não possui fluxo alternativo.
+
+**Pós Condição: ** O indicador é visualizado.
 
