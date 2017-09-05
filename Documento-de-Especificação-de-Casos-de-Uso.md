@@ -80,6 +80,7 @@ Data|Versão|Descrição|Autor(es)
 **Fluxo de exceção:** Se não houver conexão com a internet ou se a conexão de internet for perdida durante o passo 3 do fluxo principal a página da rede social não será carregada na nova guia ou aba.
 
 ## UC05: Visualizar indicadores de Projeto
+-----------------------------------------
 
 **Descrição:** Este caso de uso permite ao cidadão visualizar os indicadores de projeto.
 
@@ -100,6 +101,7 @@ Data|Versão|Descrição|Autor(es)
 **Pós Condição:** O indicador é visualizado.
 
 ## UC06: Visualizar indicadores de Espaços
+-----------------------------------------
 
 **Descrição:** Este caso de uso permite ao cidadão visualizar os indicadores de espaços culturais.
 
@@ -120,6 +122,7 @@ Data|Versão|Descrição|Autor(es)
 **Pós Condição:** O indicador é visualizado.
 
 ## UC07: Visualizar indicadores de Eventos
+-----------------------------------------
 
 **Descrição:** Este caso de uso permite ao cidadão visualizar os indicadores relacionados aos eventos culturais.
 
@@ -140,6 +143,7 @@ Data|Versão|Descrição|Autor(es)
 **Pós Condição:** O indicador é visualizado.
 
 ## UC08: Visualizar indicadores de Museus
+-----------------------------------------
 
 **Descrição:** Este caso de uso permite ao cidadão visualizar os indicadores relacionados aos museus.
 
@@ -150,6 +154,28 @@ Data|Versão|Descrição|Autor(es)
 **Fluxo principal:** Este caso se inicia quando o cidadão clica na opção "Museu", localizado "a designar" do site.
 
  - **FP01** - O cidadão clica na opção "Museu".
+
+ - **FP02** - O sistema abre uma nova guia ou aba que mostrará as opções de indicadores, para visualização.
+ - **FP03** - Um indicador é selecionado.
+ - **FP04** - O indicador é apresentado na tela.
+ - **FP05** - O caso de uso é encerrado.
+
+**Fluxo alternativo:** Este caso de uso não possui fluxo alternativo.
+
+**Pós Condição:** O indicador é visualizado.
+
+## UC09: Visualizar indicadores de Bibliotecas
+-----------------------------------------
+
+**Descrição:** Este caso de uso permite ao cidadão visualizar os indicadores relacionados ás bibliotecas.
+
+**Ator principal:** Cidadão.
+
+**Pré Condições:** Conexão com a internet.
+
+**Fluxo principal:** Este caso se inicia quando o clica no campo "Bibliotecas", localizado "a designar" do site.
+
+ - **FP01** - O cidadão clica no campo "Bibliotecas".
 
  - **FP02** - O sistema abre uma nova guia ou aba que mostrará as opções de indicadores, para visualização.
  - **FP03** - Um indicador é selecionado.
