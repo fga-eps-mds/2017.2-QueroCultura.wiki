@@ -80,4 +80,16 @@ O sistema será funcional em navegadores de internet que tenham suporte as tecno
 
 O padrão MVT nos proporcionar uma organização que é essencial pois como a equipe é grande e tem conhecimentos bastante variados seguir um padrão é imprescindível para o sucesso do projeto. Outro ponto positivo é que na fase de desenvolvimento o MVT permitirá a todos ter um conhecimento total do que está sendo feito facilitando assim a manutenção do sistema que em tese poderá ser feita por qualquer membro da equipe dês de que ele tenha se dedicado a aprender a tecnologia.
 
+### 5. Visões arquiteturais
+--------------------------------------------------
+## 5.1. Visão lógica
 
+Pode-se repartir a visão lógica em quatro fardos sendo eles: Model, View, Template e uma especie de DAO para controlar as transações com a API MapasCulturais.
+
+- **Model** - Será a representação das entidades que fazem parte do sistema como por exemplo classes que irão representar os indicadores, a classe que vai simbolizar o mapa de atualizações em tempo real, entre outras necessidades de  representação dentro do projeto.
+
+- **"DAO"** - Contará com as com as classes que farão a comunicação da aplicação com a API MapasCulturais encapsulando as operações e oferecendo ao resto da aplicação acesso aos dados que requisitarem.
+
+- **Template** - Responsável pela iteração com o usuário, conterá as telas de apresentação dos indicadores, tela de apresentação do mapa de atualizações em tempo real e as demais páginas do sistema. 
+
+- **View** - Vai ser incumbida de gerenciar e fazer a comunicação entre as demais parte do sistema, alimentando as classes da Model através dos dados recebidos da "DAO" para que se possa por meio dos Templates apresentar as informações que o usuário deseja.  
