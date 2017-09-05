@@ -39,6 +39,7 @@ Descrição das camadas de dados do MVT:
 ## 3. Visão de casos de uso:
 ------------------------------------
 ### 3.1 Atores:
+[[images/atores.png]]
 
 **Cidadão:** O cidadão pode visualizar o mapa em tempo real, compartilhar indicadores em redes sociais, visualizar indicadores de projetos, espaços, eventos, museus, bibliotecas, agentes. Visualizar indicadores nacionais,estaduais, municipais e mistos.
 
