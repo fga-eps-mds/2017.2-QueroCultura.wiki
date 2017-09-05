@@ -2,7 +2,7 @@
 
 ## Histórico de Revisão
 -------------------------
-Data|Versão|Descrição|Autor(es) 
+Data|Versão|Descrição |Autor(es) 
 ---- |----------------------- |--------------------|-----------
 25/08/2017 | 1 | Abertura do Documento | Caio Oliveira de Moraes,	Cleber José de Castro Júnior, Iago Neres Oliveira, Igor Guimarães Veludo,	Lucas Pereira de Andrade Macêdo,	Lucas Siqueira Rodrigues, Matheus Rodrigues do Nascimento.
 03/09/2017 | 1.1| UC01 | Lucas Siqueira Rodrigues
