@@ -11,7 +11,7 @@ Data|Versão|Descrição|Autor(es)
 2/09/2017|1.6|Atualização visual do documento, Criação do tópico: Recursos do produto, Atualização no tópico recursos do produto, Atualização na visão geral do produto, Atualização dos tópicos 2.3 e 6| Lucas Siqueira Rodrigues
 3/09/2017|1.7|Atualização do objetivo, escopo e introdução| Caio Oliveira de Moraes
 3/09/2017|1.8|Atualização da visão geral da solução| Cleber José de Castro Júnior
-
+3/09/2017|1.9|Atualização da descrição do usuário, Atualização do tópicos 2.2| Matheus Rodrigues do Nascimento
 
 
 ## 1. Introdução
