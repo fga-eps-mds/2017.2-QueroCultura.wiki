@@ -11,6 +11,7 @@ Data|Versão|Descrição |Autor(es)
 04/09/2017 | 1.4| UC04 | Lucas Pereira de Andrade Macêdo
 04/09/2017 | 1.5| Correção do UC02 | Caio Oliveira de Moraes
 05/09/2017 | 1.6| UC05, UC06, UC07, UC08, UC09, UC10, UC11, UC12 | Matheus Rodrigues
+06/09/2017 |1.7| Atualizando UC03 | Cleber José de Castro Júnior
 
 ## UC01: Visualizar o mapa em tempo real
 -----------------------------------------
@@ -44,11 +45,11 @@ Data|Versão|Descrição |Autor(es)
 ## UC03: Atualizar dados refinados
 --------------------
 
-**Descrição:** Este caso de uso permite ao sistema atualizar os dados que foram refinados.
+**Descrição:** Este caso de uso permite ao sistema atualizar os dados que foram refinados com base nos dados brutos da API QueroCultura.
 
 **Ator Principal:** Sistema.
 
-**Pré Condições:** Dados refinados devem estar prontos para serem atualizados.
+**Pré Condições:** Os dados brutos da API QueroCultura devem ter sido atualizados.
 
 **Fluxo Principal:** Este caso de uso se inicia quando um novo dado refinado torna-se disponível para o sistema.
 
