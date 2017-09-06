@@ -82,16 +82,16 @@ Data|Versão|Descrição |Autor(es)
 **Fluxo de exceção:** Se não houver conexão com a internet ou se a conexão de internet for perdida durante o passo 3 do fluxo principal a página da rede social não será carregada na nova guia ou aba.
 
 
-## UC05: Visualizar indicadores de Projeto
+## UC05: Visualizar indicadores de Projetos culturais
 -----------------------------------------
 
-**Descrição:** Este caso de uso permite ao cidadão visualizar os indicadores de projeto.
+**Descrição:** Este caso de uso permite ao cidadão visualizar os indicadores de projetos.
 
 **Ator principal:** Cidadão.
 
-**Pré Condições:** "a designar"
+**Pré Condições:** O usuário deverá ter clicado na aba Projetos.
 
-**Fluxo principal:** Este caso se inicia quando o cidadão clica no campo "Indicadores de Projeto", localizado "a designar" do site.
+**Fluxo principal:** Este caso se inicia quando o usuário clica na aba "Projeto", localizado abaixo do nome da aplicação.
 
 > - **1.** - O sistema abre uma nova guia ou aba que mostrará as opções de indicadores, para visualização.
 > - **2.** - Um indicador é selecionado.
@@ -102,16 +102,16 @@ Data|Versão|Descrição |Autor(es)
 
 **Fluxo de exceção:** Se não houver conexão com a internet ou se a conexão de internet for perdida durante o passo 3 do fluxo principal indicador não será carregado na nova guia ou aba.
 
-## UC06: Visualizar indicadores de Espaços
+## UC06: Visualizar indicadores de Pontos de Cultura
 -----------------------------------------
 
-**Descrição:** Este caso de uso permite ao cidadão visualizar os indicadores de espaços culturais.
+**Descrição:** Este caso de uso permite ao cidadão visualizar os indicadores de pontos de cultura.
 
 **Ator principal:** Cidadão.
 
-**Pré Condições:** "a designar"
+**Pré Condições:** O usuário deverá ter clicado na aba Espaços e selecionado a opção "Pontos de cultura", no menu dropdown.
 
-**Fluxo principal:** Este caso se inicia quando o cidadão clica no campo "Espaços culturais", localizado "a designar" do site.
+**Fluxo principal:** Este caso se inicia quando o usuário clica na "Pontos de cultura", localizado no menu dropdown de "Espaços".
 
 > - **1** - O sistema abre uma nova guia ou aba que mostrará as opções de indicadores, para visualização.
 > - **2** - Um indicador é selecionado.
@@ -129,9 +129,9 @@ Data|Versão|Descrição |Autor(es)
 
 **Ator principal:** Cidadão.
 
-**Pré Condições:** "a designar"
+**Pré Condições:** O usuário deverá ter clicado na aba "Eventos".
 
-**Fluxo principal:** Este caso se inicia quando o cidadão clica no campo "Eventos", localizado "a designar" do site.
+**Fluxo principal:** Este caso se inicia quando o usuário clica na aba "Eventos", localizado abaixo do nome da aplicação.
 
 > - **1** - O sistema abre uma nova guia ou aba que mostrará as opções de indicadores, para visualização.
 > - **2** - Um indicador é selecionado.
@@ -149,9 +149,9 @@ Data|Versão|Descrição |Autor(es)
 
 **Ator principal:** Cidadão.
 
-**Pré Condições:** "a designar"
+**Pré Condições:** O usuário deverá ter clicado na aba "Espaços" e selecionado a opção "Museus" do menu dropdown.
 
-**Fluxo principal:** Este caso se inicia quando o cidadão clica na opção "Museu", localizado "a designar" do site.
+**Fluxo principal:** Este caso se inicia quando o usuário clica na opção "Museus", localizado no menu dropdown "Espaços".
 
 > - **1** - O sistema abre uma nova guia ou aba que mostrará as opções de indicadores, para visualização.
 > - **2** - Um indicador é selecionado.
@@ -169,9 +169,9 @@ Data|Versão|Descrição |Autor(es)
 
 **Ator principal:** Cidadão.
 
-**Pré Condições:** "a designar"
+**Pré Condições:** O usuário deve ter clicado na aba "Espaços" e selecionado a opção "Bibliotecas", no menu dropdown.
 
-**Fluxo principal:** Este caso se inicia quando o clica no campo "Bibliotecas", localizado "a designar" do site.
+**Fluxo principal:** Este caso se inicia quando o usuário clica na opção "Bibliotecas", localizado no menu dropdown "Espaços".
 
 > - **1** - O sistema abre uma nova guia ou aba que mostrará as opções de indicadores, para visualização.
 > - **2** - Um indicador é selecionado.
@@ -182,16 +182,16 @@ Data|Versão|Descrição |Autor(es)
 
 **Fluxo de exceção:** Se não houver conexão com a internet ou se a conexão de internet for perdida durante o passo 3 do fluxo principal indicador não será carregado na nova guia ou aba.
 
-## UC10: Visualizar indicadores de Agentes
+## UC10: Visualizar indicadores de Agentes Culturais
 -----------------------------------------
 
 **Descrição:** Este caso de uso permite ao cidadão visualizar os indicadores relacionados aos agentes.
 
 **Ator principal:** Cidadão.
 
-**Pré Condições:** "a designar"
+**Pré Condições:** O usuário deverá ter clicado na aba "Agentes Culturais".
 
-**Fluxo principal:** Este caso se inicia quando o cidadão clica no campo "Agentes", localizado "a designar" do site.
+**Fluxo principal:** Este caso se inicia quando o usuário clica na opção "Agentes Culturais", localizado abaixo do nome da aplicação.
 
 > - **1** - O sistema abre uma nova guia ou aba que mostrará as opções de indicadores, para visualização.
 > - **2** - Um indicador é selecionado.
@@ -209,9 +209,9 @@ Data|Versão|Descrição |Autor(es)
 
 **Ator principal:** Cidadão.
 
-**Pré Condições:** "a designar"
+**Pré Condições:** O usuário deve ter clicado na aba "Indicadores Nacionais".
 
-**Fluxo principal:** Este caso se inicia quando o cidadão clica o campo "Indicadores Nacionais", localizado "a designar" do site.
+**Fluxo principal:** Este caso se inicia quando o usuário clica na opção "Indicadores Nacionais", localizado abaixo do nome da aplicação.
 
 > - **1** - O sistema abre uma nova guia ou aba que mostrará as opções de indicadores, para visualização.
 > - **2** - Um indicador é selecionado.
@@ -229,9 +229,9 @@ Data|Versão|Descrição |Autor(es)
 
 **Ator principal:** Cidadão.
 
-**Pré Condições:** "a designar"
+**Pré Condições:** O usuário deverá ter clicado na aba "Indicadores Estaduais".
 
-**Fluxo principal:** Este caso se inicia quando o cidadão clica no campo "Indicadores Estaduais", localizado "a designar" do site.
+**Fluxo principal:** Este caso se inicia quando o usuário clica na opção "Indicadores Estaduais", localizado abaixo do nome da aplicação.
 
 > - **1** - O sistema abre uma nova guia ou aba que mostrará as opções de indicadores, para visualização.
 > - **2** - Um indicador é selecionado.
@@ -242,16 +242,16 @@ Data|Versão|Descrição |Autor(es)
 
 **Fluxo de exceção:** Se não houver conexão com a internet ou se a conexão de internet for perdida durante o passo 3 do fluxo principal indicador não será carregado na nova guia ou aba.
 
-## UC12: Visualizar indicadores municipais
+## UC13: Visualizar indicadores municipais
 -----------------------------------------
 
 **Descrição:** Este caso de uso permite ao cidadão visualizar os indicadores municipais.
 
 **Ator principal:** Cidadão.
 
-**Pré Condições:** "a designar"
+**Pré Condições:** O usuário deverá ter clicado na aba "Indicadores Municipais".
 
-**Fluxo principal:** Este caso se inicia quando o cidadão clica no campo "Indicadores Municipais", localizado "a designar" do site.
+**Fluxo principal:** Este caso se inicia quando o usuário clica na opção "Indicadores Municipais", localizado abaixo do nome da aplicação.
 
 > - **1** - O sistema abre uma nova guia ou aba que mostrará as opções de indicadores, para visualização.
 > - **2** - Um indicador é selecionado.
