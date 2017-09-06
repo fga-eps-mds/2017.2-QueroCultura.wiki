@@ -85,13 +85,13 @@ Data|Versão|Descrição |Autor(es)
 ## UC05: Visualizar indicadores de Projetos culturais
 -----------------------------------------
 
-**Descrição:** Este caso de uso permite ao cidadão visualizar os indicadores de projetos.
+**Descrição:** Este caso de uso permite ao cidadão visualizar os indicadores de projetos culturais.
 
 **Ator principal:** Cidadão.
 
-**Pré Condições:** O usuário deverá ter clicado na aba Projetos.
+**Pré Condições:** O usuário deverá ter clicado na aba "Projetos".
 
-**Fluxo principal:** Este caso se inicia quando o usuário clica na aba "Projeto", localizado abaixo do nome da aplicação.
+**Fluxo principal:** Este caso se inicia quando o usuário clica na aba "Projetos", localizado abaixo do nome da aplicação.
 
 > - **1.** - O sistema abre uma nova guia ou aba que mostrará as opções de indicadores, para visualização.
 > - **2.** - Um indicador é selecionado.
@@ -109,9 +109,9 @@ Data|Versão|Descrição |Autor(es)
 
 **Ator principal:** Cidadão.
 
-**Pré Condições:** O usuário deverá ter clicado na aba Espaços e selecionado a opção "Pontos de cultura", no menu dropdown.
+**Pré Condições:** O usuário deverá ter clicado na aba "Espaços" e selecionado a opção "Pontos de cultura", no menu dropdown.
 
-**Fluxo principal:** Este caso se inicia quando o usuário clica na "Pontos de cultura", localizado no menu dropdown de "Espaços".
+**Fluxo principal:** Este caso se inicia quando o usuário clica na aba "Pontos de cultura", localizado no menu dropdown de "Espaços".
 
 > - **1** - O sistema abre uma nova guia ou aba que mostrará as opções de indicadores, para visualização.
 > - **2** - Um indicador é selecionado.
@@ -209,7 +209,7 @@ Data|Versão|Descrição |Autor(es)
 
 **Ator principal:** Cidadão.
 
-**Pré Condições:** O usuário deve ter clicado na aba "Indicadores Nacionais".
+**Pré Condições:** O usuário deverá ter clicado na aba "Indicadores Nacionais".
 
 **Fluxo principal:** Este caso se inicia quando o usuário clica na opção "Indicadores Nacionais", localizado abaixo do nome da aplicação.
 
