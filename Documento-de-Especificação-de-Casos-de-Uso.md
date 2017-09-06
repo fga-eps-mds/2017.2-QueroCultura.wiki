@@ -11,11 +11,11 @@ Data|Versão|Descrição |Autor(es)
 04/09/2017 | 1.4| UC04 | Lucas Pereira de Andrade Macêdo
 04/09/2017 | 1.5| Correção do UC02 | Caio Oliveira de Moraes
 05/09/2017 | 1.6| UC05, UC06, UC07, UC08, UC09, UC10, UC11, UC12 | Matheus Rodrigues
-06/09/2017 |1.7| Atualizando UC03 | Cleber José de Castro Júnior
+06/09/2017 |1.7| Atualizando UC01, UC03 | Cleber José de Castro Júnior
 
-## UC01: Visualizar o mapa em tempo real
+## UC01: Visualizar o mapa de atualizações em tempo real
 -----------------------------------------
-**Descrição:** Este caso de uso permite ao usuário visualizar o mapa do brasil interagindo com novas atualizações.
+**Descrição:** Este caso de uso permite ao usuário visualizar o mapa do Brasil, com interações de acordo com as atualizações em tempo real de informações culturais.
 
 **Ator Principal:** Cidadão.
 
