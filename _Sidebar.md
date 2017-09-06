@@ -5,6 +5,7 @@
 
 ## **Gerência de Projeto**
 
+* [Cronograma](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/wiki/Cronograma)
 * [Termo de Abertura](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/wiki/Termo-de-Abertura-do-Projeto)
 * [Estrutura Analítica do Projeto](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Estrutura-Anal%C3%ADtica-do-Projeto)
 * [Plano de Gerenciamento do Projeto](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/wiki/Plano-de-Gerenciamento-do-Projeto)
