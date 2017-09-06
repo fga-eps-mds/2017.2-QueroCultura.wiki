@@ -80,6 +80,7 @@ Data|Versão|Descrição |Autor(es)
 
 **Fluxo de exceção:** Se não houver conexão com a internet ou se a conexão de internet for perdida durante o passo 3 do fluxo principal a página da rede social não será carregada na nova guia ou aba.
 
+
 ## UC05: Visualizar indicadores de Projeto
 -----------------------------------------
 
@@ -87,19 +88,18 @@ Data|Versão|Descrição |Autor(es)
 
 **Ator principal:** Cidadão.
 
-**Pré Condições:** Conexão com a internet.
+**Pré Condições:** "a designar"
 
 **Fluxo principal:** Este caso se inicia quando o cidadão clica no campo "Indicadores de Projeto", localizado "a designar" do site.
 
- - **FP01** - O cidadão seleciona a opção "Indicadores de Projeto".
- - **FP02** - O sistema abre uma nova guia ou aba que mostrará as opções de indicadores, para visualização.
- - **FP03** - Um indicador é selecionado.
- - **FP04** - O indicador é apresentado na tela.
- - **FP05** - O caso de uso é encerrado.
+> - **1.** - O sistema abre uma nova guia ou aba que mostrará as opções de indicadores, para visualização.
+> - **2.** - Um indicador é selecionado.
+> - **3.** - O indicador selecionado é apresentado na tela.
+> - **4.** - O caso de uso é encerrado.
 
 **Fluxo alternativo:** Este caso de uso não possui fluxo alternativo.
 
-**Pós Condição:** O indicador é visualizado.
+**Fluxo de exceção:** Se não houver conexão com a internet ou se a conexão de internet for perdida durante o passo 3 do fluxo principal indicador não será carregado na nova guia ou aba.
 
 ## UC06: Visualizar indicadores de Espaços
 -----------------------------------------
@@ -108,19 +108,18 @@ Data|Versão|Descrição |Autor(es)
 
 **Ator principal:** Cidadão.
 
-**Pré Condições:** Conexão com a internet.
+**Pré Condições:** "a designar"
 
 **Fluxo principal:** Este caso se inicia quando o cidadão clica no campo "Espaços culturais", localizado "a designar" do site.
 
- - **FP01** - O cidadão seleciona na opção "Espaços culturais".
- - **FP02** - O sistema abre uma nova guia ou aba que mostrará as opções de indicadores, para visualização.
- - **FP03** - Um indicador é selecionado.
- - **FP04** - O indicador é apresentado na tela.
- - **FP05** - O caso de uso é encerrado.
+> - **1** - O sistema abre uma nova guia ou aba que mostrará as opções de indicadores, para visualização.
+> - **2** - Um indicador é selecionado.
+> - **3** - O indicador selecionado é apresentado na tela.
+> - **4** - O caso de uso é encerrado.
 
 **Fluxo alternativo:** Este caso de uso não possui fluxo alternativo.
 
-**Pós Condição:** O indicador é visualizado.
+**Fluxo de exceção:** Se não houver conexão com a internet ou se a conexão de internet for perdida durante o passo 3 do fluxo principal indicador não será carregado na nova guia ou aba.
 
 ## UC07: Visualizar indicadores de Eventos
 -----------------------------------------
@@ -129,19 +128,18 @@ Data|Versão|Descrição |Autor(es)
 
 **Ator principal:** Cidadão.
 
-**Pré Condições:** Conexão com a internet.
+**Pré Condições:** "a designar"
 
 **Fluxo principal:** Este caso se inicia quando o cidadão clica no campo "Eventos", localizado "a designar" do site.
 
- - **FP01** - O cidadão clica no campo "Eventos".
- - **FP02** - O sistema abre uma nova guia ou aba que mostrará as opções de indicadores, para visualização.
- - **FP03** - Um indicador é selecionado.
- - **FP04** - O indicador é apresentado na tela.
- - **FP05** - O caso de uso é encerrado.
+> - **1** - O sistema abre uma nova guia ou aba que mostrará as opções de indicadores, para visualização.
+> - **2** - Um indicador é selecionado.
+> - **3** - O indicador selecionado é apresentado na tela.
+> - **4** - O caso de uso é encerrado.
 
 **Fluxo alternativo:** Este caso de uso não possui fluxo alternativo.
 
-**Pós Condição:** O indicador é visualizado.
+**Fluxo de exceção:** Se não houver conexão com a internet ou se a conexão de internet for perdida durante o passo 3 do fluxo principal indicador não será carregado na nova guia ou aba.
 
 ## UC08: Visualizar indicadores de Museus
 -----------------------------------------
@@ -150,20 +148,18 @@ Data|Versão|Descrição |Autor(es)
 
 **Ator principal:** Cidadão.
 
-**Pré Condições:** Conexão com a internet.
+**Pré Condições:** "a designar"
 
 **Fluxo principal:** Este caso se inicia quando o cidadão clica na opção "Museu", localizado "a designar" do site.
 
- - **FP01** - O cidadão clica na opção "Museu".
-
- - **FP02** - O sistema abre uma nova guia ou aba que mostrará as opções de indicadores, para visualização.
- - **FP03** - Um indicador é selecionado.
- - **FP04** - O indicador é apresentado na tela.
- - **FP05** - O caso de uso é encerrado.
+> - **1** - O sistema abre uma nova guia ou aba que mostrará as opções de indicadores, para visualização.
+> - **2** - Um indicador é selecionado.
+> - **3** - O indicador selecionado é apresentado na tela.
+> - **4** - O caso de uso é encerrado.
 
 **Fluxo alternativo:** Este caso de uso não possui fluxo alternativo.
 
-**Pós Condição:** O indicador é visualizado.
+**Fluxo de exceção:** Se não houver conexão com a internet ou se a conexão de internet for perdida durante o passo 3 do fluxo principal indicador não será carregado na nova guia ou aba.
 
 ## UC09: Visualizar indicadores de Bibliotecas
 -----------------------------------------
@@ -172,20 +168,18 @@ Data|Versão|Descrição |Autor(es)
 
 **Ator principal:** Cidadão.
 
-**Pré Condições:** Conexão com a internet.
+**Pré Condições:** "a designar"
 
 **Fluxo principal:** Este caso se inicia quando o clica no campo "Bibliotecas", localizado "a designar" do site.
 
- - **FP01** - O cidadão clica no campo "Bibliotecas".
-
- - **FP02** - O sistema abre uma nova guia ou aba que mostrará as opções de indicadores, para visualização.
- - **FP03** - Um indicador é selecionado.
- - **FP04** - O indicador é apresentado na tela.
- - **FP05** - O caso de uso é encerrado.
+> - **1** - O sistema abre uma nova guia ou aba que mostrará as opções de indicadores, para visualização.
+> - **2** - Um indicador é selecionado.
+> - **3** - O indicador selecionado é apresentado na tela.
+> - **4** - O caso de uso é encerrado.
 
 **Fluxo alternativo:** Este caso de uso não possui fluxo alternativo.
 
-**Pós Condição:** O indicador é visualizado.
+**Fluxo de exceção:** Se não houver conexão com a internet ou se a conexão de internet for perdida durante o passo 3 do fluxo principal indicador não será carregado na nova guia ou aba.
 
 ## UC10: Visualizar indicadores de Agentes
 -----------------------------------------
@@ -194,20 +188,18 @@ Data|Versão|Descrição |Autor(es)
 
 **Ator principal:** Cidadão.
 
-**Pré Condições:** Conexão com a internet.
+**Pré Condições:** "a designar"
 
 **Fluxo principal:** Este caso se inicia quando o cidadão clica no campo "Agentes", localizado "a designar" do site.
 
- - **FP01** - O cidadão clica no campo "Agentes".
-
- - **FP02** - O sistema abre uma nova guia ou aba que mostrará as opções de indicadores, para visualização.
- - **FP03** - Um indicador é selecionado.
- - **FP04** - O indicador é apresentado na tela.
- - **FP05** - O caso de uso é encerrado.
+> - **1** - O sistema abre uma nova guia ou aba que mostrará as opções de indicadores, para visualização.
+> - **2** - Um indicador é selecionado.
+> - **3** - O indicador selecionado é apresentado na tela.
+> - **4** - O caso de uso é encerrado.
 
 **Fluxo alternativo:** Este caso de uso não possui fluxo alternativo.
 
-**Pós Condição:** O indicador é visualizado.
+**Fluxo de exceção:** Se não houver conexão com a internet ou se a conexão de internet for perdida durante o passo 3 do fluxo principal indicador não será carregado na nova guia ou aba.
 
 ## UC11: Visualizar indicadores nacionais
 -----------------------------------------
@@ -216,20 +208,18 @@ Data|Versão|Descrição |Autor(es)
 
 **Ator principal:** Cidadão.
 
-**Pré Condições:** Conexão com a internet.
+**Pré Condições:** "a designar"
 
 **Fluxo principal:** Este caso se inicia quando o cidadão clica o campo "Indicadores Nacionais", localizado "a designar" do site.
 
- - **FP01** - O cidadão clica no campo "Indicadores Nacionais".
-
- - **FP02** - O sistema abre uma nova guia ou aba que mostrará as opções de indicadores, para visualização.
- - **FP03** - Um indicador é selecionado.
- - **FP04** - O indicador é apresentado na tela.
- - **FP05** - O caso de uso é encerrado.
+> - **1** - O sistema abre uma nova guia ou aba que mostrará as opções de indicadores, para visualização.
+> - **2** - Um indicador é selecionado.
+> - **3** - O indicador selecionado é apresentado na tela.
+> - **4** - O caso de uso é encerrado.
 
 **Fluxo alternativo:** Este caso de uso não possui fluxo alternativo.
 
-**Pós Condição:** O indicador é visualizado.
+**Fluxo de exceção:** Se não houver conexão com a internet ou se a conexão de internet for perdida durante o passo 3 do fluxo principal indicador não será carregado na nova guia ou aba.
 
 ## UC12: Visualizar indicadores estaduais
 -----------------------------------------
@@ -238,20 +228,18 @@ Data|Versão|Descrição |Autor(es)
 
 **Ator principal:** Cidadão.
 
-**Pré Condições:** Conexão com a internet.
+**Pré Condições:** "a designar"
 
 **Fluxo principal:** Este caso se inicia quando o cidadão clica no campo "Indicadores Estaduais", localizado "a designar" do site.
 
- - **FP01** - O cidadão clica no campo "Indicadores Estaduais".
-
- - **FP02** - O sistema abre uma nova guia ou aba que mostrará as opções de indicadores, para visualização.
- - **FP03** - Um indicador é selecionado.
- - **FP04** - O indicador é apresentado na tela.
- - **FP05** - O caso de uso é encerrado.
+> - **1** - O sistema abre uma nova guia ou aba que mostrará as opções de indicadores, para visualização.
+> - **2** - Um indicador é selecionado.
+> - **3** - O indicador selecionado é apresentado na tela.
+> - **4** - O caso de uso é encerrado.
 
 **Fluxo alternativo:** Este caso de uso não possui fluxo alternativo.
 
-**Pós Condição:** O indicador é visualizado.
+**Fluxo de exceção:** Se não houver conexão com a internet ou se a conexão de internet for perdida durante o passo 3 do fluxo principal indicador não será carregado na nova guia ou aba.
 
 ## UC12: Visualizar indicadores municipais
 -----------------------------------------
@@ -260,17 +248,15 @@ Data|Versão|Descrição |Autor(es)
 
 **Ator principal:** Cidadão.
 
-**Pré Condições:** Conexão com a internet.
+**Pré Condições:** "a designar"
 
 **Fluxo principal:** Este caso se inicia quando o cidadão clica no campo "Indicadores Municipais", localizado "a designar" do site.
 
- - **FP01** - O cidadão clica no campo "Indicadores Municipais".
-
- - **FP02** - O sistema abre uma nova guia ou aba que mostrará as opções de indicadores, para visualização.
- - **FP03** - Um indicador é selecionado.
- - **FP04** - O indicador é apresentado na tela.
- - **FP05** - O caso de uso é encerrado.
+> - **1** - O sistema abre uma nova guia ou aba que mostrará as opções de indicadores, para visualização.
+> - **2** - Um indicador é selecionado.
+> - **3** - O indicador selecionado é apresentado na tela.
+> - **4** - O caso de uso é encerrado.
 
 **Fluxo alternativo:** Este caso de uso não possui fluxo alternativo.
 
-**Pós Condição:** O indicador é visualizado.
+**Fluxo de exceção:** Se não houver conexão com a internet ou se a conexão de internet for perdida durante o passo 3 do fluxo principal indicador não será carregado na nova guia ou aba.
