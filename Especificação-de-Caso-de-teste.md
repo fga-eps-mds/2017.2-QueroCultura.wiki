@@ -9,8 +9,9 @@ Data|Versão|Descrição|Autor(es)
 5/09/2017|1.1|CT1,CT3,CT4,CT1CT5,CT6,CT7,CT8,CT9,CT10,CT11| Lucas Siqueira Rodrigues
 5/09/2017|1.2|CT2| Caio Oliveira de Moraes
 6/09/2017|1.3|Correção CT1,CT2 | Caio Oliveira de Moraes
+7/09/2017|1.4|Correção visual | Lucas Siqueira Rodrigues
 
-## UC1: Visualizar o mapa em tempo real
+## UC01: Visualizar o mapa em tempo real
 
 ### CT001_01: Atualizar o mapa do brasil para interagir como novas atualizações.
 
@@ -22,7 +23,7 @@ Data|Versão|Descrição|Autor(es)
 
 **Dados requeridos:** Dados contindos na plataforma Mapas Culturais.
 
-## UC2 Compartilhar indicadores em redes sociais
+## UC02 Compartilhar indicadores em redes sociais
 
 ### CT002_01: Verificar se indicadores foram compartilhado nas redes sociais
 **Descrição:** Esse caso de teste irá verificar se o indicador foi compartilhado nas redes sociais.
@@ -33,7 +34,7 @@ Data|Versão|Descrição|Autor(es)
 
 **Dados Requeridos:** Login nas redes sociais.
 
-## UC3 Visualizar indicadores de projetos
+## UC03 Visualizar indicadores de projetos
 
 ### CT003_01: Clicar para visualizar o indicador de projetos.
 
@@ -56,7 +57,7 @@ Data|Versão|Descrição|Autor(es)
 **Dados requeridos:** Não existem dados requeridos.
 
 
-## UC4 Visualizar indicadores de espaços
+## UC04 Visualizar indicadores de espaços
 
 ### CT004_01: Clicar para visualizar o indicador de espaços.
 
@@ -79,7 +80,7 @@ Data|Versão|Descrição|Autor(es)
 **Dados requeridos:** Não existem dados requeridos.
 
 
-## UC5 Visualizar indicadores de eventos
+## UC05 Visualizar indicadores de eventos
 
 ### CT005_01: Clicar para visualizar o indicador de eventos.
 
@@ -101,7 +102,7 @@ Data|Versão|Descrição|Autor(es)
 
 **Dados requeridos:** Não existem dados requeridos.
 
-## UC6 Visualizar indicadores de museus
+## UC06 Visualizar indicadores de museus
 
 ### CT006_01: Clicar para visualizar o indicador de museus.
 
@@ -123,7 +124,7 @@ Data|Versão|Descrição|Autor(es)
 
 **Dados requeridos:** Não existem dados requeridos.
 
-## UC7 Visualizar indicadores de bibliotecas
+## UC07 Visualizar indicadores de bibliotecas
 
 ### CT007_01: Clicar para visualizar o indicador de bibliotecas.
 
@@ -145,7 +146,7 @@ Data|Versão|Descrição|Autor(es)
 
 **Dados requeridos:** Não existem dados requeridos.
 
-## UC8 Visualizar indicadores de agentes
+## UC08 Visualizar indicadores de agentes
 
 ### CT008_01: Clicar para visualizar o indicador de agentes.
 
@@ -168,7 +169,7 @@ Data|Versão|Descrição|Autor(es)
 **Dados requeridos:** Não existem dados requeridos.
 
 
-## UC9 Visualizar indicadores nacionais
+## UC09 Visualizar indicadores nacionais
 
 ### CT009_01: Clicar para visualizar o indicadores nacionais.
 
