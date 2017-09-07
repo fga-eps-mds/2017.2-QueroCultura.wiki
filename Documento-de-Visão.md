@@ -14,6 +14,7 @@ Data|Versão|Descrição|Autor(es)
 3/09/2017|1.9|Atualização da descrição do usuário, Atualização do tópicos 2.2| Matheus Rodrigues do Nascimento
 7/09/2017|2.0|Atualização tópico 2.3| Lucas Siqueira Rodrigues
 7/09/2017|2.1|Atualização tópicos 1.1, 1.2, 2.3, 4.2|Iago Neres Oliveira
+7/09/2017|2.2|Atualização do tópico 4.1.perspectiva do produto|Cleber José de Castro Júnior
 
 
 ## 1. Introdução
@@ -83,7 +84,7 @@ A principal funcionalidade da aplicação é a partir de dados brutos gerar indi
 
 ### 4.1 Perspectiva do produto
 
-O projeto QueroCultura tem como objetivo trazer ao cidadão brasileiro informações sobre eventos e espaços  culturais, assim, aumentando o interesse do mesmo na cultura.
+O sistema irá oferecer de uma forma eficiente a visualização dos dados da API Mapas Culturais, que por sua vez contém dados sobre diversos eventos e espaços culturais, o projeto QueroCultura trará indicadores com informações quantitativas sobre a cultura no Brasil.
 
 ### 4.2. Declaração de posição do produto
 
