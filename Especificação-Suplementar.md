@@ -22,7 +22,7 @@ A aplicação QueroCultura tem como objetivo converter os dados do Ministério d
 
 A aplicação deve ser intuitiva, ou seja de fácil entendimento para o usuário, não necessitando nenhum tipo de treinamento para usa-la.
 
-## 2.2 Erros do sistema
+### 2.2 Erros do sistema
 
 O sistema apresentará uma mensagem informativa para o usuário acusando que ocorreu um erro e as ações a serem tomadas.
 
