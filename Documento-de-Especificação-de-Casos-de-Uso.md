@@ -31,15 +31,17 @@ Data|Versão|Descrição |Autor(es)
 ## UC02: Atualizar dados brutos do sistema
 -----------------------------------------
 
-**Descrição:** Neste caso o sistema irá obter dados da API do Ministério da Cultura para a API do QueroCultura. 
+**Descrição:** Neste caso de uso, o sistema irá atualizar os dados da API QueroCultura com base nas APIs do Mapas Culturais. 
 
 **Ator Principal:** Sistema.
 
 **Pré Condições:** Conexão com API da plataforma mapas culturais.
 
-**Fluxo Principal:** Não há.
+**Fluxo Principal:** Este caso de uso é iniciado quando um novo dado das APIs base se torna disponível.
 
 **Fluxo Alternativo:** Não há.
+
+**Fluxo de Exceção:** Se o sistema não conseguir se conectar a nenhuma API, ocorrerá uma nova tentativa. 
 
 **Pós Condição:** Dados Atualizados
 
