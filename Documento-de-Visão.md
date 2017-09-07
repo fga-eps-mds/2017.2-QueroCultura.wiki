@@ -90,7 +90,7 @@ A tabela abaixo mostra a posição do produto:
 | Posição | Descrição
 | --------------- | -------------------------------
 | Para | Ministério da Cultura e população em geral
-| Que | Deseja obter indicadores a partir dos dados brutos do Ministério da Cultura
+| Que | Deseja gerar indicadores a partir dos dados contidos no Mapas Culturais
 | O | QueroCultura
 | Que | Gera informações a partir de fatos comprovados pela analise dos dados do Ministério da Cultura
 | Ao contrário | De outras aplicações (Versalic e Mapas Culturais) que apresentam dados brutos
