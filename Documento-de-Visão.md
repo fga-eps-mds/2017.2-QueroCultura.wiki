@@ -12,7 +12,7 @@ Data|Versão|Descrição|Autor(es)
 3/09/2017|1.7|Atualização do objetivo, escopo e introdução| Caio Oliveira de Moraes
 3/09/2017|1.8|Atualização da visão geral da solução| Cleber José de Castro Júnior
 3/09/2017|1.9|Atualização da descrição do usuário, Atualização do tópicos 2.2| Matheus Rodrigues do Nascimento
-7/09/2017|2.0|Atualização tópico 2.3| Lucas Siqueira Rodrigues## ## 
+7/09/2017|2.0|Atualização tópico 2.3| Lucas Siqueira Rodrigues
 7/09/2017|2.1|Atualização tópicos 1.1, 1.2, 2.3, 4.2|Iago Neres Oliveira
 
 
