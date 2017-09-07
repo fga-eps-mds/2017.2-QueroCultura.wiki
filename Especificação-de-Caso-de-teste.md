@@ -12,7 +12,7 @@ Data|Versão|Descrição|Autor(es)
 
 ## UC1: Visualizar o mapa em tempo real
 
-### CTOO1_01: Atualizar o mapa do brasil para interagir como novas atualizações.
+### CT001_01: Atualizar o mapa do brasil para interagir como novas atualizações.
 
 **Descrição:** Esse caso de teste verificará se existem novas atualizações na plataforma Mapas Culturais para que o mapa possa interagir da melhor forma.
 
