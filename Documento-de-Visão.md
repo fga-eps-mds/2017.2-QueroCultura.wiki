@@ -31,7 +31,7 @@ O projeto QueroCultura tem como principal objetivo transformar os dados brutos f
 O documento possui a estrutura das características de forma geral do projeto, ou seja, por quais motivos foi criado, quem atende, seus requisitos, os envolvidos e as funcionalidades do mesmo.  
 
 ### 1.3. Visão geral da solução
-O QueroCultura é uma plataforma Web responsiva de visualização de dados, que processa dados já existentes na plataforma "Mapas Culturais" gerando indicadores culturais de forma objetiva e transparente, com uma boa usabilidade e uma interface acessível aos usuários.
+O QueroCultura é uma plataforma Web de visualização de dados, que processa dados já existentes na plataforma "Mapas Culturais" gerando indicadores culturais de forma objetiva e transparente, com uma boa usabilidade e uma interface acessível aos usuários.
 
 ## 2. Descrição do usuário
 ---------------------------
