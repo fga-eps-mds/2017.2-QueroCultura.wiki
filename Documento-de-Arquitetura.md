@@ -9,6 +9,7 @@ Data|Versão|Descrição|Autor(es)
 05/09/2017 | 1.4 | Adição do primeiro tópico das visões arquiteturais do sistema | Lucas Pereira de Andrade Macêdo
 06/09/2017 | 1.5 | Adição de diagrama descritivo no tópico 2 e correções no tópico 3.3 | Cleber José de Castro Júnior
 07/09/2017 | 1.6 | Correções e alterações textuais nos tópicos 1.2, 2 e 4 | Lucas Pereira de Andrade Macêdo
+07/09/2017 | 1.7 | Modificações no tópico 3.1 | Cleber José de Castro Júnior
 
 
 
@@ -49,9 +50,10 @@ Descrição da camada "DAO":
 ### 3.1 Atores:
 [[images/atores.png]]
 
-**Cidadão:** O cidadão pode visualizar o mapa em tempo real, compartilhar indicadores em redes sociais, visualizar indicadores de projetos, espaços, eventos, museus, bibliotecas, agentes. Visualizar indicadores nacionais,estaduais, municipais e mistos.
-
-**Sistema:** O sistema será responsável por atualizar os dados brutos do sistema e refina-los.
+Ator | Descrição
+----------|-----------------
+**Cidadão** |O cidadão pode visualizar o mapa em tempo real, compartilhar indicadores em redes sociais, visualizar indicadores de projetos, espaços, eventos, museus, bibliotecas, agentes. Visualizar indicadores nacionais,estaduais, municipais e mistos.
+**Sistema** |O sistema será responsável por atualizar os dados obtidos na API Mapas Culturais e refiná-los.
 
 ### 3.2 Diagrama de casos de uso:
 ====================================
