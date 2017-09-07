@@ -21,10 +21,25 @@
 <p align="justify"> Este documento apresenta as macro decisões utilizadas para o gerenciamento do projeto QueroCultura. Aqui se encontra uma visão resumida acerca do  escopo do projeto e seu ciclo de vida, deixando claro as linhas de base do projeto e os planos auxiliares utilizados para a gestão do mesmo.</p>
 
 ## 1.2 Finalidade do documento
-<p align="justify">A principal finalidade deste documento é integrar, em um único plano, todos os planejamentos que serão feitos para o projeto QueroCultura, facilitando assim a coordenação feita pela equipe de gerência, tendo em vista que estes planos guiarão a execução, monitoramento e controle das atividades desenvolvidas.</p>
+<p align="justify">A principal finalidade deste documento é integrar, em um único plano, todos os planejamentos que serão feitos para o projeto [QueroCultura](https://github.com/fga-gpp-mds/2017.2-QueroCultura), facilitando assim a coordenação feita pela equipe de gerência, tendo em vista que estes planos guiarão a execução, monitoramento e controle das atividades desenvolvidas.</p>
 
 # 2. Definições
 * **PMBOK** (Project Management Body of Knowledge) - Conjunto de práticas de gestão de projetos
 * **RUP** (Rational Unified Process) - Metodologia de desenvolvimento de software
+* **Stakeholders** (Partes interessadas) - Todas as pessoas envolvidas e interessadas no projeto
 
 # 3. Resumo do escopo do projeto
+<p align="justify">O projeto [QueroCultura](https://github.com/fga-gpp-mds/2017.2-QueroCultura) tem por ideia, fazer uso de dados disponibilizados pelo [Ministério da Cultura](http://www.cultura.gov.br/) para desenvolver uma aplicação web, que facilite a visualização de alguns dados culturais brasileiros, de forma a incentivar qualquer cidadão brasileiro a ter conhecimento sobre o estado cultural de seu país.</p>
+
+# 4. Ciclo de vida do projeto
+<p align="justify">O ciclo de vida deste projeto consiste em dois marcos principais, chamados de **releases** e para o sucesso de cada release, é pedido que se trabalhe de uma determinada maneira.</p>
+<p align="justify">Do início do projeto até a **primeira release**, a equipe de desenvolvimento trabalha seguindo as técnicas e fases do **RUP**, enquanto a equipe de gerência toma suas decisões com o auxílio do **PMBOK**.</p>
+<p align="justify">Esta primeira etapa do projeto é constituída por 3 fases iterativas do **RUP**:</p>
+
+1. **Iniciação:** Comprende todos os processos de entendimento das necessidades do cliente, elicitar requisitos, estabelecer uma visão em comum entre os **stakeholders** sobre o escopo que será desenvolvido.
+
+2. **Elaboração:** Definição da arquitetura e funcionamento da aplicação que será desenvolvida.
+
+3. **Construção:** Implementação da solução elaborada na fase anterior.
+
+<p align="justify">Além das fases de desenvolvimento, a equipe de gerência irá sincronizar algumas etapas sugeridas pelo **PMBOK**, sendo elas: Iniciação, Organização e Preparação, e Execução do trabalho. Também serão adicionadas as atividades de monitoramento e controle do projeto, que são fortemente citadas no **PMBOK**, pois visam manter os resultado da equipe sempre em boas condições.</p>
