@@ -84,7 +84,7 @@ A principal funcionalidade da aplicação é a partir de dados brutos gerar indi
 
 ### 4.1 Perspectiva do produto
 
-O sistema irá oferecer de uma forma eficiente a visualização dos dados da API Mapas Culturais, que por sua vez contém dados sobre diversos eventos e espaços culturais, o projeto QueroCultura trará indicadores com informações quantitativas sobre a cultura no Brasil.
+O sistema irá oferecer de uma forma eficiente a visualização dos dados da API Mapas Culturais, que por sua vez contém diversos dados sobre eventos e espaços culturais, o projeto QueroCultura trará indicadores com informações quantitativas sobre a cultura no Brasil.
 
 ### 4.2. Declaração de posição do produto
 
