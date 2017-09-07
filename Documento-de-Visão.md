@@ -12,6 +12,7 @@ Data|Versão|Descrição|Autor(es)
 3/09/2017|1.7|Atualização do objetivo, escopo e introdução| Caio Oliveira de Moraes
 3/09/2017|1.8|Atualização da visão geral da solução| Cleber José de Castro Júnior
 3/09/2017|1.9|Atualização da descrição do usuário, Atualização do tópicos 2.2| Matheus Rodrigues do Nascimento
+7/09/2017|2.0| Atualização topico 2.3| Lucas Siqueira Rodrigues## ## 
 
 
 ## 1. Introdução
@@ -53,7 +54,7 @@ Cidadão|Cidadão Brasileiro|Realizar consulta de informações sobre cultura.
 
 ### 2.3. Ambiente do usuário
 
-   O ambiente será uma plataforma web responsiva, ou seja é adaptável ao dispositivo do usuário, a escolha por uma aplicação web deve-se ao fato dos usuários já utilizarem a plataforma Mapas Culturais, que também utiliza-se desse tipo de aplicação, assim evitando com que o usuário não precise fazer muito esforço para continuar tendo desempenho constante e seguro dos informes. Tendo como objetivo consultar informações e dados relevantes da aplicação Mapas Culturais, sendo acessível em qualquer aparelho eletrônico com acesso a internet e a um navegador web, e assim atingindo um número maior de usuários. 
+   O ambiente será uma plataforma web responsiva, ou seja é adaptável ao dispositivo do usuário, a escolha por uma aplicação web deve-se ao fato dos usuários já utilizarem a plataforma Mapas Culturais, que também utiliza-se desse tipo de aplicação, assim evitando com que o usuário precise fazer muito esforço para continuar tendo desempenho constante e seguro dos informes. Tendo como objetivo consultar informações e dados relevantes da aplicação Mapas Culturais, sendo acessível em qualquer aparelho eletrônico com acesso a internet e a um navegador web.
 
 ## 3. Envolvidos 
 ---------------------------
