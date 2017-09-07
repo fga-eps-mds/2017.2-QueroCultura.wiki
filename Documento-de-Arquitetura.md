@@ -1,5 +1,3 @@
-## Documento de Arquitetura
-
 ## Histórico de Revisão
 -------------------------
 Data|Versão|Descrição|Autor(es) 
@@ -9,6 +7,8 @@ Data|Versão|Descrição|Autor(es)
 05/09/2017 | 1.2 | Adição da visão de casos de uso |Lucas Siqueira Rodrigues
 05/09/2017 | 1.3 | Adição das metas e restrições de arquitetura e correções de coesão textual no tópico 1.3 | Lucas Pereira de Andrade Macêdo
 05/09/2017 | 1.4 | Adição do primeiro tópico das visões arquiteturais do sistema | Lucas Pereira de Andrade Macêdo
+06/09/2017 | 1.5 | Adição de diagrama descritivo no tópico 2 e correções no tópico 3.3 | Cleber José de Castro Júnior
+07/09/2017 | 1.6 | Correções e alterações textuais nos tópicos 1.2, 2 e 4 | Lucas Pereira de Andrade Macêdo
 
 ## 1. Introdução
 --------------------------- 
@@ -19,7 +19,7 @@ O documento visa apresentar as principais características arquiteturais da apli
 
 ### 1.2. Escopo
 
-Este documento destina-se a aplicação QueroCultura, sistema desenvolvido por alunos das disciplinas de Métodos de Desenvolvimento de Software[MDS] e Gestão de Projetos e Portfólios[GPP] da Faculdade Gama[FGA-UNB].
+Este documento destina-se a aplicação QueroCultura, sistema desenvolvido por alunos das disciplinas de Métodos de Desenvolvimento de Software[MDS] e Gestão de Projetos e Portfólios[GPP] da Universidade de Brasília - Campus Gama[FGA-UNB].
 
 ### 1.3. Visão geral
 
@@ -28,13 +28,14 @@ O documento é disposto de acordo com três visões de arquitetura sendo elas: a
 ## 2. Representação arquitetural
 ------------------------------------------
 
-O padrão arquitetural da aplicação será o MVT(Model - View - Template) tendo em vista que ela será implementada através do framework Django que é escrito e faz uso da linguagem de programação Python, a aplicação também terá comunicação com a API Mapas Culturais que fornecera dados para alimentação da aplicação QueroCultura.
+O padrão arquitetural da aplicação será o MVT(Model - View - Template) tendo em vista que ela será implementada através do framework Django que é escrito e faz uso da linguagem de programação Python, contando também uma espécie "DAO" responsável pela comunicação com a API Mapas Culturais que fornecera dados para alimentação da aplicação QueroCultura.
 
 Descrição das camadas de dados do MVT:
 
-- **Model** - Está camada é responsável por gerir e modelar os dados tendo como principais funções controlar o estado dos dados, responder a instruções para mudança de estado de dados e modelar e gerenciar os dados do problema que se quer solucionar.
-- **View** - É a camada encarregada de interpretar entradas vindas de outros sistemas ou da interface do próprio sistema(Template), distribuindo comandos que geram atualização, busca de dados ou requisições em outras partes do próprio sistema ou de outro sistema que esteja sendo consumido fazendo uso dos objetos definidos na camada de modelo(Model), tais comandos podem ser utilizados pela camada de visualização(Template) para interação. 
-- **Template** - Camada incumbida retornar a visão para o usuário sendo responsável por todas as iterações que dizem respeito a ele. É composta de HTML, CSS e javascript, havendo possibilidade do uso de outras tecnologias menos conhecidas. Na maioria dos casos todas as tecnologias usadas são focadas na apresentação da aplicação ao usuário facilitando a iteração. 
+- **Model** - Está camada é responsável por gerir e modelar dados tendo como principais funções controlar o estado dos dados, responder a instruções para mudança de estado dos dados e cuidar das regras de negócio da aplicação.
+- **View** - É a camada encarregada de interpretar entradas vindas de outros sistemas ou da interface do próprio sistema(Template), distribuindo comandos que geram atualização, busca de dados ou requisições em outras partes do próprio sistema ou de outro sistema que esteja sendo consumido fazendo uso das classes definidas na camada de modelo(Model), tais comandos podem ser utilizados pela camada de visualização(Template) para realizar interação do usuário com sistema atendendo suas demandas de busca, visualização de dados, etc...
+- **Template** - Camada incumbida de ser a interface do sistema sendo responsável por toda a comunicação entre usuário e aplicação, contém por trás de suas telas um uso intenso das camadas View e Model(De forma indireta) que podemos considerar como o "coração" e o "corpo" do sistema respectivamente. É composta de HTML, CSS e javascript, havendo possibilidade do uso de outras tecnologias menos conhecidas. Na maioria dos casos todas as tecnologias usadas nesta camada do sistema são voltadas a iteração com o usuário procurando gerar uma interface agradável, bonita e fácil de usar, um fluxo de dados leve visando um tempo de resposta curto, entre outros requisitos que uma camada de apresentação deve ter para ser considerada excelente.
+- **"DAO"** - Desempenhara um papel semelhante ao de um pacote DAO tendo a responsabilidade de cuidar da comunicação com uma API, gerando encapsulamento das transações e disponibilizando as outras partes do sistema os dados provenientes de uma API que necessitam para realizar suas funções dentro do contexto de processamento de dados, geração de indicadores e atualizações em tempo real. Tem iteração direta com a camada View e indireta com as demais através da camada View.        
 
 [[images/mvt.png]]
 
@@ -79,9 +80,9 @@ Descrição das camadas de dados do MVT:
 
 ## 4. Metas e restrições de arquitetura
 --------------------------------------------------
-O sistema será funcional em navegadores de internet que tenham suporte as tecnologias HTML5, CSS3, JavaScript 1.8.x, (a designar)... . O Ambiente de desenvolvimento será o terminal de uma distribuição Linux com o auxílio de editores de texto, neste ambiente faremos uso da linguagem de programação Python além de tecnologias e ferramentas que nos permitam gerar uma visão agradável ao usuário, por exemplo CSS e JavaScript. A aplicação funcionará 100% online não sendo possível acessa-la offline, as funcionalidades serão implementadas por meio da comunicação com uma API que irá interagir com o sistema por meio de requisições para atualização e requisição de dados a base.
+O sistema será funcional em navegadores de internet que tenham suporte as tecnologias HTML5, CSS3, JavaScript 1.8.x, (a designar)... . O Ambiente de desenvolvimento será o terminal de uma distribuição Linux com o auxílio de editores de texto, neste ambiente faremos uso da linguagem de programação Python junto ao framework Django além de tecnologias e ferramentas que nos permitam gerar uma interface agradável ao usuário, como por exemplo CSS e JavaScript. A aplicação só será funcional com conexão ativa a internet não sendo possível acessá-la offline, as funcionalidades serão implementadas por meio da comunicação com uma API que irá interagir com o sistema por meio de requisições para atualização e requisição de dados a base.
 
-O padrão MVT nos proporcionar uma organização que é essencial pois como a equipe é grande e tem conhecimentos bastante variados seguir um padrão é imprescindível para o sucesso do projeto. Outro ponto positivo é que na fase de desenvolvimento o MVT permitirá a todos ter um conhecimento total do que está sendo feito facilitando assim a manutenção do sistema que em tese poderá ser feita por qualquer membro da equipe dês de que ele tenha se dedicado a aprender a tecnologia.
+O padrão MVT vai nos proporcionar uma organização, manutenibilidade e reusabilidade de código que é essencial pois como a equipe é grande e tem conhecimentos bastante variados seguir um padrão é imprescindível para o sucesso do projeto. Por todos esses motivos acreditamos que o MVT é adequando a nossas demandas de aprendizagem e desenvolvimento, como os conceitos de boas práticas de programação, o conhecimento mais a fundo da linguagem de programação, entre outras necessidades. 
 
 ## 5. Visões arquiteturais
 --------------------------------------------------
