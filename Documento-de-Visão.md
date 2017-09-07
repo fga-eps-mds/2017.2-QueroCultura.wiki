@@ -77,7 +77,7 @@ Cidadão|Cidadão Brasileiro|Realizar consulta de informações sobre cultura.
 ## 4. Visão geral do produto
 -------------------------------------
 
-A principal funcionalidade da aplicação é a partir de dados brutos gerar indicadores culturais, que possam auxiliar o Ministério da Cultura e a população em geral a obter informações relacionadas a áreas da cultura que fazem parte da plataforma Mapas Culturais, de forma clara e objetiva.
+A principal funcionalidade da aplicação é a partir de dados brutos gerar indicadores culturais, que possam auxiliar o Ministério da Cultura e a população em geral a obter informações relacionadas a áreas da cultura, ou seja, auxiliando a entender e acompanhar o desenvolvimento cultural brasileiro, através de referências que fazem parte da plataforma Mapas Culturais, de forma clara e objetiva.
 
 ### 4.1 Perspectiva do produto
 
