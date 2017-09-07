@@ -5,13 +5,14 @@
 -------------------------
 Data|Versão|Descrição|Autor(es)
 ---- |----------------------- |--------------------|-----------
-26/08/2017|1|Abertura do documento| Caio Oliveira de Moraes,	Cleber José de Castro Júnior, Iago Neres Oliveira, Igor Guimarães Veludo,	Lucas Pereira de Andrade Macêdo,	Lucas Siqueira Rodrigues, Matheus Rodrigues do Nascimento
+26/08/2017|1|Abertura do documento| Caio Oliveira de Moraes, Cleber José de Castro Júnior, Iago Neres Oliveira,  Igor Guimarães Veludo, Lucas Pereira de Andrade Macêdo, Lucas Siqueira Rodrigues, Matheus Rodrigues do Nascimento
 5/09/2017|1.1|CT1,CT3,CT4,CT1CT5,CT6,CT7,CT8,CT9,CT10,CT11| Lucas Siqueira Rodrigues
 5/09/2017|1.2|CT2| Caio Oliveira de Moraes
+6/09/2017|1.3|Correção CT1,CT2 e histórico de revisão| Caio Oliveira de Moraes
 
 ## UC1: Visualizar o mapa em tempo real
 
-### CTOO1: Atualizar o mapa do brasil para interagir como novas atualizações.
+### CTOO1_01: Atualizar o mapa do brasil para interagir como novas atualizações.
 
 **Descrição:** Esse caso de teste verificará se existem novas atualizações na plataforma Mapas Culturais para que o mapa possa interagir da melhor forma.
 
@@ -23,7 +24,7 @@ Data|Versão|Descrição|Autor(es)
 
 ## UC2 Compartilhar indicadores em redes sociais
 
-### CT002_02: Verificar se indicadores foram compartilhado nas redes sociais
+### CT002_01: Verificar se indicadores foram compartilhado nas redes sociais
 **Descrição:** Esse caso de teste irá verificar se o indicador foi compartilhado nas redes sociais.
 
 **Pré Condições:** Selecionar opção de compartilhar o indicador desejado. 
