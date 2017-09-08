@@ -1,6 +1,3 @@
-
-# Especificação de casos de teste
-
 ## Histórico de Revisão
 -------------------------
 Data|Versão|Descrição|Autor(es)
