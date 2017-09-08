@@ -16,7 +16,7 @@ Data|Versão|Descrição|Autor(es)
 7/09/2017|2.1|Atualização tópicos 1.1, 1.2, 2.3, 4.2|Iago Neres Oliveira
 7/09/2017|2.2|Atualização do tópico 4.1.perspectiva do produto|Cleber José de Castro Júnior
 8/09/2017|2.3|Atualização do tópico 5|Lucas Siqueira Rodrigues
-8/09/2017|2.3|Criação do Sumário|Caio Oliveira de Moraes
+8/09/2017|2.4|Criação do Sumário|Caio Oliveira de Moraes
 
 
 ## Sumário
