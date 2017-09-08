@@ -14,6 +14,7 @@
 7. [Linha de base do cronograma](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-do-Projeto/#7-linha-de-base-do-cronograma)
 8. [Linha de base de custo](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-do-Projeto/#8-linha-de-base-de-custo)
 9. [Planos de gerenciamento auxiliares](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-do-Projeto/#9-planos-auxiliares)
+10. [Referências]()
 
 # 1. Introdução
 ## 1.1 Visão geral
@@ -77,3 +78,8 @@ Ter uma estimativa dos custos do projeto é de suma importância para a equipe d
 ](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o)
 * [Plano de Gerenciamento Integração
 ](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-Integra%C3%A7%C3%A3o)
+
+# 10. Referências
+* *https://pt.wikipedia.org/wiki/Project_Management_Body_of_Knowledge - 07/09/207*
+* *https://pt.wikipedia.org/wiki/IBM_Rational_Unified_Process - 07/09/2017*
+* *Um Guia do Conhecimento em Gerenciamento de Projetos (Guia PMBOK ® ). — Quinta edição*
