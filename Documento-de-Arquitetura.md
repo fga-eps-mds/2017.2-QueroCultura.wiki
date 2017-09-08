@@ -18,7 +18,7 @@ Data|Versão|Descrição|Autor(es)
 3. [**Visão de casos de uso**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Arquitetura#3-vis%C3%A3o-de-casos-de-uso)
 4. [**Metas e restrições da arquitetura**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Arquitetura#4-metas-e-restri%C3%A7%C3%B5es-de-arquitetura)
 5. [**Visões Arquiteturais**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Arquitetura#5-vis%C3%B5es-arquiteturais)
-6. [**Referências bibliográficas**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Arquitetura#5-vis%C3%B5es-arquiteturais)
+6. [**Referências bibliográficas**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Arquitetura#6-refer%C3%AAncias-bibliogr%C3%A1ficas)
  
 
 ## 1. Introdução
