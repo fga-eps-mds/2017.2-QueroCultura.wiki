@@ -117,7 +117,6 @@ Pode-se repartir a visão lógica em quatro fardos sendo eles: Model, View, Temp
 Destacando que como estamos utilizando o framework Django para desenvolver o projeto podemos ter aplicações desenvolvidas para a maioria dos indicadores e o mapa, o que nos levaria a ter uma estrutura de fardos como a descrita a cima para cada aplicação. 
 
 ### 5.2. Visão de implementação
------------------------------------------
 
 Para realizar a implementação do projeto desenvolveremos aplicativos Django para os casos de uso do sistema que necessitam de backend, teremos uma estrutura MVT juntamente com uma "DAO" dentro de cada aplicativo. Haverá também um aplicativo "abstrato" que conterá o que há de comum em todos os apps evitando repetição de código.
 
