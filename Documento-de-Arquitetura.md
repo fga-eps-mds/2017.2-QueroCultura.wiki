@@ -10,7 +10,8 @@ Data|Versão|Descrição|Autor(es)
 06/09/2017 | 1.5 | Adição de diagrama descritivo no tópico 2 e correções no tópico 3.3 | Cleber José de Castro Júnior
 07/09/2017 | 1.6 | Correções e alterações textuais nos tópicos 1.2, 2 e 4 | Lucas Pereira de Andrade Macêdo
 07/09/2017 | 1.7 | Modificações no tópico 3.1 | Cleber José de Castro Júnior
-07/09/2017 | 1.7 | Adição sumário e referência bibliográficas | Caio Oliveira de Moraes
+08/09/2017 | 1.8 | Adição sumário e referência bibliográficas | Caio Oliveira de Moraes
+08/09/2017 | 1.9 | Adição da Visão de implementação | Lucas Pereira de Andrade Macêdo
 
 ## Sumário
 1. [**Introdução**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Arquitetura#1-introdu%C3%A7%C3%A3o)
@@ -114,6 +115,23 @@ Pode-se repartir a visão lógica em quatro fardos sendo eles: Model, View, Temp
 - **View** - Vai ser incumbida de gerenciar e fazer a comunicação entre as demais parte do sistema, alimentando as classes da Model através dos dados recebidos da "DAO" para que se possa por meio dos Templates apresentar as informações que o usuário deseja.  
 
 Destacando que como estamos utilizando o framework Django para desenvolver o projeto podemos ter aplicações desenvolvidas para a maioria dos indicadores e o mapa, o que nos levaria a ter uma estrutura de fardos como a descrita a cima para cada aplicação. 
+
+### 5.2. Visão de implementação
+-----------------------------------------
+
+Para realizar a implementação do projeto desenvolveremos aplicativos Django para os casos de uso do sistema que necessitam de backend, teremos uma estrutura MVT juntamente com uma "DAO" dentro de cada aplicativo. Haverá também um aplicativo "abstrato" que conterá o que há de comum em todos os apps evitando repetição de código.
+
+Descrição da distribuição das camadas do MVT e da nossa "DAO" nos aplicativos Django:
+
+- **Arquivo models.py** - Implementando a camada Model temos o arquivo models.py, que é o lugar onde definimos as entidades, regras de negócio e validações do app.
+
+- **Arquivo dao.py** - Implementando nossa "DAO" teremos o arquivo dao.py, que é onde cuidamos de toda a comunicação entre o app e a API que alimenta o sistema, a comunicação é feita através de requisições, o resultado das solicitações é capturado por componentes da "DAO" e repassado a camada solicitante. 
+
+- **Pasta templates** - Guardará nossos arquivos .html, os arquivos podem ser divididos em partes que desempenham funções especificas e juntados com a ferramenta **template extending** disponibilizada pelo Django, os demais arquivos usados como os .css ficam em uma pasta separada chamada **static** que é destinada somente a arquivos estáticos. Toda nossa interface de usuário é implementada nessa pasta.
+
+- **Arquivo views.py** - Implementado a camada View temos o arquivo views.py, que é onde implementaremos a interação entre as camadas Template, "DAO" e Model.
+
+As camadas do nosso aplicativo "abstrato" serão importadas pelas camadas dos apps que se encaixam na generalização criada, os recurso de herança e sobrescrita cuidaram da especialização dos apps que fizerem uso do app "abstrato".  
 
 ## 6. Referências bibliográficas 
 --------------------------------------------------
