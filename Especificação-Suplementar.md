@@ -1,4 +1,3 @@
-# Documento de Especificação Suplementar:
 ## Histórico de Revisão
 -------------------------
 Data|Versão|Descrição|Autor(es) 
