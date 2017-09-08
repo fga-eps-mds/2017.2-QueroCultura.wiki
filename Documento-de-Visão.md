@@ -15,6 +15,7 @@ Data|Versão|Descrição|Autor(es)
 7/09/2017|2.0|Atualização tópico 2.3| Lucas Siqueira Rodrigues
 7/09/2017|2.1|Atualização tópicos 1.1, 1.2, 2.3, 4.2|Iago Neres Oliveira
 7/09/2017|2.2|Atualização do tópico 4.1.perspectiva do produto|Cleber José de Castro Júnior
+8/09/2017|2.3|Atualização do tópico 5|Lucas Siqueira Rodrigues
 
 
 ## 1. Introdução
@@ -108,10 +109,6 @@ A tabela abaixo mostra a posição do produto:
 **Compartilhar indicadores em redes sociais:** Essa funcionalidade permite o usuário compartilhar informações sobre um indicador cultural.
 
 **Visualizar indicadores:** Essa funcionalidade permite ao usuário visualizar informações relacionadas aos projetos, espaços, eventos, museus, bibliotecas, agentes, e também informações nacionais, estaduais e municipais relacionadas a cultura.
-
-### A aplicação oferece ao sistema:
-
-**Atualizar dados refinados e dados brutos do sistema:** Essa funcionalidade tem o objetivo manter os dados brutos que são coletados da plataforma mapas culturais atualizados, para que sejam refinados e usados nos indicadores culturais da aplicação QueroCultura.
  
 ## 6. Requisitos não funcionais
 --------------------------------
