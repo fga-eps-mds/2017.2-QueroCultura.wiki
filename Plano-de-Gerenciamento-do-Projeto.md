@@ -9,11 +9,11 @@
 2. [Definições](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-do-Projeto/t#2-defini%C3%A7%C3%B5es)
 3. [Resumo do escopo do projeto](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-do-Projeto/#3-resumo-do-escopo-do-projeto)
 4. [Ciclo de vida do projeto](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-do-Projeto/#4-ciclo-de-vida-do-projeto)
-5. [Comunicação entre partes interessadas]
+5. [Comunicação entre partes interessadas](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-do-Projeto#5-comunica%C3%A7%C3%A3o-entre-partes-interressadas)
 6. [Linha de base do escopo](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-do-Projeto/#6-linha-de-base-do-escopo)
 7. [Linha de base do cronograma](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-do-Projeto/#7-linha-de-base-do-cronograma)
 8. [Linha de base de custo](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-do-Projeto/#8-linha-de-base-de-custo)
-9. [Planos de gerenciamento auxiliares](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-do-Projeto/#9-planos-de-gerenciamento-auxiliares)
+9. [Planos de gerenciamento auxiliares](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-do-Projeto/#9-planos-auxiliares)
 
 # 1. Introdução
 ## 1.1 Visão geral
