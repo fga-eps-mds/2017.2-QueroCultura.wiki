@@ -12,7 +12,7 @@ Data|Versão|Descrição |Autor(es)
 06/09/2017 | 1.7| Atualizando UC01, UC03 | Cleber José de Castro Júnior
 06/09/2017 | 1.8| Atualização UC05, UC06, UC07, UC08, UC09, UC10, UC11, UC12, UC13 | Matheus Rodrigues
 07/09/2017 | 1.9| Atualização UC02 | Iago Neres Oliveira
-08/09/2017 | Adição do sumário | Cleber José de Castro Júnior
+08/09/2017 | 2.0| Adição do sumário | Cleber José de Castro Júnior
 
 ## Sumário
 1. [**UC01: Visualizar o mapa de atualizações culturais em tempo real**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#uc01-visualizar-o-mapa-de-atualiza%C3%A7%C3%B5es-culturais-em-tempo-real)
