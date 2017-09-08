@@ -12,7 +12,8 @@ Data|Versão|Descrição|Autor(es)
 07/09/2017 | 1.7 | Modificações no tópico 3.1 | Cleber José de Castro Júnior
 08/09/2017 | 1.8 | Adição sumário e referência bibliográficas | Caio Oliveira de Moraes
 08/09/2017 | 1.9 | Adição da Visão de implementação | Lucas Pereira de Andrade Macêdo
-
+08/09/2017 | 2.0 | Revisão textual do documento corrigindo erros relacionados ao português | Lucas Pereira de Andrade Macêdo
+ 
 ## Sumário
 1. [**Introdução**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Arquitetura#1-introdu%C3%A7%C3%A3o)
 2. [**Representação Arquitetural**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Arquitetura#2-representa%C3%A7%C3%A3o-arquitetural)
@@ -27,7 +28,7 @@ Data|Versão|Descrição|Autor(es)
 
 ### 1.1. Objetivo
 
-O documento visa apresentar as principais características arquiteturais da aplicação QueroCultura, no intuito de esclarecer como vai ser modelada a arquitetura do sistema. Cada tópico formalizara e explicara decisões tomadas com base nos requisitos do sistema.
+O documento visa apresentar as principais características arquiteturais da aplicação QueroCultura, com intuito de esclarecer como será modelada a arquitetura do sistema. Cada tópico formalizará e explicará decisões tomadas com base nos requisitos do sistema.
 
 ### 1.2. Escopo
 
@@ -35,12 +36,12 @@ Este documento destina-se a aplicação QueroCultura, sistema desenvolvido por a
 
 ### 1.3. Visão geral
 
-O documento é disposto de acordo com três visões de arquitetura sendo elas: a visão dos casos de uso, a visão lógica e a visão da implementação.
+O documento é disposto de acordo com três visões de arquitetura, sendo elas: a visão dos casos de uso, a visão lógica e a visão da implementação.
 
 ## 2. Representação arquitetural
 ------------------------------------------
 
-O padrão arquitetural da aplicação será o MVT(Model - View - Template) tendo em vista que ela será implementada através do framework Django que é escrito e faz uso da linguagem de programação Python, contando também uma espécie "DAO" responsável pela comunicação com a API Mapas Culturais que fornecera dados para alimentação da aplicação QueroCultura.
+O padrão arquitetural da aplicação será o MVT(Model - View - Template) tendo em vista que ela será implementada através do framework Django que é escrito e faz uso da linguagem de programação Python, contando também com uma espécie de "DAO" responsável pela comunicação com a API Mapas Culturais que fornecerá dados para alimentação da aplicação QueroCultura.
 
 Descrição das camadas de dados do MVT:
 
@@ -52,7 +53,7 @@ Descrição das camadas de dados do MVT:
 
 Descrição da camada "DAO":
 
-- **"DAO"** - Desempenhara um papel semelhante ao de um pacote DAO tendo a responsabilidade de cuidar da comunicação com uma API, gerando encapsulamento das transações e disponibilizando as outras partes do sistema os dados provenientes de uma API que necessitam para realizar suas funções dentro do contexto de processamento de dados, geração de indicadores e atualizações em tempo real. Tem iteração direta com a camada View e indireta com as demais através da camada View.        
+- **"DAO"** - Desempenhará um papel semelhante ao de um pacote DAO tendo a responsabilidade de cuidar da comunicação com uma API, gerando encapsulamento das transações e disponibilizando as outras partes do sistema os dados provenientes de uma API que necessitam para realizar suas funções dentro do contexto de processamento de dados, geração de indicadores e atualizações em tempo real. Tem iteração direta com a camada View e indireta com as demais através da camada View.        
 
 ## 3. Visão de casos de uso:
 ------------------------------------
@@ -68,7 +69,7 @@ Ator | Descrição
 ====================================
 ### 3.3 Descrição dos casos de uso: 
 
-**UC01 Visualizar o mapa em tempo real:** Essa funcionalidade permite o usuário visualizar o mapa do brasil em tempo real de acordo com edições que acontecerem em eventos, agentes, espaços e projetos da plataforma mapas culturais
+**UC01 Visualizar o mapa em tempo real:** Essa funcionalidade permite o usuário visualizar o mapa do Brasil em tempo real de acordo com edições que acontecerem em eventos, agentes, espaços e projetos da plataforma mapas culturais
 
 **UC02 Compartilhar indicadores em redes sociais:** Essa funcionalidade permite o usuário compartilhar informações sobre um indicador cultural.
 
@@ -96,9 +97,9 @@ Ator | Descrição
 
 ## 4. Metas e restrições de arquitetura
 --------------------------------------------------
-O sistema será funcional em navegadores de internet que tenham suporte as tecnologias HTML5, CSS3, JavaScript 1.8.x, (a designar)... . O Ambiente de desenvolvimento será o terminal de uma distribuição Linux com o auxílio de editores de texto, neste ambiente faremos uso da linguagem de programação Python junto ao framework Django além de tecnologias e ferramentas que nos permitam gerar uma interface agradável ao usuário, como por exemplo CSS e JavaScript. A aplicação só será funcional com conexão ativa a internet não sendo possível acessá-la offline, as funcionalidades serão implementadas por meio da comunicação com uma API que irá interagir com o sistema por meio de requisições para atualização e requisição de dados a base.
+O sistema será funcional em navegadores de internet que tenham suporte as tecnologias HTML5, CSS3, JavaScript 1.8.x entre outras. O Ambiente de desenvolvimento será o terminal de uma distribuição Linux com o auxílio de editores de texto, neste ambiente faremos uso da linguagem de programação Python junto ao framework Django além de tecnologias e ferramentas que nos permitam gerar uma interface agradável ao usuário, como por exemplo CSS e JavaScript. A aplicação só será funcional com conexão ativa a internet não sendo possível acessá-la offline, as funcionalidades serão implementadas por meio da comunicação com uma API que irá interagir com o sistema por meio de requisições para atualização e requisição de dados a base.
 
-O padrão MVT vai nos proporcionar uma organização, manutenibilidade e reusabilidade de código que é essencial pois como a equipe é grande e tem conhecimentos bastante variados seguir um padrão é imprescindível para o sucesso do projeto. Por todos esses motivos acreditamos que o MVT é adequando a nossas demandas de aprendizagem e desenvolvimento, como os conceitos de boas práticas de programação, o conhecimento mais a fundo da linguagem de programação, entre outras necessidades. 
+O padrão MVT vai nos proporcionar uma organização, manutenibilidade e reutilização de código que é essencial levando em consideração que a equipe é grande e tem conhecimentos variados, nos conduzindo a conclusão de que seguir um padrão é imprescindível para o sucesso do projeto. Por todos esses motivos acreditamos que o MVT é adequando a nossas demandas de aprendizagem e desenvolvimento, como os conceitos de boas práticas de programação, o conhecimento mais a fundo da linguagem de programação, entre outras necessidades. 
 
 ## 5. Visões arquiteturais
 --------------------------------------------------
