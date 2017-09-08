@@ -1,3 +1,4 @@
+[[images/logo_tamanho1.png]]
 ## Sobre o Mapas Culturais do Ministério da Cultura
 
 ## Sobre o Projeto Indicadores Culturais
