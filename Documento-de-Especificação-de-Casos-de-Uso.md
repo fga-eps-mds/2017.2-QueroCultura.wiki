@@ -1,5 +1,3 @@
-## Documento de especificações de casos de uso
-
 ## Histórico de Revisão
 -------------------------
 Data|Versão|Descrição |Autor(es) 
