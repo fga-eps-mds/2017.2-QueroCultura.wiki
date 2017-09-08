@@ -33,6 +33,7 @@ O projeto [QueroCultura](https://github.com/fga-gpp-mds/2017.2-QueroCultura) tem
 
 # 4. Ciclo de vida do projeto
 O ciclo de vida deste projeto consiste em dois marcos principais, chamados de **releases** e para o sucesso de cada release, é pedido que se trabalhe de uma determinada maneira.
+
 Do início do projeto até a **primeira release**, a equipe de desenvolvimento trabalha seguindo as técnicas e fases do **RUP**, enquanto a equipe de gerência toma suas decisões com o auxílio do **PMBOK**.
 Esta primeira etapa do projeto é constituída por 3 fases iterativas do **RUP**:
 
