@@ -9,12 +9,11 @@
 2. [Definições](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-do-Projeto/_edit#2-defini%C3%A7%C3%B5es)
 3. [Resumo do escopo do projeto]
 4. [Ciclo de vida do projeto]
-5. [Adequação do modelo proposto pelo PMBOK]
-6. [Comunicação entre partes interessadas]
-7. [Linha de base do escopo]
-8. [Linha de base do cronograma]
-9. [Linha de base de custo]
-10. [Planos de gerenciamento auxiliares]
+5. [Comunicação entre partes interessadas]
+6. [Linha de base do escopo]
+7. [Linha de base do cronograma]
+8. [Linha de base de custo]
+9. [Planos de gerenciamento auxiliares]
 
 # 1. Introdução
 ## 1.1 Visão geral
@@ -24,9 +23,10 @@
 A principal finalidade deste documento é integrar, em um único plano, todos os planejamentos que serão feitos para o projeto [QueroCultura](https://github.com/fga-gpp-mds/2017.2-QueroCultura), facilitando assim a coordenação feita pela equipe de gerência, tendo em vista que estes planos guiarão a execução, monitoramento e controle das atividades desenvolvidas.
 
 # 2. Definições
-* **PMBOK** (Project Management Body of Knowledge) - Conjunto de práticas de gestão de projetos
-* **RUP** (Rational Unified Process) - Metodologia de desenvolvimento de software
-* **Stakeholders** (Partes interessadas) - Todas as pessoas envolvidas e interessadas no projeto
+* **PMBOK** (Project Management Body of Knowledge) - Conjunto de práticas de gestão de projetos.
+* **RUP** (Rational Unified Process) - Metodologia de desenvolvimento de software.
+* **Stakeholders** (Partes interessadas) - Todas as pessoas envolvidas e interessadas no projeto.
+* **EAP** (Estrutura Analítica do Projeto) - Documento que divide grandes entregas em pacotes de trabalho menores e mais gerenciaveis.
 
 # 3. Resumo do escopo do projeto
 O projeto [QueroCultura](https://github.com/fga-gpp-mds/2017.2-QueroCultura) tem por ideia, fazer uso de dados disponibilizados pelo [Ministério da Cultura](http://www.cultura.gov.br/) para desenvolver uma aplicação web, que facilite a visualização de alguns dados culturais brasileiros, de forma a incentivar qualquer cidadão brasileiro a ter conhecimento sobre o estado cultural de seu país.
@@ -44,3 +44,36 @@ Esta primeira etapa do projeto é constituída por 3 fases iterativas do **RUP**
 3. **Construção:** Implementação da solução elaborada na fase anterior.
 
 Além das fases de desenvolvimento, a equipe de gerência irá sincronizar algumas etapas sugeridas pelo **PMBOK**, sendo elas: Iniciação, Organização e Preparação, e Execução do trabalho. Também serão adicionadas as atividades de monitoramento e controle do projeto, que são fortemente citadas no **PMBOK**, pois visam manter os resultado da equipe sempre em boas condições.
+
+# 5. Comunicação entre partes interressadas
+Visando manter uma boa comunicação entre todos os **stakeholders**, será utilizado um [Plano de Gerenciamento de Comunicação](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o), para guiar a equipe.
+
+# 6. Linha de base do escopo
+Para evitar qualquer mal entendido entre os **stakeholders** acerca do produto que será entregue ao final do processo de desenvolvimento, o escopo do projeto foi documentado utilizando o [Termo de Abertura do Projeto](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Termo-de-Abertura-do-Projeto), [Documento de Visão](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Vis%C3%A3o) e [Especificação de Casos de Uso](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Especifica%C3%A7%C3%A3o-de-Casos-de-Uso).
+
+Afim de trazer ordem ao processo de monitoramento e controle do escopo, será usado um [Plano de Gerenciamento de Escopo](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Escopo) e uma [EAP](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Estrutura-Anal%C3%ADtica-do-Projeto).
+
+# 7. Linha de base do cronograma
+Tendo em vista que o controle de tempo e datas do projeto é fundamental para seu sucesso, será utilizado um [Plano de Gerenciamento de Tempo](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Tempo) com o intuito de manter um bom grau de controle das três fases do projeto, levando em conta seu ciclo de vida. Este plano poderá ser modificado ao decorrer do projeto sabendo-se que a atividade de monitoramento do cronograma é seguida da atividade de controle.
+
+# 8. Linha de base de custo
+Ter uma estimativa dos custos do projeto é de suma importância para a equipe de gerência, pois com ela é possível fazer comparações entre o valor que está sendo agregado ao projeto e o quanto está sendo gasto, além disso uma análise da produtividade também pode ser feita, com base nestes dados. Utilizando um [Plano de Gerenciamento de Custos](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Custos), temos acesso ao processo que será utilizado para o gerenciamento desta parte do projeto.
+
+# 9. Planos auxiliares
+* [Plano de Gerenciamento de Escopo](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Escopo)
+* [Plano de Gerenciamento das Partes Interessadas](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-das-Partes-Interessadas)
+* [Plano de Gerenciamento de Recursos Humanos](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-dos-Recursos-Humanos)
+* [Plano de Gerenciamento de Comunicação](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o)
+* [Plano de Gerenciamento de Custos](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Custos)
+* [Plano de Gerenciamento de Aquisições
+](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Aquisi%C3%A7%C3%B5es)
+* [Plano de Gerenciamento de Qualidade
+](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Qualidade)
+* [Plano de Gerenciamento de Riscos
+](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Riscos)
+* [Plano de Gerenciamento de Tempo
+](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Tempo)
+* [Plano de Gerenciamento de Configuração
+](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o)
+* [Plano de Gerenciamento Integração
+](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-Integra%C3%A7%C3%A3o)
