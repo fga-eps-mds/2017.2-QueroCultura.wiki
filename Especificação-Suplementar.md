@@ -4,6 +4,20 @@ Data|Versão|Descrição|Autor(es)
 ---- |----------------------- |--------------------|-----------
 25/08/2017 | 1 | Abertura do Documento | Caio Oliveira de Moraes,	Cleber José de Castro Júnior, Iago Neres Oliveira, Igor Guimarães Veludo,	Lucas Pereira de Andrade Macêdo,	Lucas Siqueira Rodrigues, Matheus Rodrigues do Nascimento.
 3/09/2017| 1.1 | Criação e desenvolvimento dos tópicos| Lucas Siqueira Rodrigues
+08/09/2017| 1.2 | Adição do sumário | Cleber José de Castro Júnior
+
+## Sumário
+1. [**Introdução**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-Suplementar#1-introdu%C3%A7%C3%A3o)
+2. [**Usabilidade**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-Suplementar#2-usabilidade)
+3. [**Portabilidade**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-Suplementar#3-portabilidade)
+4. [**Restrições de Desing**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-Suplementar#4-restri%C3%A7%C3%B5es-de-desing)
+5. [**Desempenho**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-Suplementar#5-desempenho)
+6. [**Confiabilidade**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-Suplementar#6-confiabilidade)
+7. [**Interfaces**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-Suplementar#7-interfaces)
+8. [**Observações Legais e Direitos Autorais**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-Suplementar#8-observa%C3%A7%C3%B5es-legais-e-direitos-autorais)
+9. [**Padrões Aplicáveis**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-Suplementar#9-padr%C3%B5es-aplic%C3%A1veis)
+10. [**Bibliografia**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-Suplementar#10-bibliografia)
+11. [**Referencias**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-Suplementar#11-referencias)
 
 ## 1. Introdução
 ------------------
