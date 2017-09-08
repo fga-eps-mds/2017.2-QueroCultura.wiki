@@ -21,7 +21,7 @@
 <p align="justify"> Este documento apresenta as macro decisões utilizadas para o gerenciamento do projeto QueroCultura. Aqui se encontra uma visão resumida acerca do  escopo do projeto e seu ciclo de vida, deixando claro as linhas de base do projeto e os planos auxiliares utilizados para a gestão do mesmo.</p>
 
 ## 1.2 Finalidade do documento
-<p align="justify">A principal finalidade deste documento é integrar, em um único plano, todos os planejamentos que serão feitos para o projeto [QueroCultura](https://github.com/fga-gpp-mds/2017.2-QueroCultura), facilitando assim a coordenação feita pela equipe de gerência, tendo em vista que estes planos guiarão a execução, monitoramento e controle das atividades desenvolvidas.</p>
+A principal finalidade deste documento é integrar, em um único plano, todos os planejamentos que serão feitos para o projeto [QueroCultura](https://github.com/fga-gpp-mds/2017.2-QueroCultura), facilitando assim a coordenação feita pela equipe de gerência, tendo em vista que estes planos guiarão a execução, monitoramento e controle das atividades desenvolvidas.
 
 # 2. Definições
 * **PMBOK** (Project Management Body of Knowledge) - Conjunto de práticas de gestão de projetos
