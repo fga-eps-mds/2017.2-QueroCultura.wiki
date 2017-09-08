@@ -80,7 +80,7 @@ Ter uma estimativa dos custos do projeto é de suma importância para a equipe d
 ](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-Integra%C3%A7%C3%A3o)
 
 # 10. Referências
-* *https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/wiki/Plano-de-Gerenciamento-de-Projeto*
+* *https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/wiki/Plano-de-Gerenciamento-de-Projeto - 07/09/2017*
 * *https://pt.wikipedia.org/wiki/Project_Management_Body_of_Knowledge - 07/09/207*
 * *https://pt.wikipedia.org/wiki/IBM_Rational_Unified_Process - 07/09/2017*
 * *Um Guia do Conhecimento em Gerenciamento de Projetos (Guia PMBOK ® ). — Quinta edição*
