@@ -10,8 +10,16 @@ Data|Versão|Descrição|Autor(es)
 06/09/2017 | 1.5 | Adição de diagrama descritivo no tópico 2 e correções no tópico 3.3 | Cleber José de Castro Júnior
 07/09/2017 | 1.6 | Correções e alterações textuais nos tópicos 1.2, 2 e 4 | Lucas Pereira de Andrade Macêdo
 07/09/2017 | 1.7 | Modificações no tópico 3.1 | Cleber José de Castro Júnior
+07/09/2017 | 1.7 | Adição sumário e referência bibliográficas | Caio Oliveira de Moraes
 
-
+## Sumário
+1. [**Introdução**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Arquitetura#1-introdu%C3%A7%C3%A3o)
+2. [**Representação Arquitetural**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Arquitetura#2-representa%C3%A7%C3%A3o-arquitetural)
+3. [**Visão de casos de uso**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Arquitetura#3-vis%C3%A3o-de-casos-de-uso)
+4. [**Metas e restrições da arquitetura**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Arquitetura#4-metas-e-restri%C3%A7%C3%B5es-de-arquitetura)
+5. [**Visões Arquiteturais**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Arquitetura#5-vis%C3%B5es-arquiteturais)
+6. [**Referências bibliográficas**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Arquitetura#5-vis%C3%B5es-arquiteturais)
+ 
 
 ## 1. Introdução
 --------------------------- 
@@ -106,3 +114,11 @@ Pode-se repartir a visão lógica em quatro fardos sendo eles: Model, View, Temp
 - **View** - Vai ser incumbida de gerenciar e fazer a comunicação entre as demais parte do sistema, alimentando as classes da Model através dos dados recebidos da "DAO" para que se possa por meio dos Templates apresentar as informações que o usuário deseja.  
 
 Destacando que como estamos utilizando o framework Django para desenvolver o projeto podemos ter aplicações desenvolvidas para a maioria dos indicadores e o mapa, o que nos levaria a ter uma estrutura de fardos como a descrita a cima para cada aplicação. 
+
+## 6. Referências bibliográficas 
+--------------------------------------------------
+> Documentação oficial do Django disponível em : https://docs.djangoproject.com/pt-br/1.11/ Acesso em : Dia 03 de setembro de 2017
+
+> Página "Padrões Arquiteturais MVC x Arquitetura Django da wiki de fga-gpp-mds disponível em: https://github.com/fga-gpp-mds/00-Disciplina/wiki/Padr%C3%B5es-Arquiteturais Acesso em: Dia 05 de setembro de 2017
+
+
