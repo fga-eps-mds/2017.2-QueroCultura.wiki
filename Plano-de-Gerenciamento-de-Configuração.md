@@ -7,11 +7,8 @@
 ## Sumário
 
 1. [Introdução](#1---introdu%C3%A7%C3%A3o)
-1. [Item de configuração](#2---item-de-configura%C3%A7%C3%A3o)
+1. [Itens de configuração](#2---itens-de-configura%C3%A7%C3%A3o)
 1. [Ferramentas](#3---ferramentas)
-    1. [Amibiente de desenvolvimento](#31---amibiente-de-desenvolvimento)
-    1. [Travis CI](#32---travis-ci)
-    1. [Git / GitHub](#33---git--github)
 1. [Gerenciamento de repositórios de código](#4---gerenciamento-de-reposit%C3%B3rios-de-c%C3%B3digo)
     1. [Política de Commits](#41---pol%C3%ADtica-de-commits)
     1. [Política de Branches](#42---pol%C3%ADtica-de-branches)
@@ -26,11 +23,20 @@
 1. [Referências](#7---refer%C3%AAncias)
 
 ## 1 - Introdução
-## 2 - Item de configuração
+Obtiva-se com este documento orientar a todos que buscam contribuir com o repositório, apresentando padrões, políticas, ferramentas, instruindo sobre o ambiente de desenvolvimento e qualquer atividade de configuração necessária.
+
+
+## 2 - Itens de configuração
+
+
 ## 3 - Ferramentas
-### 3.1 - Amibiente de desenvolvimento
-### 3.2 - Travis CI
-### 3.3 - Git / GitHub
+|Ferramenta | Logo | Descrição de Uso|
+|:----:|:------:|:---------:|
+|Git| [[images/gcs-images/git-logo.png| height = 100px]] |.|
+|Github| [[images/gcs-images/github-logo.png| height = 100px]] |.|
+|Docker|[[images/gcs-images/docker-logo.png| height = 100px]]|.|
+|Travis CI|[[images/gcs-images/travis-logo.png| height = 100px]]|.|
+
 ## 4 - Gerenciamento de repositórios de código
 ### 4.1 - Política de Commits
 ### 4.2 - Política de Branches
@@ -39,8 +45,12 @@
 #### Padrão para Histórias de Usuário:
 ### 4.4 - Política de aprovação
 ### 4.5 - Uso das Issues
+
+
 ## 5 - Gerenciamento repositórios de documentação
 ### 5.1 - Política de Commits
 ### 5.2 - Política de Branches
 ### 5.3 - Versionamento do documento
+
+
 ## 6 - Monitoramento e controle
