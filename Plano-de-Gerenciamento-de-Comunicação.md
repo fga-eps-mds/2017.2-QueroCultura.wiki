@@ -45,7 +45,7 @@ As reuniões acontecerão de duas formas presenciais e online
 É a comunicação realizada entre a equipe de GPP com o Minc, as informações a respeito da elaboração do projeto serão disponibilizados via os artefatos produvidos levando em conta o Rational Unified Process(RUP)
 
 |Envolvidos|Comunicação|
-|:----:|:------:|:------:|
+|:----:|:------:|
 |Nitai Minc|É feita via Telegram e reuniões presencias |
 |Professora Carla Rocha|Durante as aulas e os artefatos produzidos|
 |Caches|É feita nos horarios de monitoria e reuniões agendadas|
