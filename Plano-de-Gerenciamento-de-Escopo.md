@@ -24,12 +24,16 @@ Primeiro a equipe, entende as necessidades do cliente, levanta os requisitos do 
 Com o escopo definido e validado com o cliente, é possível dividir o produto a ser desenvolvido em pacotes de entregas,e por seguinte a **EAP**. Para a elaboração da **EAP** do projeto [QueroCultura](https://github.com/fga-gpp-mds/2017.2-QueroCultura) será utilizada a técninca de **Decomposição**, que consiste em identificar as grandes fases e entregas do projeto. Ao final da elaboração, é feita uma validação com o cliente e caso alguma mudança seja desejada, vai-se para a fase de manutenção da **EAP**.
 
 **Construção da EAP**
+
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-QueroCultura/processo-eap1.png)
 
 A manutenção da **EAP** ocorrerá sempre que houver alguma mudança no escopo do projeto ou alguma alteração drástica no cronograma. Pacotes poderão ser adicionados, removidos ou alterados, dependendo dos resultados ao decorrer do projeto. Ao final de cada alteração o cliente deve validar novamente a **EAP**.
 
+
 **Manutenção da EAP**
+
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-QueroCultura/processo-eap2.png)
+
 
 # 4. Gestão de mudanças do escopo
 Sugestões de mudanças de escopo podem ser apresentadas por qualquer stakeholders, mas só poderão ser de fato aderidas pela equipe de gerência.
