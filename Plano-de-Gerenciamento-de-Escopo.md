@@ -7,7 +7,7 @@
 2. [Processo de gerenciamento do escopo](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Escopo#2-processo-de-gerenciamento-do-escopo)
 3. [Desenvolvimento e manutenção da Estrutura Analítica do Projeto (EAP)](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Escopo#3-processo-de-desenvolvimento-e-manuten%C3%A7%C3%A3o-da-estrutura-anal%C3%ADtica-de-projeto-eap)
 4. [Gestão de mudanças do escopo](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Escopo#4-gest%C3%A3o-de-mudan%C3%A7as-do-escopo)
-5. [Referências]()
+5. [Referências](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Escopo#5-refer%C3%AAncias)
 
 # 1. Introdução
 Este documento apresenta os processos definidos para a **defnição**, **monitoramento** e **controle** do escopo do projeto [QueroCultura](https://github.com/fga-gpp-mds/2017.2-QueroCultura). O escopo compreende as funções e características do sistema a ser desenvolvido ao longo do projeto, sendo assim, um bom gerenciamento de escopo minimiza mal entendidos, fazendo com que o produto que será entregue ser entendido pelas partes interessadas.
