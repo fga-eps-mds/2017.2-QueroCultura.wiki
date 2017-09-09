@@ -5,10 +5,9 @@
 # **Sumário**
 1. [Introdução]()
 2. [Processo de gerenciamento do escopo]()
-3. [Definição e validação do escopo]()
-4. [Desenvolvimento e manutenção da Estrutura Analítica do Projeto (EAP)]()
-5. [Gestão de mudanças do escopo]()
-6. [Referências]()
+3. [Desenvolvimento e manutenção da Estrutura Analítica do Projeto (EAP)]()
+4. [Gestão de mudanças do escopo]()
+5. [Referências]()
 
 # 1. Introdução
 Este documento apresenta os processos definidos para a **defnição**, **monitoramento** e **controle** do escopo do projeto [QueroCultura](https://github.com/fga-gpp-mds/2017.2-QueroCultura). O escopo compreende as funções e características do sistema a ser desenvolvido ao longo do projeto, sendo assim, um bom gerenciamento de escopo minimiza mal entendidos, fazendo com que o produto que será entregue ser entendido pelas partes interessadas.
@@ -31,3 +30,14 @@ A manutenção da **EAP** ocorrerá sempre que houver alguma mudança no escopo 
 
 **Manutenção da EAP**
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-QueroCultura/processo-eap2.png)
+
+# 4. Gestão de mudanças do escopo
+Sugestões de mudanças de escopo podem ser apresentadas por qualquer stakeholders, mas só poderão ser de fato aderidas pela equipe de gerência.
+
+As decisões de mudança de escopo devem ser geridas com o máximo de cuidado, levando em conta sempre os custos e os riscos das mesmas. Para melhores tomadas de decisão, todas as reuniões onde, a pauta principal é a mudança de escopo, serão presenciais.
+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-QueroCultura/processo-escopo2.png)
+
+# 5. Referências
+* *https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Plano-de-Gerenciamento-de-Escopo* - 08/09/2017
+* *Um Guia do Conhecimento em Gerenciamento de Projetos (Guia PMBOK ® ). — Quinta edição*
