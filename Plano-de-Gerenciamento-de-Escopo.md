@@ -5,7 +5,7 @@
 # **Sumário**
 1. [Introdução](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Escopo#1-introdu%C3%A7%C3%A3o)
 2. [Processo de gerenciamento do escopo](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Escopo#2-processo-de-gerenciamento-do-escopo)
-3. [Desenvolvimento e manutenção da Estrutura Analítica do Projeto (EAP)]()
+3. [Desenvolvimento e manutenção da Estrutura Analítica do Projeto (EAP)](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Escopo#3-processo-de-desenvolvimento-e-manuten%C3%A7%C3%A3o-da-estrutura-anal%C3%ADtica-de-projeto-eap)
 4. [Gestão de mudanças do escopo]()
 5. [Referências]()
 
