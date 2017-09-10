@@ -1,3 +1,4 @@
+[[images/logo_tamanho1.png| height=150px]]
 ## **Sobre**
 * [Visão Geral](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/wiki)
 * [Lincença](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/blob/master/LICENSE)
