@@ -17,6 +17,7 @@ Data|Versão|Descrição|Autor(es)
 7/09/2017|2.2|Atualização do tópico 4.1.perspectiva do produto|Cleber José de Castro Júnior
 8/09/2017|2.3|Atualização do tópico 5|Lucas Siqueira Rodrigues
 8/09/2017|2.4|Criação do Sumário|Caio Oliveira de Moraes
+8/09/2017|2.5|Criação de Alternativas e Competições|Igor Guimarães Veludo
 
 
 ## Sumário
@@ -71,6 +72,34 @@ Cidadão|Cidadão Brasileiro|Realizar consulta de informações sobre cultura.
 ### 2.3. Ambiente do usuário
 
    O ambiente será uma plataforma web responsiva, ou seja é adaptável ao dispositivo do usuário, a escolha por uma aplicação web deve-se ao fato dos usuários já utilizarem a plataforma Mapas Culturais, que também utiliza-se desse tipo de aplicação, assim evitando com que o usuário precise fazer muito esforço para continuar tendo desempenho constante e seguro dos informes. Tendo como objetivo consultar informações e dados relevantes da aplicação Mapas Culturais, sendo acessível em qualquer aparelho eletrônico com acesso a internet e a um navegador web.
+
+### 2.4. Alternativas e Competições
+
+Nesta sessão serão listados alternativas à plataforma "Quero Cultura".
+
+#### 2.4.1 Brasólia
+<img src="http://i.imgur.com/KsWTNyM.jpg" width="350">
+
+Figura 1 - Tela de filtros do app Brasólia
+
+O aplicativo Brasólia é uma plataforma mobile para visualização de eventos culturais de diversos tipos, porém disponível apenas para a cidade de Brasília. Em comparação com a plataforma "Quero Cultura", o Brasólia está disponível para uma gama muito pequena de usuários, por ser um aplicativo (não pode ser acessado via computadores) e também por estar disponível atualmente apenas para iOS, limitando muito o uso do app para os usuários. além disso, a ideia do "Quero Cultura" é estar disponível para todo o Brasil, enquanto o Brasólia está limitado apenas para a capital Brasília. Um ponto em destaque do aplicativo é a intuitividade de se encontrar um evento que seja do agrado do usuário, devido à facilidade de se utilizar o filtro de sessões.
+
+#### 2.4.2 Mapa nas Nuvens
+
+<img src="http://i.imgur.com/l9l8ZFV.jpg" width="800">
+
+Figura 2 - Tela de mapa do website Mapa nas Nuvens
+
+
+O Mapa nas Nuvens é uma plataforma colaborativa de visualização de eventos culturais dentro do Distrito Federal. A plataforma pode ser visualizada através de um website responsivo, onde qualquer cidadão tem a chance de criar um ponto no mapa que mostra a localização de espaços, agentes ou ações culturais, além de incluir informações sobre datas e horários dos eventos. A plataforma é uma iniciativa do Governo do Distrito Federal, e está no ar desde 2016. Há diversos filtros no site que facilitam a visualização de eventos que sejam do interesse de cada usuário, como por exemplo na aba "ações" é possível definir quais são as linguagens e classificações de interesse. Ao contrário do "Quero Cultura", esta plataforma está limitada ao Distrito Federal.
+
+#### 2.4.2 Mapas Culturais
+
+<img src="http://i.imgur.com/wOEFmry.png" width="800">
+
+Figura 3 - Tela de mapa do website Mapas Culturais
+
+O Mapas Culturais é um website responsivo que possui informações a respeito de eventos, espaços, agentes e projetos culturais. É uma plataforma muito similar ao Mapa nas Nuvens, porém se extende a todo o Brasil. Já é um exemplo mais próximo à plataforma "Quero Cultura", por ser um website e também por possuir informações a respeito de eventos que contemplam todo o território nacional. É uma iniciativa do Governo Nacional, e assim como o Mapa nas Nuvens também possui diversos filtros para facilitar o encontro de eventos pelo usuário.
 
 ## 3. Envolvidos 
 ---------------------------
