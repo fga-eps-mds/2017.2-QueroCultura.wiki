@@ -47,6 +47,7 @@ No curso do deste projeto serão usadas ferramentas para apoiar no desenvolvimen
 ## 4 - Gerenciamento de repositórios de código
 ### 4.1 - Política de Commits
 ### 4.2 - Política de Branches
+[[images/gcs-images/branches.png]]
 ### 4.3 - Utilização das Branches
 #### Padrão para Casos de Uso:
 #### Padrão para Histórias de Usuário:
