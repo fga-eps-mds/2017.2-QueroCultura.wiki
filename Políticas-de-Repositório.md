@@ -7,8 +7,10 @@
 * Devem começar com um verbo no infinitivo dizendo o que aquele commit faz. Ex: "Create new home Screen"
 
 ## Branches
-Temos duas branches importantes, Devel e Master. Nenhuma dessas deve ser commitada diretamente pelo time de desenvolvimento de nenhuma Feature.
-Para cada Feature uma nova branch deve ser criada com base no último commit da Devel. O nome da branch deve seguir o modelo: UC_[NomeDoCasoDeUsoEmCamelCase]
+Temos duas branches importantes, Devel e Master. Nenhuma dessas deve ser commitada diretamente pelo time de desenvolvimento de nenhuma Feature.  
+  
+Para cada Feature uma nova branch deve ser criada com base no último commit da Devel. O nome da branch deve seguir o modelo: UC_[NomeDoCasoDeUsoEmCamelCase]  
+  
 Quando a feature estiver terminada e a build no TravisCI estiver marcada com OK, um pull request deve ser criado para a Devel e aceito por outro membro que não tenha trabalhado naquela feature.
 
 ## Conflitos
