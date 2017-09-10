@@ -70,8 +70,7 @@ GNU GENERAL PUBLIC LICENSE, Version 3, 29 June 2007
 
 ## 9. Padrões Aplicáveis
 -------------------------
-O padrão arquitetural utilizado na aplicação foi: MTV(MODEL - TEMPLATES - VIEW). 
-
+O padrão arquitetural utilizado na aplicação foi: MVT(Model - View - Template)
 ## 10. Bibliografia:
 -------------------------
 http://www.funpar.ufpr.br:8080/rup/webtmpl/templates/req/rup_sspec.htm
