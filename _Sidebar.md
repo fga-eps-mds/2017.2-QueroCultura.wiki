@@ -18,6 +18,7 @@
 * [Requisitos]()
 * [Recursos Humanos](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-dos-Recusrsos-Humanos)
 * [Comunicação](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o)
+* [Cronograma]()
 * [Custos](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/wiki/Plano-de-Gerenciamento-de-Custos)
 * [Aquisições](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/wiki/Plano-de-Gerenciamento-de-Aquisi%C3%A7%C3%B5es)
 * [Qualidade](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/wiki/Plano-de-Gerenciamento-de-Qualidade)
