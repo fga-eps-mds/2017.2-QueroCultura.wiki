@@ -2,6 +2,7 @@
 * [Visão Geral](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/wiki)
 * [Lincença](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/blob/master/LICENSE)
 * [Contatos](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/wiki/Contatos)
+* [Políticas de Repositório](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Pol%C3%ADticas-de-Reposit%C3%B3rio)
 
 ## **Gerência de Projeto**
 
@@ -31,3 +32,4 @@
 * [Especificação de Caso de Teste](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-teste)
 * [Relatório de Testes](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/wiki/Relat%C3%B3rio-de-Testes)
 * [Glossário](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/wiki/Gloss%C3%A1rio)
+
