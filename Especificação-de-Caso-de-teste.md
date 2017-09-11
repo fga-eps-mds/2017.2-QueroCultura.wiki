@@ -254,11 +254,11 @@ Data|Versão|Descrição|Autor(es)
 
 ### CT012_01: Clicar para visualizar os indicadores mistos.
 
-**Descrição:** Este caso de teste verificará se o usuário foi redirecionado de forma correta para a página onde serão apresentadas as informações relacionadas ás combinações de categorias.
+**Descrição:** Este caso de teste verificará se o usuário foi redirecionado de forma correta para a página onde serão apresentadas as informações relacionadas á uma combinação de categorias.
 
 **Pré condições:** Selecionar a opção para visualizar os indicadores mistos.
 
-**Pós condições:** O sistema exibirá informações relacionadas ás combinações de categorias.
+**Pós condições:** O sistema exibirá informações relacionadas á uma combinação de categorias.
 
 **Dados requeridos:** Não existem dados requeridos.
 
