@@ -8,6 +8,7 @@ Data|Versão|Descrição|Autor(es)
 6/09/2017|1.3|Correção CT1,CT2 | Caio Oliveira de Moraes
 7/09/2017|1.4|Correção visual | Lucas Siqueira Rodrigues
 11/09/2017|1.5|Criação do Sumário | Caio Oliveira de Moraes
+11/09/2017|1.6|CT12| Matheus rodrigues do Nascimento
 
 ## Sumário
 ---
@@ -22,7 +23,7 @@ Data|Versão|Descrição|Autor(es)
 9. [**UC09: Visualizar indicadores nacionais**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-teste#uc09-visualizar-indicadores-nacionais)
 10. [**UC10: Visualizar indicadores estaduais**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-teste#uc10-visualizar-indicadores-estaduais)
 11. [**UC11: Visualizar indicadores municipais**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-teste#uc11-visualizar-indicadores-municipais)
-
+12. [**UC12: Visualizar indicadores mistos**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-teste#uc12-visualizar-indicadores-mistos)
 
 ## UC01: Visualizar o mapa em tempo real
 
@@ -240,6 +241,28 @@ Data|Versão|Descrição|Autor(es)
 **Dados requeridos:** não existem dados requeridos.
 
 ### CT011_02: Verificar se os dados foram apresentados é diferente de nulos.
+
+**Descrição:** Este caso de teste irá verificar se todos os dados são diferentes de null.
+
+**Pré condições:** Não existem pré condições.
+
+**Pós condições:** O sistema deve apresentar os dados que forem diferente de nulos para o usuário.
+
+**Dados requeridos:** Não existem dados requeridos.
+
+## UC12 Visualizar indicadores mistos
+
+### CT012_01: Clicar para visualizar os indicadores mistos.
+
+**Descrição:** Este caso de teste verificará se o usuário foi redirecionado de forma correta para a página onde serão apresentadas as informações relacionadas ás combinações de categorias.
+
+**Pré condições:** Selecionar a opção para visualizar os indicadores mistos.
+
+**Pós condições:** O sistema exibirá informações relacionadas ás combinações de categorias.
+
+**Dados requeridos:** Não existem dados requeridos.
+
+### CT012_02: Verificar se os dados foram apresentados é diferente de nulos.
 
 **Descrição:** Este caso de teste irá verificar se todos os dados são diferentes de null.
 
