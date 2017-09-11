@@ -97,7 +97,7 @@ Ator | Descrição
 
 **UC13 Visualizar indicadores municipais:** Essa funcionalidade permite ao usuário visualizar informações municipais relacionas a cultura.
 
-**UC14 Visualizar indicadores mistos:** Este caso permite que o usuário visualize um indicador de uma combinação de categorias.
+**UC14 Visualizar indicadores mistos:** Essa funcionalidade permite que o usuário visualize um indicador de uma combinação de categorias.
 
 ## 4. Metas e restrições de arquitetura
 --------------------------------------------------
