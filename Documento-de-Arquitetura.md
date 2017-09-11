@@ -14,6 +14,7 @@ Data|Versão|Descrição|Autor(es)
 08/09/2017 | 1.9 | Adição da Visão de implementação | Lucas Pereira de Andrade Macêdo
 08/09/2017 | 2.0 | Revisão textual do documento corrigindo erros relacionados ao português | Lucas Pereira de Andrade Macêdo
 08/09/2017 | 2.1 | Revisão no tópico 3.3 | Cleber José de Castro Júnior
+10/09/2017 | 2.2 | Revisão no tópico 3.3 | Caio Oliveira de Moraes 
 
 ## Sumário
 1. [**Introdução**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Arquitetura#1-introdu%C3%A7%C3%A3o)
@@ -95,6 +96,8 @@ Ator | Descrição
 **UC12 Visualizar indicadores estaduais:** Essa funcionalidade permite ao usuário visualizar informações estaduais relacionas a cultura.
 
 **UC13 Visualizar indicadores municipais:** Essa funcionalidade permite ao usuário visualizar informações municipais relacionas a cultura.
+
+**UC14 Visualizar indicadores mistos:** Este caso permite que o usuário visualize um indicador de uma combinação de categorias.
 
 ## 4. Metas e restrições de arquitetura
 --------------------------------------------------
