@@ -7,6 +7,22 @@ Data|Versão|Descrição|Autor(es)
 5/09/2017|1.2|CT2| Caio Oliveira de Moraes
 6/09/2017|1.3|Correção CT1,CT2 | Caio Oliveira de Moraes
 7/09/2017|1.4|Correção visual | Lucas Siqueira Rodrigues
+11/09/2017|1.5|Criação do Sumário | Caio Oliveira de Moraes
+
+## Sumário
+---
+1. [**UC01: Visualizar o mapa em tempo real**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-teste#uc01-visualizar-o-mapa-em-tempo-real)
+2. [**UC02: Compartilhar indicadores em redes sociais**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-teste#uc02-compartilhar-indicadores-em-redes-sociais)
+3. [**UC03: Visualizar indicadores de projetos**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-teste#uc03-visualizar-indicadores-de-projetos)
+4. [**UC04: Visualizar indicadores de espaços**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-teste#uc04-visualizar-indicadores-de-espa%C3%A7os)
+5. [**UC05: Visualizar indicadores de eventos**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-teste#uc05-visualizar-indicadores-de-eventos)
+6. [**UC06: Visualizar indicadores de museus**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-teste#uc06-visualizar-indicadores-de-museus)
+7. [**UC07: Visualizar indicadores de bibliotecas**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-teste#uc07-visualizar-indicadores-de-bibliotecas)
+8. [**UC08: Visualizar indicadores de agentes**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-teste#uc08-visualizar-indicadores-de-agentes)
+9. [**UC09: Visualizar indicadores nacionais**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-teste#uc09-visualizar-indicadores-nacionais)
+10. [**UC10: Visualizar indicadores estaduais**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-teste#uc10-visualizar-indicadores-estaduais)
+11. [**UC11: Visualizar indicadores municipais**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-teste#uc11-visualizar-indicadores-municipais)
+
 
 ## UC01: Visualizar o mapa em tempo real
 
