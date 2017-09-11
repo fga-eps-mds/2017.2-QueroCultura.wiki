@@ -282,9 +282,9 @@ Data|Versão|Descrição |Autor(es)
 
 **Fluxo de exceção:** Se não houver conexão com a internet ou se a conexão de internet for perdida durante o passo 3 do fluxo principal indicador não será carregado na nova guia ou aba.
 
-## UC14: Visualizar indicadors mistos
+## UC14: Visualizar indicadores mistos
 ---
-**Descrição:** Este caso permite que o usuário vizualize um indicador de uma combiação de categorias.
+**Descrição:** Este caso permite que o usuário visualize um indicador de uma combinação de categorias.
 
 **Ator Principal:** Cidadão.
 
