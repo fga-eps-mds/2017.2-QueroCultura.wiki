@@ -279,3 +279,19 @@ Data|Versão|Descrição |Autor(es)
 **Fluxo alternativo:** Este caso de uso não possui fluxo alternativo.
 
 **Fluxo de exceção:** Se não houver conexão com a internet ou se a conexão de internet for perdida durante o passo 3 do fluxo principal indicador não será carregado na nova guia ou aba.
+
+## UC14: Visualizar indicadors mistos
+---
+**Descrição:** Este caso permite que o usuário vizualize um indicador de uma combiação de categorias.
+
+**Ator Principal:** Cidadão.
+
+**Fluxo Principal:** O fluxo começa quando o usuário clica na aba de indicadores mistos.
+> - **1.** O sistema abre uma nova guia ou aba que mostrará as opções de categorias combinadas, para visualização.
+> - **2.**  O indicador é selecionado.
+> - **3.** O indicador é apresentado na tela.  
+> - **4.** O caso de uso é encerrado.  
+
+**Fluxo alternativo:** Este caso de uso não possui fluxo alternativo.
+
+**Fluxo de exceção:** Se não houver conexão com a internet ou se a conexão de internet for perdida durante o passo 3 do fluxo principal indicador não será carregado na nova guia ou aba.
