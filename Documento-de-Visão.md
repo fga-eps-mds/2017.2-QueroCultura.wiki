@@ -167,10 +167,10 @@ Acesso em: 27 de agosto de 2017.
 Disponível em: < http://demoiselle.sourceforge.net/process/ds/1.2.3-BETA1/ProcessoDemoisellePlugin/workproducts/documentoVisao_DFFF024D.html >
 Acesso em: 27 de agosto de 2017.
 
-> Mapa nas Nuvens 
+> Mapa nas Nuvens. 
 Disponível em: < http://mapa.cultura.df.gov.br >
 Acesso em: 11 de agosto de 2017.
 
-> Mapa da Cultura
+> Mapa da Cultura.
 Disponível em: < http://mapas.cultura.gov.br >
 Acesso em: 11 de agosto de 2017.
