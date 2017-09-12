@@ -2,13 +2,15 @@
 -------------------------
 Data|Versão|Descrição|Autor(es)
 ---- |----------------------- |--------------------|-----------
-26/08/2017|1|Abertura do documento| Caio Oliveira de Moraes, Cleber José de Castro Júnior, Iago Neres Oliveira,  Igor Guimarães Veludo, Lucas Pereira de Andrade Macêdo, Lucas Siqueira Rodrigues, Matheus Rodrigues do Nascimento
-5/09/2017|1.1|CT1,CT3,CT4,CT5,CT6,CT7,CT8,CT9,CT10,CT11| Lucas Siqueira Rodrigues
-5/09/2017|1.2|CT2| Caio Oliveira de Moraes
-6/09/2017|1.3|Correção CT1,CT2 | Caio Oliveira de Moraes
-7/09/2017|1.4|Correção visual | Lucas Siqueira Rodrigues
-11/09/2017|1.5|Criação do Sumário | Caio Oliveira de Moraes
-11/09/2017|1.6|CT12| Matheus rodrigues do Nascimento
+26/08/2017| 1 | Abertura do documento | Caio Oliveira de Moraes, Cleber José de Castro Júnior, Iago Neres Oliveira,  Igor Guimarães Veludo, Lucas Pereira de Andrade Macêdo, Lucas Siqueira Rodrigues, Matheus Rodrigues do Nascimento
+5/09/2017 | 1.1 | CT1,CT3,CT4,CT5,CT6,CT7,CT8,CT9,CT10,CT11 | Lucas Siqueira Rodrigues
+5/09/2017 | 1.2 | CT2 | Caio Oliveira de Moraes
+6/09/2017 | 1.3 | Correção CT1,CT2 | Caio Oliveira de Moraes
+7/09/2017 | 1.4 | Correção visual | Lucas Siqueira Rodrigues
+11/09/2017 | 1.5 | Criação do Sumário | Caio Oliveira de Moraes
+11/09/2017 | 1.6 | CT14 | Matheus rodrigues do Nascimento
+11/09/2017 | 1.7 | CT2 e CT3 | Iago Neres Oliveira
+12/09/2017 | 1.8 | Adição das Referências Bibliográficas e atualização do sumário | Lucas Pereira de Andrade Macêdo 
 
 ## Sumário
 ---
@@ -26,6 +28,7 @@ Data|Versão|Descrição|Autor(es)
 12. [**UC12: Visualizar indicadores estaduais**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-teste#uc12-visualizar-indicadores-estaduais)
 13. [**UC13: Visualizar indicadores municipais**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-teste#uc13-visualizar-indicadores-municipais)
 14. [**UC14: Visualizar indicadores mistos**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-teste#uc14-visualizar-indicadores-mistos)
+15. [**Referências Bibliográficas**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-teste#uc14-visualizar-indicadores-mistos)
 
 ## UC01: Visualizar o mapa em tempo real
 
@@ -295,3 +298,13 @@ Data|Versão|Descrição|Autor(es)
 **Pós condições:** O sistema deve apresentar os dados que forem diferente de nulos para o usuário.
 
 **Dados requeridos:** Não existem dados requeridos.
+
+## 15. Referências Bibliográficas:
+-------------------------
+> Artefato - Documento de Casos de Uso.
+Disponível em: < https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Especifica%C3%A7%C3%A3o-de-Casos-de-Uso >
+Acesso em: 3 de setembro de 2017.
+
+> Artefato - Documento de Casos de Uso.
+Disponível em: < https://github.com/fga-gpp-mds/2016.2-WikiLegis/wiki/Especifica%C3%A7%C3%A3o-de-casos-de-teste >
+Acesso em: 3 de setembro de 2017.
