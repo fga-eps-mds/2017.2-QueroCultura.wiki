@@ -59,11 +59,13 @@ Descrição da camada "DAO":
 - **"DAO"** - Desempenhará um papel semelhante ao de um pacote DAO tendo a responsabilidade de cuidar da comunicação com uma API, gerando encapsulamento das transações e disponibilizando as outras partes do sistema os dados provenientes de uma API que necessitam para realizar suas funções dentro do contexto de processamento de dados, geração de indicadores e atualizações em tempo real. Tem iteração direta com a camada View e indireta com as demais através da camada View.        
 
 [[images/diagrama_de_camadas2.png]]
+Figura 1 - Diagrama de Camadas.
 
 ## 3. Visão de casos de uso:
 ------------------------------------
 ### 3.1. Atores:
 [[images/atores.png]]
+Figura 2 - Diagrama de Atores.
 
 Ator | Descrição
 ----------|-----------------
@@ -72,6 +74,8 @@ Ator | Descrição
 
 ### 3.2. Diagrama de casos de uso:
 [[images/diagramaDeCasosDeUso.png]]
+Figura 3 - Diagrama de Casos de Uso.
+
 ### 3.3. Descrição dos casos de uso: 
 
 - **UC01 Visualizar o mapa de atualizações culturais em tempo real:** Essa funcionalidade permite o usuário visualizar o mapa do Brasil em tempo real de acordo com edições que acontecerem em eventos, agentes, espaços e projetos da plataforma mapas culturais
