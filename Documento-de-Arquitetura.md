@@ -62,7 +62,7 @@ Descrição da camada "DAO":
 
 ## 3. Visão de casos de uso:
 ------------------------------------
-### 3.1 Atores:
+### 3.1. Atores:
 [[images/atores.png]]
 
 Ator | Descrição
@@ -70,37 +70,37 @@ Ator | Descrição
 **Cidadão** |O cidadão pode visualizar o mapa em tempo real, compartilhar indicadores em redes sociais, visualizar indicadores de projetos, espaços, eventos, museus, bibliotecas, agentes. Visualizar indicadores nacionais,estaduais, municipais e mistos.
 **Sistema** |O sistema será responsável por atualizar os dados obtidos na API Mapas Culturais e refiná-los.
 
-### 3.2 Diagrama de casos de uso:
+### 3.2. Diagrama de casos de uso:
 [[images/diagramaDeCasosDeUso.png]]
-### 3.3 Descrição dos casos de uso: 
+### 3.3. Descrição dos casos de uso: 
 
-**UC01 Visualizar o mapa de atualizações culturais em tempo real:** Essa funcionalidade permite o usuário visualizar o mapa do Brasil em tempo real de acordo com edições que acontecerem em eventos, agentes, espaços e projetos da plataforma mapas culturais
+- **UC01 Visualizar o mapa de atualizações culturais em tempo real:** Essa funcionalidade permite o usuário visualizar o mapa do Brasil em tempo real de acordo com edições que acontecerem em eventos, agentes, espaços e projetos da plataforma mapas culturais
 
-**UC02 Atualizar dados brutos do sistema:** Essa funcionalidade tem o objetivo manter os dados brutos que são coletados da plataforma mapas culturais atualizados.
+- **UC02 Atualizar dados brutos do sistema:** Essa funcionalidade tem o objetivo manter os dados brutos que são coletados da plataforma mapas culturais atualizados.
 
-**UC03 Atualizar dados refinados do sistema:** Essa funcionalidade tem o objetivo manter os dados que forem refinados, para serem utilizados nos outros casos de uso atualizados.
+- **UC03 Atualizar dados refinados do sistema:** Essa funcionalidade tem o objetivo manter os dados que forem refinados, para serem utilizados nos outros casos de uso atualizados.
 
-**UC04 Compartilhar indicadores em redes sociais:** Essa funcionalidade permite o usuário compartilhar informações sobre um indicador cultural.
+- **UC04 Compartilhar indicadores em redes sociais:** Essa funcionalidade permite o usuário compartilhar informações sobre um indicador cultural.
 
-**UC05 Visualizar indicadores de projetos:** Essa funcionalidade permite ao usuário visualizar informações relacionadas aos projetos.
+- **UC05 Visualizar indicadores de projetos:** Essa funcionalidade permite ao usuário visualizar informações relacionadas aos projetos.
 
-**UC06 Visualizar indicadores de espaços:** Essa funcionalidade permite ao usuário visualizar informações relacionas aos espaços.
+- **UC06 Visualizar indicadores de espaços:** Essa funcionalidade permite ao usuário visualizar informações relacionas aos espaços.
 
-**UC07 Visualizar indicadores de eventos:** Essa funcionalidade permite ao usuário visualizar informações relacionas aos eventos.
+- **UC07 Visualizar indicadores de eventos:** Essa funcionalidade permite ao usuário visualizar informações relacionas aos eventos.
 
-**UC08 Visualizar indicadores de museus:** Essa funcionalidade permite ao usuário visualizar informações relacionas aos museus.
+- **UC08 Visualizar indicadores de museus:** Essa funcionalidade permite ao usuário visualizar informações relacionas aos museus.
 
-**UC09 Visualizar indicadores de bibliotecas:** Essa funcionalidade permite ao usuário visualizar informações relacionas as bibliotecas.
+- **UC09 Visualizar indicadores de bibliotecas:** Essa funcionalidade permite ao usuário visualizar informações relacionas as bibliotecas.
 
-**UC10 Visualizar indicadores de agentes:** Essa funcionalidade permite ao usuário visualizar informações relacionas aos agentes.
+- **UC10 Visualizar indicadores de agentes:** Essa funcionalidade permite ao usuário visualizar informações relacionas aos agentes.
 
-**UC11 Visualizar indicadores nacionais:** Essa funcionalidade permite ao usuário visualizar informações nacionais relacionadas a cultura.
+- **UC11 Visualizar indicadores nacionais:** Essa funcionalidade permite ao usuário visualizar informações nacionais relacionadas a cultura.
 
-**UC12 Visualizar indicadores estaduais:** Essa funcionalidade permite ao usuário visualizar informações estaduais relacionas a cultura.
+- **UC12 Visualizar indicadores estaduais:** Essa funcionalidade permite ao usuário visualizar informações estaduais relacionas a cultura.
 
-**UC13 Visualizar indicadores municipais:** Essa funcionalidade permite ao usuário visualizar informações municipais relacionas a cultura.
+- **UC13 Visualizar indicadores municipais:** Essa funcionalidade permite ao usuário visualizar informações municipais relacionas a cultura.
 
-**UC14 Visualizar indicadores mistos:** Essa funcionalidade permite que o usuário visualize um indicador de uma combinação de categorias.
+- **UC14 Visualizar indicadores mistos:** Essa funcionalidade permite que o usuário visualize um indicador de uma combinação de categorias.
 
 ## 4. Metas e restrições de arquitetura
 --------------------------------------------------
