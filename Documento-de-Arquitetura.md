@@ -14,7 +14,8 @@ Data|Versão|Descrição|Autor(es)
 08/09/2017 | 1.9 | Adição da Visão de implementação | Lucas Pereira de Andrade Macêdo
 08/09/2017 | 2.0 | Revisão textual do documento corrigindo erros relacionados ao português | Lucas Pereira de Andrade Macêdo
 08/09/2017 | 2.1 | Revisão no tópico 3.3 | Cleber José de Castro Júnior
-10/09/2017 | 2.2 | Revisão no tópico 3.3 | Caio Oliveira de Moraes 
+10/09/2017 | 2.2 | Revisão no tópico 3.3 | Caio Oliveira de Moraes
+11/09/2017 | 2.3 | Adição diagrama de camadas | Caio Oliveira de Moraes 
 
 ## Sumário
 1. [**Introdução**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Arquitetura#1-introdu%C3%A7%C3%A3o)
@@ -51,11 +52,12 @@ Descrição das camadas de dados do MVT:
 - **View** - É a camada encarregada de interpretar entradas vindas de outros sistemas ou da interface do próprio sistema(Template), distribuindo comandos que geram atualização, busca de dados ou requisições em outras partes do próprio sistema ou de outro sistema que esteja sendo consumido fazendo uso das classes definidas na camada de modelo(Model), tais comandos podem ser utilizados pela camada de visualização(Template) para realizar interação do usuário com sistema atendendo suas demandas de busca, visualização de dados, entre outras demandas.
 - **Template** - Camada incumbida de ser a interface do sistema sendo responsável por toda a comunicação entre usuário e aplicação, contém por trás de suas telas um uso intenso das camadas View e Model(De forma indireta) que podemos considerar como o "coração" e o "corpo" do sistema respectivamente. É composta de HTML, CSS e javascript, havendo possibilidade do uso de outras tecnologias menos conhecidas. Na maioria dos casos todas as tecnologias usadas nesta camada do sistema são voltadas a iteração com o usuário procurando gerar uma interface agradável, bonita e fácil de usar, um fluxo de dados leve visando um tempo de resposta curto, entre outros requisitos que uma camada de apresentação deve ter para ser considerada excelente.
 
-[[images/mvt.png]]
 
 Descrição da camada "DAO":
 
 - **"DAO"** - Desempenhará um papel semelhante ao de um pacote DAO tendo a responsabilidade de cuidar da comunicação com uma API, gerando encapsulamento das transações e disponibilizando as outras partes do sistema os dados provenientes de uma API que necessitam para realizar suas funções dentro do contexto de processamento de dados, geração de indicadores e atualizações em tempo real. Tem iteração direta com a camada View e indireta com as demais através da camada View.        
+
+[[images/diagrama_de_camadas2.png]]
 
 ## 3. Visão de casos de uso:
 ------------------------------------
