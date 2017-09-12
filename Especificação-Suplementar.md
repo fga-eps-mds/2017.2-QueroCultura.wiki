@@ -17,7 +17,7 @@ Data|Versão|Descrição|Autor(es)
 7. [**Interfaces**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-Suplementar#7-interfaces)
 8. [**Observações Legais e Direitos Autorais**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-Suplementar#8-observa%C3%A7%C3%B5es-legais-e-direitos-autorais)
 9. [**Padrões Aplicáveis**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-Suplementar#9-padr%C3%B5es-aplic%C3%A1veis)
-10. [**Referências Bibliográficas**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-Suplementar#10-bibliografia)
+10. [**Referências Bibliográficas**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-Suplementar#10-refer%C3%AAncias-bibliogr%C3%A1ficas)
 
 ## 1. Introdução
 ------------------
