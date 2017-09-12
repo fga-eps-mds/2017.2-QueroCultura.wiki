@@ -1,7 +1,9 @@
 [[images/logo_tamanho1.png]]
 ## Sobre o Mapas Culturais do Ministério da Cultura
 
-## Sobre o Projeto Indicadores Culturais
+## Sobre o Projeto QueroCultura
+
+O QueroCultura é uma plataforma Web de visualização de dados, que processa dados já existentes na plataforma "Mapas Culturais" gerando indicadores culturais de forma objetiva e transparente, com uma boa usabilidade e uma interface acessível aos usuários.
 
 ## Sobre a Equipe de Projeto
 
