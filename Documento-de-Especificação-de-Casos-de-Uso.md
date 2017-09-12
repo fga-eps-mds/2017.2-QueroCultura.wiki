@@ -14,6 +14,7 @@ Data|Versão|Descrição |Autor(es)
 07/09/2017 | 1.9| Atualização UC02 | Iago Neres Oliveira
 08/09/2017 | 2.0| Adição do sumário | Cleber José de Castro Júnior
 10/09/2017 | 2.1| Adição UC14 | Caio Oliveira de Moraes
+11/09/2017 | 2.2| Atualização UC14 | Matheus rodrigues do Nascimento
 
 
 ## Sumário
@@ -286,7 +287,7 @@ Data|Versão|Descrição |Autor(es)
 
 ## UC14: Visualizar indicadores mistos
 ---
-**Descrição:** Este caso permite que o usuário visualize um indicador de uma combinação de categorias.
+**Descrição:** Este caso permite que o usuário visualize indicadores relacionados ás combinações de categorias.
 
 **Ator Principal:** Cidadão.
 
