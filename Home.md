@@ -1,6 +1,13 @@
 [[images/logo_tamanho1.png]]
 ## Sobre o Mapas Culturais do Ministério da Cultura
 
+O Mapa da Cultura é um espaço para integrar e dar visibilidade para projetos, artistas, espaços, eventos culturais e seus produtores. Ele é a principal base de informações e indicadores do Ministério da Cultura, se constituindo o pilar principal do SNIIC.
+
+No mapa estão reunidas informações do antigo Registro Aberto da Cultura - RAC, da Rede Cultura Viva, do Sistema Nacional de Bibliotecas Públicas - SNBP e do Cadastro Nacional de Museus.
+
+> Mapa da Cultura.
+Disponível em: < http://mapas.cultura.gov.br >
+
 ## Sobre o Projeto QueroCultura
 
 O QueroCultura é uma plataforma Web de visualização de dados, que processa dados já existentes na plataforma "Mapas Culturais" gerando indicadores culturais de forma objetiva e transparente, com uma boa usabilidade e uma interface acessível aos usuários.
