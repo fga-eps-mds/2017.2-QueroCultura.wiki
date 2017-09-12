@@ -3,18 +3,19 @@
 Data|Versão|Descrição |Autor(es) 
 ---- |----------------------- |--------------------|-----------
 25/08/2017 | 1 | Abertura do Documento | Caio Oliveira de Moraes,	Cleber José de Castro Júnior, Iago Neres Oliveira, Igor Guimarães Veludo,	Lucas Pereira de Andrade Macêdo,	Lucas Siqueira Rodrigues, Matheus Rodrigues do Nascimento.
-03/09/2017 | 1.1| UC01 | Lucas Siqueira Rodrigues
-03/09/2017 | 1.2| UC02 | Caio Oliveira de Moraes
-03/09/2017 | 1.3| UC03 | Cleber José de Castro Júnior
-04/09/2017 | 1.4| UC04 | Lucas Pereira de Andrade Macêdo
-04/09/2017 | 1.5| Correção do UC02 | Caio Oliveira de Moraes
-05/09/2017 | 1.6| UC05, UC06, UC07, UC08, UC09, UC10, UC11, UC12, UC13 | Matheus Rodrigues
-06/09/2017 | 1.7| Atualizando UC01, UC03 | Cleber José de Castro Júnior
-06/09/2017 | 1.8| Atualização UC05, UC06, UC07, UC08, UC09, UC10, UC11, UC12, UC13 | Matheus Rodrigues
-07/09/2017 | 1.9| Atualização UC02 | Iago Neres Oliveira
-08/09/2017 | 2.0| Adição do sumário | Cleber José de Castro Júnior
-10/09/2017 | 2.1| Adição UC14 | Caio Oliveira de Moraes
-11/09/2017 | 2.2| Atualização UC14 | Matheus rodrigues do Nascimento
+03/09/2017 | 1.1 | UC01 | Lucas Siqueira Rodrigues
+03/09/2017 | 1.2 | UC02 | Caio Oliveira de Moraes
+03/09/2017 | 1.3 | UC03 | Cleber José de Castro Júnior
+04/09/2017 | 1.4 | UC04 | Lucas Pereira de Andrade Macêdo
+04/09/2017 | 1.5 | Correção do UC02 | Caio Oliveira de Moraes
+05/09/2017 | 1.6 | UC05, UC06, UC07, UC08, UC09, UC10, UC11, UC12, UC13 | Matheus Rodrigues
+06/09/2017 | 1.7 | Atualizando UC01, UC03 | Cleber José de Castro Júnior
+06/09/2017 | 1.8 | Atualização UC05, UC06, UC07, UC08, UC09, UC10, UC11, UC12, UC13 | Matheus Rodrigues
+07/09/2017 | 1.9 | Atualização UC02 | Iago Neres Oliveira
+08/09/2017 | 2.0 | Adição do sumário | Cleber José de Castro Júnior
+10/09/2017 | 2.1 | Adição UC14 | Caio Oliveira de Moraes
+11/09/2017 | 2.2 | Atualização UC14 | Matheus rodrigues do Nascimento
+11/09/2017 | 2.3 | Adição das Referências Bibliográficas e atualização do sumário | Lucas Pereira de Andrade Macêdo
 
 
 ## Sumário
@@ -32,6 +33,7 @@ Data|Versão|Descrição |Autor(es)
 12. [**UC12: Visualizar indicadores estaduais**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#uc12-visualizar-indicadores-estaduais)
 13. [**UC13: Visualizar indicadores municipais**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#uc13-visualizar-indicadores-municipais)
 14. [**UC14: Visualizar indicadores mistos**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#uc14-visualizar-indicadores-mistos)
+15. [**Referências Bibliográficas**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#uc14-visualizar-indicadores-mistos)
 
 
 ## UC01: Visualizar o mapa de atualizações culturais em tempo real
@@ -300,3 +302,9 @@ Data|Versão|Descrição |Autor(es)
 **Fluxo alternativo:** Este caso de uso não possui fluxo alternativo.
 
 **Fluxo de exceção:** Se não houver conexão com a internet ou se a conexão de internet for perdida durante o passo 3 do fluxo principal indicador não será carregado na nova guia ou aba.
+
+## 15. Referências Bibliográficas:
+-------------------------
+> Artefato - Documento de Casos de Uso.
+Disponível em: < https://github.com/fga-gpp-mds/2016.2-WikiLegis/wiki/Especifica%C3%A7%C3%A3o-de-caso-de-uso >
+Acesso em: 3 de setembro de 2017.
