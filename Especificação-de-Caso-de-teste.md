@@ -303,8 +303,8 @@ Data|Versão|Descrição|Autor(es)
 -------------------------
 > Artefato - Documento de Casos de Uso.
 Disponível em: < https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Especifica%C3%A7%C3%A3o-de-Casos-de-Uso >
-Acesso em: 3 de setembro de 2017.
+Acesso em: 5 de setembro de 2017.
 
 > Artefato - Documento de Casos de Uso.
 Disponível em: < https://github.com/fga-gpp-mds/2016.2-WikiLegis/wiki/Especifica%C3%A7%C3%A3o-de-casos-de-teste >
-Acesso em: 3 de setembro de 2017.
+Acesso em: 5 de setembro de 2017.
