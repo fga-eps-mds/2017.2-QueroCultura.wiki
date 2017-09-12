@@ -5,6 +5,7 @@ Data|Versão|Descrição|Autor(es)
 25/08/2017 | 1 | Abertura do Documento | Caio Oliveira de Moraes,	Cleber José de Castro Júnior, Iago Neres Oliveira, Igor Guimarães Veludo,	Lucas Pereira de Andrade Macêdo,	Lucas Siqueira Rodrigues, Matheus Rodrigues do Nascimento.
 3/09/2017| 1.1 | Criação e desenvolvimento dos tópicos| Lucas Siqueira Rodrigues
 08/09/2017| 1.2 | Adição do sumário | Cleber José de Castro Júnior
+11/09/2017 | 1.3 | Adição do Desempenho e Referências Bibliográficas | Lucas Pereira de Andrade Macêdo
 
 ## Sumário
 1. [**Introdução**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-Suplementar#1-introdu%C3%A7%C3%A3o)
@@ -16,8 +17,7 @@ Data|Versão|Descrição|Autor(es)
 7. [**Interfaces**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-Suplementar#7-interfaces)
 8. [**Observações Legais e Direitos Autorais**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-Suplementar#8-observa%C3%A7%C3%B5es-legais-e-direitos-autorais)
 9. [**Padrões Aplicáveis**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-Suplementar#9-padr%C3%B5es-aplic%C3%A1veis)
-10. [**Bibliografia**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-Suplementar#10-bibliografia)
-11. [**Referencias**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-Suplementar#11-referencias)
+10. [**Referências Bibliográficas**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-Suplementar#10-bibliografia)
 
 ## 1. Introdução
 ------------------
@@ -50,7 +50,7 @@ A aplicação web deverá ser responsiva, ela deve se adaptar ao dispositivo que
 
 ## 5. Desempenho
 ----------------
-===========================
+O desempenho da aplicação é altamente dependente da conexão a internet do usuário, em segundo plano há a quantidade de acessos simultâneos ao app e o tráfego de requisições a API que alimenta a aplicação. Tendo em vista tais fatos não podemos definir tempo de resposta e desempenho mínimos do app.  
 
 ## 6. Confiabilidade
 --------------------
@@ -71,15 +71,11 @@ GNU GENERAL PUBLIC LICENSE, Version 3, 29 June 2007
 ## 9. Padrões Aplicáveis
 -------------------------
 O padrão arquitetural utilizado na aplicação foi: MVT(Model - View - Template)
-## 10. Bibliografia:
+## 10. Referências Bibliográficas:
 -------------------------
-http://www.funpar.ufpr.br:8080/rup/webtmpl/templates/req/rup_sspec.htm
-data 3/09/2017 1:40
-
-## 11. Referencias:
-----------------------
-1.Documento de visão
-
+> Artefato - Documento de Visão.
+Disponível em: < https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Vis%C3%A3o >
+Acesso em: 3 de setembro de 2017.
 
 
 
