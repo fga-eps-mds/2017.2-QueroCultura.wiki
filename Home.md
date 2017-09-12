@@ -14,9 +14,9 @@ O QueroCultura é uma plataforma Web de visualização de dados, que processa da
 
 ## Sobre a Equipe de Projeto
 
-A equipe de projeto é composta por alunos das disciplinas Gestão de Portifólios e Projetos de Software (GPP) e Métodos de Desenvolvimento de Software (MDS), do curso de Engenharia de Software da Universidade de Brasília. O projeto é executado colaborativamente pelos alunos de ambas as disciplinas, porém, com diferentes focos e objetos de amprendizagem.
+A equipe de projeto é composta por alunos das disciplinas Gestão de Portfólios e Projetos de Software (GPP) e Métodos de Desenvolvimento de Software (MDS), do curso de Engenharia de Software da Universidade de Brasília. O projeto é executado colaborativamente pelos alunos de ambas as disciplinas, porém, com diferentes focos e objetos de aprendizagem.
 
-A tabela a seguir relaciona os mebros da equipe e as respectivas disciplinas em curso.
+A tabela a seguir relaciona os mebros da equipe e as respectivas disciplinas em curso:
 
 Disciplina|Aluno|Email|Github
 ---- |----------------------- |--------------------| ---------------------
