@@ -17,7 +17,7 @@ Data|Versão|Descrição|Autor(es)
 7/09/2017|2.2|Atualização do tópico 4.1.perspectiva do produto|Cleber José de Castro Júnior
 8/09/2017|2.3|Atualização do tópico 5|Lucas Siqueira Rodrigues
 8/09/2017|2.4|Criação do Sumário|Caio Oliveira de Moraes
-10/09/2017|2.5|Criação de Alternativas e Competições|Igor Guimarães Veludo
+10/09/2017|2.5|Criação de Alternativas|Igor Guimarães Veludo
 
 
 ## Sumário
@@ -41,8 +41,6 @@ O documento de visão é o responsável por demonstrar a visão geral, as caract
 O Ministério da Cultura é um órgão da administração pública federal direta que tem como áreas de competência a política nacional de cultura e a proteção do patrimônio histórico e cultural.
 
 O projeto QueroCultura tem como principal objetivo transformar os dados brutos fornecidos pela plataforma mapas culturais, do ministério da cultura, em indicadores para a melhor vizualização das informações para os usuários  
-
-
 
 ### 1.2. Visão Geral
 
@@ -73,9 +71,9 @@ Cidadão|Cidadão Brasileiro|Realizar consulta de informações sobre cultura.
 
    O ambiente será uma plataforma web responsiva, ou seja é adaptável ao dispositivo do usuário, a escolha por uma aplicação web deve-se ao fato dos usuários já utilizarem a plataforma Mapas Culturais, que também utiliza-se desse tipo de aplicação, assim evitando com que o usuário precise fazer muito esforço para continuar tendo desempenho constante e seguro dos informes. Tendo como objetivo consultar informações e dados relevantes da aplicação Mapas Culturais, sendo acessível em qualquer aparelho eletrônico com acesso a internet e a um navegador web.
 
-### 2.4. Alternativas e Competições
+### 2.4. Alternativas
 
-Nesta sessão serão listados alternativas à plataforma "Quero Cultura".
+Nesta sessão serão listados alguns exemplos de visualização de eventos culturais.
 
 #### 2.4.1 Brasólia
 <img src="http://i.imgur.com/KsWTNyM.jpg" width="350">
@@ -99,7 +97,7 @@ O Mapa nas Nuvens é uma plataforma colaborativa de visualização de eventos cu
 
 Figura 3 - Tela de mapa do website Mapas Culturais
 
-O Mapas Culturais é um website responsivo que possui informações a respeito de eventos, espaços, agentes e projetos culturais. É uma plataforma muito similar ao Mapa nas Nuvens, porém se extende a todo o Brasil. Já é um exemplo mais próximo à plataforma "Quero Cultura", por ser um website e também por possuir informações a respeito de eventos que contemplam todo o território nacional. É uma iniciativa do Governo Nacional, e assim como o Mapa nas Nuvens também possui diversos filtros para facilitar o encontro de eventos pelo usuário.
+O Mapas Culturais é um website que possui informações a respeito de eventos, espaços, agentes e projetos culturais. É uma plataforma muito similar ao Mapa nas Nuvens, porém se extende a todo o Brasil. Já é um exemplo mais próximo à plataforma "Quero Cultura", por ser um website e também por possuir informações a respeito de eventos que contemplam todo o território nacional. É uma iniciativa do Governo Nacional, e assim como o Mapa nas Nuvens também possui diversos filtros para facilitar o encontro de eventos pelo usuário.
 
 ## 3. Envolvidos 
 ---------------------------
@@ -168,3 +166,11 @@ Acesso em: 27 de agosto de 2017.
 > Artefato - Documento de Visão.
 Disponível em: < http://demoiselle.sourceforge.net/process/ds/1.2.3-BETA1/ProcessoDemoisellePlugin/workproducts/documentoVisao_DFFF024D.html >
 Acesso em: 27 de agosto de 2017.
+
+> Mapa nas Nuvens 
+Disponível em: < http://mapa.cultura.df.gov.br >
+Acesso em: 11 de agosto de 2017.
+
+> Mapa da Cultura
+Disponível em: < http://mapas.cultura.gov.br >
+Acesso em: 11 de agosto de 2017.
