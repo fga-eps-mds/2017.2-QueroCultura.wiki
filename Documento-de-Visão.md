@@ -18,6 +18,7 @@ Data|Versão|Descrição|Autor(es)
 8/09/2017|2.3|Atualização do tópico 5|Lucas Siqueira Rodrigues
 8/09/2017|2.4|Criação do Sumário|Caio Oliveira de Moraes
 10/09/2017|2.5|Criação de Alternativas|Igor Guimarães Veludo
+11/09/2017|2.6|Atualização do tópico 3|Caio Oliveira de Moraes
 
 
 ## Sumário
@@ -104,19 +105,20 @@ O Mapas Culturais é um website que possui informações a respeito de eventos, 
 
 | Nome |Descrição|Principais responsabilidades 
 | ------ | ------ | ------ |
-| Carla Aguiar Silva | Orientadora e avaliadora do projeto e produto| Acompanhar e avaliar o desenvolvimento do projeto e produto
-| Caio Oliveira de Moraes | Membro da equipe de desenvolvimento | Executar o projeto, desenvolvendo e mantendo a documentação e o software.
-| Cleber José de Castro Júnior | Membro da equipe de desenvolvimento | Executar o projeto, desenvolvendo e mantendo a documentação e o software.
-| Iago Neres Oliveira | Membro da equipe de desenvolvimento | Executar o projeto, desenvolvendo e mantendo a documentação e o software.
-| Igor Guimarães Veludo | Membro da equipe de desenvolvimento | Executar o projeto, desenvolvendo e mantendo a documentação e o software.
-| Lucas Pereira de Andrade Macêdo | Membro da equipe de desenvolvimento | Executar o projeto, desenvolvendo e mantendo a documentação e o software.
-| Lucas Siqueira Rodrigues | Membro da equipe de desenvolvimento | Executar o projeto, desenvolvendo e mantendo a documentação e o software.
-| Matheus Rodrigues do Nascimento | Membro da equipe de desenvolvimento | Executar o projeto, desenvolvendo e mantendo a documentação e o software.
-| Hugo Neves de Carvalho | Membro da equipe de gerenciamento |Gerir o projeto, planejando e administrando o andamento a fim de garantir que o produto final seja conforme especificado. 
-| Jeferson Alves Ferreira | Membro da equipe de gerenciamento |Gerir o projeto, planejando e administrando o andamento a fim de garantir que o produto final seja conforme especificado. 
-| Jousé Nascimento | Membro da equipe de gerenciamento |Gerir o projeto, planejando e administrando o andamento a fim de garantir que o produto final seja conforme especificado. 
-| Pablo Diego Silva da Silva | Membro da equipe de gerenciamento |Gerir o projeto, planejando e administrando o andamento a fim de garantir que o produto final seja conforme especificado. 
-| Rodrigo Oliveira Campos | Membro da equipe de gerenciamento |Gerir o projeto, planejando e administrando o andamento a fim de garantir que o produto final seja conforme especificado. 
+| Carla Aguiar Silva | Orientadora e avaliadora do projeto e produto| Orientar e direcionar o desenvolvimento do projeto.
+| Caio Oliveira de Moraes | Membro da equipe de desenvolvimento | Realizar o desenvolvimento do software e manter a documentação.
+| Cleber José de Castro Júnior | Membro da equipe de desenvolvimento | Realizar o desenvolvimento do software e manter a documentação.
+| Iago Neres Oliveira | Membro da equipe de desenvolvimento | Realizar o desenvolvimento do software e manter a documentação.
+| Igor Guimarães Veludo | Membro da equipe de desenvolvimento | Realizar o desenvolvimento do software e manter a documentação.
+| Lucas Pereira de Andrade Macêdo | Membro da equipe de desenvolvimento | Realizar o desenvolvimento do software e manter a documentação.
+| Lucas Siqueira Rodrigues | Membro da equipe de desenvolvimento | Realizar o desenvolvimento do software e manter a documentação.
+| Matheus Rodrigues do Nascimento | Membro da equipe de desenvolvimento | Realizar o desenvolvimento do software e manter a documentação. 
+| Hugo Neves de Carvalho | Membro da equipe de gerenciamento |Gerir o projeto e administrar o andamento, indicando os melhores caminhos e soluções.
+| Jeferson Alves Ferreira | Membro da equipe de gerenciamento | Gerir o projeto e administrar o andamento, indicando os melhores caminhos e soluções. 
+| Jousé Nascimento | Membro da equipe de gerenciamento | Gerir o projeto e administrar o andamento, indicando os melhores caminhos e soluções. 
+| Pablo Diego Silva da Silva | Membro da equipe de gerenciamento | Gerir o projeto e administrar o andamento, indicando os melhores caminhos e soluções. 
+| Rodrigo Oliveira Campos | Membro da equipe de gerenciamento | Gerir o projeto e administrar o andamento, indicando os melhores caminhos e soluções.
+| Gabriela Alves | Coach da equipe de desenvolvimento | Auxiliar no desenvolvimento do projeto.
 
 ## 4. Visão geral do produto
 -------------------------------------
