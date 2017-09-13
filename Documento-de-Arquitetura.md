@@ -16,6 +16,7 @@ Data|Versão|Descrição|Autor(es)
 08/09/2017 | 2.1 | Revisão no tópico 3.3 | Cleber José de Castro Júnior
 10/09/2017 | 2.2 | Revisão no tópico 3.3 | Caio Oliveira de Moraes
 11/09/2017 | 2.3 | Adição diagrama de camadas | Caio Oliveira de Moraes 
+11/09/2017 | 2.4 | Adição do diagrama de casos de uso | Lucas Siqueira Rodrigues
 
 ## Sumário
 1. [**Introdução**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Arquitetura#1-introdu%C3%A7%C3%A3o)
@@ -59,47 +60,53 @@ Descrição da camada "DAO":
 
 [[images/diagrama_de_camadas2.png]]
 
+**Figura 1** - Diagrama de Camadas.
+
 ## 3. Visão de casos de uso:
 ------------------------------------
-### 3.1 Atores:
+### 3.1. Atores:
 [[images/atores.png]]
+
+**Figura 2** - Diagrama de Atores.
 
 Ator | Descrição
 ----------|-----------------
 **Cidadão** |O cidadão pode visualizar o mapa em tempo real, compartilhar indicadores em redes sociais, visualizar indicadores de projetos, espaços, eventos, museus, bibliotecas, agentes. Visualizar indicadores nacionais,estaduais, municipais e mistos.
 **Sistema** |O sistema será responsável por atualizar os dados obtidos na API Mapas Culturais e refiná-los.
 
-### 3.2 Diagrama de casos de uso:
-====================================
-### 3.3 Descrição dos casos de uso: 
+### 3.2. Diagrama de casos de uso:
+[[images/diagramaDeCasosDeUso.png]]
+**Figura 3** - Diagrama de Casos de Uso.
 
-**UC01 Visualizar o mapa de atualizações culturais em tempo real:** Essa funcionalidade permite o usuário visualizar o mapa do Brasil em tempo real de acordo com edições que acontecerem em eventos, agentes, espaços e projetos da plataforma mapas culturais
+### 3.3. Descrição dos casos de uso: 
 
-**UC02 Atualizar dados brutos do sistema:** Essa funcionalidade tem o objetivo manter os dados brutos que são coletados da plataforma mapas culturais atualizados.
+- **UC01 Visualizar o mapa de atualizações culturais em tempo real:** Essa funcionalidade permite o usuário visualizar o mapa do Brasil em tempo real de acordo com edições que acontecerem em eventos, agentes, espaços e projetos da plataforma mapas culturais
 
-**UC03 Atualizar dados refinados do sistema:** Essa funcionalidade tem o objetivo manter os dados que forem refinados, para serem utilizados nos outros casos de uso atualizados.
+- **UC02 Atualizar dados brutos do sistema:** Essa funcionalidade tem o objetivo manter os dados brutos que são coletados da plataforma mapas culturais atualizados.
 
-**UC04 Compartilhar indicadores em redes sociais:** Essa funcionalidade permite o usuário compartilhar informações sobre um indicador cultural.
+- **UC03 Atualizar dados refinados do sistema:** Essa funcionalidade tem o objetivo manter os dados que forem refinados, para serem utilizados nos outros casos de uso atualizados.
 
-**UC05 Visualizar indicadores de projetos:** Essa funcionalidade permite ao usuário visualizar informações relacionadas aos projetos.
+- **UC04 Compartilhar indicadores em redes sociais:** Essa funcionalidade permite o usuário compartilhar informações sobre um indicador cultural.
 
-**UC06 Visualizar indicadores de espaços:** Essa funcionalidade permite ao usuário visualizar informações relacionas aos espaços.
+- **UC05 Visualizar indicadores de projetos:** Essa funcionalidade permite ao usuário visualizar informações relacionadas aos projetos.
 
-**UC07 Visualizar indicadores de eventos:** Essa funcionalidade permite ao usuário visualizar informações relacionas aos eventos.
+- **UC06 Visualizar indicadores de espaços:** Essa funcionalidade permite ao usuário visualizar informações relacionas aos espaços.
 
-**UC08 Visualizar indicadores de museus:** Essa funcionalidade permite ao usuário visualizar informações relacionas aos museus.
+- **UC07 Visualizar indicadores de eventos:** Essa funcionalidade permite ao usuário visualizar informações relacionas aos eventos.
 
-**UC09 Visualizar indicadores de bibliotecas:** Essa funcionalidade permite ao usuário visualizar informações relacionas as bibliotecas.
+- **UC08 Visualizar indicadores de museus:** Essa funcionalidade permite ao usuário visualizar informações relacionas aos museus.
 
-**UC10 Visualizar indicadores de agentes:** Essa funcionalidade permite ao usuário visualizar informações relacionas aos agentes.
+- **UC09 Visualizar indicadores de bibliotecas:** Essa funcionalidade permite ao usuário visualizar informações relacionas as bibliotecas.
 
-**UC11 Visualizar indicadores nacionais:** Essa funcionalidade permite ao usuário visualizar informações nacionais relacionadas a cultura.
+- **UC10 Visualizar indicadores de agentes:** Essa funcionalidade permite ao usuário visualizar informações relacionas aos agentes.
 
-**UC12 Visualizar indicadores estaduais:** Essa funcionalidade permite ao usuário visualizar informações estaduais relacionas a cultura.
+- **UC11 Visualizar indicadores nacionais:** Essa funcionalidade permite ao usuário visualizar informações nacionais relacionadas a cultura.
 
-**UC13 Visualizar indicadores municipais:** Essa funcionalidade permite ao usuário visualizar informações municipais relacionas a cultura.
+- **UC12 Visualizar indicadores estaduais:** Essa funcionalidade permite ao usuário visualizar informações estaduais relacionas a cultura.
 
-**UC14 Visualizar indicadores mistos:** Essa funcionalidade permite que o usuário visualize um indicador de uma combinação de categorias.
+- **UC13 Visualizar indicadores municipais:** Essa funcionalidade permite ao usuário visualizar informações municipais relacionas a cultura.
+
+- **UC14 Visualizar indicadores mistos:** Essa funcionalidade permite que o usuário visualize um indicador de uma combinação de categorias.
 
 ## 4. Metas e restrições de arquitetura
 --------------------------------------------------

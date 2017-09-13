@@ -18,6 +18,7 @@ Data|Versão|Descrição|Autor(es)
 8/09/2017|2.3|Atualização do tópico 5|Lucas Siqueira Rodrigues
 8/09/2017|2.4|Criação do Sumário|Caio Oliveira de Moraes
 10/09/2017|2.5|Criação de Alternativas|Igor Guimarães Veludo
+11/09/2017|2.6|Atualização do tópico 3|Caio Oliveira de Moraes
 
 
 ## Sumário
@@ -75,14 +76,14 @@ Cidadão|Cidadão Brasileiro|Realizar consulta de informações sobre cultura.
 
 Nesta sessão serão listados alguns exemplos de visualização de eventos culturais.
 
-#### 2.4.1 Brasólia
+#### 2.4.1. Brasólia
 <img src="http://i.imgur.com/KsWTNyM.jpg" width="350">
 
 Figura 1 - Tela de filtros do app Brasólia
 
 O aplicativo Brasólia é uma plataforma mobile para visualização de eventos culturais de diversos tipos, porém disponível apenas para a cidade de Brasília. Em comparação com a plataforma "Quero Cultura", o Brasólia está disponível para uma gama muito pequena de usuários, por ser um aplicativo (não pode ser acessado via computadores) e também por estar disponível atualmente apenas para iOS, limitando muito o uso do app para os usuários. além disso, a ideia do "Quero Cultura" é estar disponível para todo o Brasil, enquanto o Brasólia está limitado apenas para a capital Brasília. Um ponto em destaque do aplicativo é a intuitividade de se encontrar um evento que seja do agrado do usuário, devido à facilidade de se utilizar o filtro de sessões.
 
-#### 2.4.2 Mapa nas Nuvens
+#### 2.4.2. Mapa nas Nuvens
 
 <img src="http://i.imgur.com/l9l8ZFV.jpg" width="800">
 
@@ -91,7 +92,7 @@ Figura 2 - Tela de mapa do website Mapa nas Nuvens
 
 O Mapa nas Nuvens é uma plataforma colaborativa de visualização de eventos culturais dentro do Distrito Federal. A plataforma pode ser visualizada através de um website responsivo, onde qualquer cidadão tem a chance de criar um ponto no mapa que mostra a localização de espaços, agentes ou ações culturais, além de incluir informações sobre datas e horários dos eventos. A plataforma é uma iniciativa do Governo do Distrito Federal, e está no ar desde 2016. Há diversos filtros no site que facilitam a visualização de eventos que sejam do interesse de cada usuário, como por exemplo na aba "ações" é possível definir quais são as linguagens e classificações de interesse. Ao contrário do "Quero Cultura", esta plataforma está limitada ao Distrito Federal.
 
-#### 2.4.2 Mapas Culturais
+#### 2.4.2. Mapas Culturais
 
 <img src="http://i.imgur.com/wOEFmry.png" width="800">
 
@@ -104,19 +105,20 @@ O Mapas Culturais é um website que possui informações a respeito de eventos, 
 
 | Nome |Descrição|Principais responsabilidades 
 | ------ | ------ | ------ |
-| Carla Aguiar Silva | Orientadora e avaliadora do projeto e produto| Acompanhar e avaliar o desenvolvimento do projeto e produto
-| Caio Oliveira de Moraes | Membro da equipe de desenvolvimento | Executar o projeto, desenvolvendo e mantendo a documentação e o software.
-| Cleber José de Castro Júnior | Membro da equipe de desenvolvimento | Executar o projeto, desenvolvendo e mantendo a documentação e o software.
-| Iago Neres Oliveira | Membro da equipe de desenvolvimento | Executar o projeto, desenvolvendo e mantendo a documentação e o software.
-| Igor Guimarães Veludo | Membro da equipe de desenvolvimento | Executar o projeto, desenvolvendo e mantendo a documentação e o software.
-| Lucas Pereira de Andrade Macêdo | Membro da equipe de desenvolvimento | Executar o projeto, desenvolvendo e mantendo a documentação e o software.
-| Lucas Siqueira Rodrigues | Membro da equipe de desenvolvimento | Executar o projeto, desenvolvendo e mantendo a documentação e o software.
-| Matheus Rodrigues do Nascimento | Membro da equipe de desenvolvimento | Executar o projeto, desenvolvendo e mantendo a documentação e o software.
-| Hugo Neves de Carvalho | Membro da equipe de gerenciamento |Gerir o projeto, planejando e administrando o andamento a fim de garantir que o produto final seja conforme especificado. 
-| Jeferson Alves Ferreira | Membro da equipe de gerenciamento |Gerir o projeto, planejando e administrando o andamento a fim de garantir que o produto final seja conforme especificado. 
-| Jousé Nascimento | Membro da equipe de gerenciamento |Gerir o projeto, planejando e administrando o andamento a fim de garantir que o produto final seja conforme especificado. 
-| Pablo Diego Silva da Silva | Membro da equipe de gerenciamento |Gerir o projeto, planejando e administrando o andamento a fim de garantir que o produto final seja conforme especificado. 
-| Rodrigo Oliveira Campos | Membro da equipe de gerenciamento |Gerir o projeto, planejando e administrando o andamento a fim de garantir que o produto final seja conforme especificado. 
+| Carla Aguiar Silva | Orientadora e avaliadora do projeto e produto| Orientar e direcionar o desenvolvimento do projeto.
+| Caio Oliveira de Moraes | Membro da equipe de desenvolvimento | Realizar o desenvolvimento do software e manter a documentação.
+| Cleber José de Castro Júnior | Membro da equipe de desenvolvimento | Realizar o desenvolvimento do software e manter a documentação.
+| Iago Neres Oliveira | Membro da equipe de desenvolvimento | Realizar o desenvolvimento do software e manter a documentação.
+| Igor Guimarães Veludo | Membro da equipe de desenvolvimento | Realizar o desenvolvimento do software e manter a documentação.
+| Lucas Pereira de Andrade Macêdo | Membro da equipe de desenvolvimento | Realizar o desenvolvimento do software e manter a documentação.
+| Lucas Siqueira Rodrigues | Membro da equipe de desenvolvimento | Realizar o desenvolvimento do software e manter a documentação.
+| Matheus Rodrigues do Nascimento | Membro da equipe de desenvolvimento | Realizar o desenvolvimento do software e manter a documentação. 
+| Hugo Neves de Carvalho | Membro da equipe de gerenciamento |Gerir o projeto e administrar o andamento, indicando os melhores caminhos e soluções.
+| Jeferson Alves Ferreira | Membro da equipe de gerenciamento | Gerir o projeto e administrar o andamento, indicando os melhores caminhos e soluções. 
+| Jousé Nascimento | Membro da equipe de gerenciamento | Gerir o projeto e administrar o andamento, indicando os melhores caminhos e soluções. 
+| Pablo Diego Silva da Silva | Membro da equipe de gerenciamento | Gerir o projeto e administrar o andamento, indicando os melhores caminhos e soluções. 
+| Rodrigo Oliveira Campos | Membro da equipe de gerenciamento | Gerir o projeto e administrar o andamento, indicando os melhores caminhos e soluções.
+| Gabriela Alves | Coach da equipe de desenvolvimento | Auxiliar no desenvolvimento do projeto.
 
 ## 4. Visão geral do produto
 -------------------------------------
