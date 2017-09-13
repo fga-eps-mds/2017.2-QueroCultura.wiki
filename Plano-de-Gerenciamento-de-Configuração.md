@@ -46,8 +46,31 @@ No curso do deste projeto serão usadas ferramentas para apoiar no desenvolvimen
 
 ## 4 - Gerenciamento de repositórios de código
 ### 4.1 - Política de Commits
+Adota-se para este projeto padrões para o comentário e execução dos commits. O idioma padrão para efetuar commits neste reositório é o inglês. As mensagens devem ser suscintas e expressarem de forma clara e objetiva a ação do commit.
+
+Como exemplo, considere o trabalho da construção de uma tela inicial da aplicação. O commit deverá ser efetuado como segue:
+```
+git commit -m "Create new home Screen"
+```
+
+Atente ainda para os seguintes aspectos:
+* O commit deve iniciar com letras maiúsculas.
+* O commit deve iniciar com verbo no infinitivo.
+
+Caso o trabalho tenha sido realizado por mais de um autor. O commit deverá possuir a assinatura das pessoas envolvidas. Nestes casos deve-se utilizar a flag `--author` ou a opção `siggned-off-by`, de maneira que o trabalho de todos desenvolvedores possa ser reflletido por sua contribuição.
+Como exemplo, veja as instruções:
+```
+git commit --author
+```
+```
+git commit -s
+```
+
+
+
 ### 4.2 - Política de Branches
 [[images/gcs-images/branches.png]]
+
 ### 4.3 - Utilização das Branches
 #### Padrão para Casos de Uso:
 #### Padrão para Histórias de Usuário:
