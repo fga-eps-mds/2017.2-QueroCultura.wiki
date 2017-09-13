@@ -69,6 +69,15 @@ git commit -s
 
 
 ### 4.2 - Política de Branches
+O repositório possui uma branch `master`, que possui objetivo de manter a versão estável do projeto.
+Possui também uma branch para desenvolvimento chamada `devel`, cujo objetivo é manter-se atualizada.
+Desta forma nenhum commit deve ser efetuado diretamente nestas branchs. As alterações devem ser criadas inicialmente em branchs de funcionalidades, toda branch de funcionalidade deve ser criada a partir da branch devel. 
+
+A imagem a seguir, ilustra como deve ser a organização das branchs e os eventos de criação e merge.
+Como pode ser visto, após a etapa de desenvolvimento em uma branch de funcionalidade ser concluída, deve ser submetido um pull request antes do merge da mesma. O pull request deve ser conferido e se, estiver em conformidade e a build do Travis CI obter status passing, então o pull request é aceito. 
+
+Os serviços do Travis CI serão configurados nas branchs `master` e `devel`. Caso falhe algum teste unitário ou a build não obtenha o status desejado, não será feito o merge nas branchs em questão.
+ 
 [[images/gcs-images/branches.png]]
 
 ### 4.3 - Utilização das Branches
