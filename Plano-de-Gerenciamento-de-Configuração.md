@@ -2,7 +2,9 @@
 
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
-|21/03/2017|1.0|Adicionando template|Jeferson Alves|
+|08/09/2017|1.0|Adicionando template|Jeferson Alves|
+|09/09/2017|1.1|Adicionando uso das ferramentas|Jeferson Alves|
+|13/09/2017|1.2|Adicionando políticas do repositório|Jeferson Alves|
 
 ## Sumário
 
