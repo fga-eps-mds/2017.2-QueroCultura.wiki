@@ -17,6 +17,7 @@ Data|Versão|Descrição|Autor(es)
 10/09/2017 | 2.2 | Revisão no tópico 3.3 | Caio Oliveira de Moraes
 11/09/2017 | 2.3 | Adição diagrama de camadas | Caio Oliveira de Moraes 
 11/09/2017 | 2.4 | Adição do diagrama de casos de uso | Lucas Siqueira Rodrigues
+12/09/2017 | 2.5 | Correção no diagrama de casos de uso | Lucas Siqueira Rodrigues
 
 ## Sumário
 1. [**Introdução**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Arquitetura#1-introdu%C3%A7%C3%A3o)
@@ -75,7 +76,7 @@ Ator | Descrição
 **Sistema** |O sistema será responsável por atualizar os dados obtidos na API Mapas Culturais e refiná-los.
 
 ### 3.2. Diagrama de casos de uso:
-[[images/diagramaDeCasosDeUso.png]]
+[[images/UseCase Diagram2.png]]
 **Figura 3** - Diagrama de Casos de Uso.
 
 ### 3.3. Descrição dos casos de uso: 
