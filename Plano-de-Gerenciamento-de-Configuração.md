@@ -21,10 +21,10 @@ No curso do deste projeto serão usadas ferramentas para apoiar no desenvolvimen
 
 |Ferramenta | Logotipo | Descrição de Uso|
 |:----:|:------:|:---------:|
-|Git| [[images/gcs-images/git-logo.png| height = 100px]] |Ferramenta utilizada para controle de versões e gerenciamento do código produzido e da própria documentação inerente ao código|
-|Github| [[images/gcs-images/github-logo.png| height = 100px]] |Responsável pela hospedagem do código fonte, documentações e outros itens do projeto|
-|Docker|[[images/gcs-images/docker-logo.png| height = 100px]]|Utilizado para automatizar a configuração do ambiente de desenvolvimento, garantir que os desenvolvedores trabalhem em ambientes padronizados e eliminar problemas de compatibilidade|
-|Travis CI|[[images/gcs-images/travis-logo.png| height = 100px]]|Ferramenta para auxiliar na integração contínua no repositório do GitHub|
+|Git| [[images/gcs-images/git-logo.png| height = 80px]] |Ferramenta utilizada para controle de versões e gerenciamento do código produzido e da própria documentação inerente ao código|
+|Github| [[images/gcs-images/github-logo.png| height = 80px]] |Responsável pela hospedagem do código fonte, documentações e outros itens do projeto|
+|Docker|[[images/gcs-images/docker-logo.png| height = 80px]]|Utilizado para automatizar a configuração do ambiente de desenvolvimento, garantir que os desenvolvedores trabalhem em ambientes padronizados e eliminar problemas de compatibilidade|
+|Travis CI|[[images/gcs-images/travis-logo.png| height = 80px]]|Ferramenta para auxiliar na integração contínua no repositório do GitHub|
 
 ## 4 - Repositório de código
 ### 4.1 - Política de Commits
