@@ -5,7 +5,7 @@
 |08/09/2017|1.0|Adicionando template|Jeferson Alves|
 |09/09/2017|1.1|Adicionando uso das ferramentas|Jeferson Alves|
 |13/09/2017|1.2|Adicionando políticas do repositório|Jeferson Alves|
-|13/09/2017|1.2|Adicionando políticas do repositório wiki|Jeferson Alves|
+|15/09/2017|1.3|Adicionando orientações aos contribuidores|Jeferson Alves|
 
 ## 1 - Introdução
 Obtiva-se com este documento orientar a todos que buscam contribuir com o repositório, apresentando padrões, políticas, ferramentas, instruindo sobre o ambiente de desenvolvimento e qualquer atividade de configuração necessária.
