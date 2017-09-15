@@ -11,7 +11,7 @@ Data|Versão|Descrição|Autor(es)
 1. [**Introdução**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-Suplementar#1-introdu%C3%A7%C3%A3o)
 2. [**Usabilidade**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-Suplementar#2-usabilidade)
 3. [**Portabilidade**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-Suplementar#3-portabilidade)
-4. [**Restrições de Desing**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-Suplementar#4-restri%C3%A7%C3%B5es-de-desing)
+4. [**Restrições de Design**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-Suplementar#4-restri%C3%A7%C3%B5es-de-desing)
 5. [**Desempenho**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-Suplementar#5-desempenho)
 6. [**Confiabilidade**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-Suplementar#6-confiabilidade)
 7. [**Interfaces**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-Suplementar#7-interfaces)
@@ -43,7 +43,7 @@ O sistema apresentará uma mensagem informativa para o usuário acusando que oco
 -----------------------
 A aplicação para ser utilizada depende da conexão com a internet e de um navegador web, portanto ela interage com o usuário a partir do navegador.
 
-## 4. Restrições de Desing
+## 4. Restrições de Design
 ----------------------
 **Responsividade:**
 A aplicação web deverá ser responsiva, ela deve se adaptar ao dispositivo que o usuário estiver utilizando.
