@@ -76,5 +76,5 @@ O repositório de documentação é encontrado na [wiki](https://github.com/fga-
 ### 5.3 - Versionamento de documentos
 A versão dos documentos deve seguir a semântica `MAJOR.MINOR`. Uma alteração que envolva correção ou validação de um documento e que não exija esforço intelictual moderado, deve ser versionado incrementando o dígito MINOR. Para alterações que envolva adição de conteúdo ou correções significativas, deve ser incrementado o dígito MAJOR.
 
-
 ## 6 - Monitoramento e controle
+Todas as normas e padrões descritos neste documento são monitorados pela equipe de gerenciamento do projeto. A equipe de gerenciamento é reponsável pela organização e ordem do repositório. Sendo assim, possui o poder de veto e exclusão de itens fora das especificações. A equipe também se compromente a ajudar e orientar a todos que desejem contribuir. Dúvidas ou sugestões, devem ser encaminhada aos gestores do projeto.
