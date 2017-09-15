@@ -5,6 +5,7 @@
 |08/09/2017|1.0|Adicionando template|Jeferson Alves|
 |09/09/2017|1.1|Adicionando uso das ferramentas|Jeferson Alves|
 |13/09/2017|1.2|Adicionando políticas do repositório|Jeferson Alves|
+|13/09/2017|1.2|Adicionando políticas do repositório wiki|Jeferson Alves|
 
 ## Sumário
 
@@ -46,7 +47,7 @@ No curso do deste projeto serão usadas ferramentas para apoiar no desenvolvimen
 |Docker|[[images/gcs-images/docker-logo.png| height = 100px]]|Utilizado para automatizar a configuração do ambiente de desenvolvimento, garantir que os desenvolvedores trabalhem em ambientes padronizados e eliminar problemas de compatibilidade|
 |Travis CI|[[images/gcs-images/travis-logo.png| height = 100px]]|Ferramenta para auxiliar na integração contínua no repositório do GitHub|
 
-## 4 - Gerenciamento de repositórios de código
+## 4 - Repositório de código
 ### 4.1 - Política de Commits
 Adota-se para este projeto padrões para o comentário e execução dos commits. O idioma padrão para efetuar commits neste reositório é o inglês. As mensagens devem ser suscintas e expressarem de forma clara e objetiva a ação do commit.
 
@@ -82,17 +83,18 @@ Os serviços do Travis CI serão configurados nas branchs `master` e `devel`. Ca
  
 [[images/gcs-images/branches.png]]
 
-### 4.3 - Utilização das Branches
-#### Padrão para Casos de Uso:
-#### Padrão para Histórias de Usuário:
+### 4.3 - Padrões para criação das branches
+#### 4.3.1 Padrão para Casos de Uso
+#### 4.3.2 Padrão para Histórias de Usuário:
 ### 4.4 - Política de aprovação
 ### 4.5 - Uso das Issues
 
 
-## 5 - Gerenciamento repositórios de documentação
-### 5.1 - Política de Commits
-### 5.2 - Política de Branches
-### 5.3 - Versionamento do documento
+## 5 - Repositório de documentação
+O repositório de documentação é encontrado na [wiki](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki) do projeto. Seu objetivo é armazenar a documentação proveniente do projeto, bem como, as práticas adotadas pela equipe de desenvolvimento. Este repositório segue especificações semelhantes ao repositório de código. Os commits devem seguir o mesmo padrão. Porém, os documentos devem ser mantidos na branch master e não há instruções a respeito da criações de novas branches.
+
+### 5.3 - Versionamento de documentos
+A versão dos documentos deve seguir a semântica MAJOR.MINOR. Uma alteração que envolva correção ou validação de um documento e que não exija esforço intelictual moderado, deve ser versionado incrementando o dígito MINOR. Para alterações que envolva adição de conteúdo ou correções significativas, deve ser incrementado o dígito MAJOR.
 
 
 ## 6 - Monitoramento e controle
