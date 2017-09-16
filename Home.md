@@ -31,4 +31,4 @@ MDS|Iago Neres Oliveira|iagoneres100@gmail.com|[@iagoneres100](https://github.co
 MDS|Igor Guimarães Veludo|igorgvdf@gmail.com|[@IgorVeludo](https://github.com/IgorVeludo)
 MDS|Lucas Pereira de Andrade Macêdo|lpalucas.10@gmail.com|[@Lukassxp](https://github.com/Lukassxp)
 MDS|Lucas Siqueira Rodrigues|lucassiqzro@gmail.com|[@lucassiqz](https://github.com/lucassiqz)
-MDS|Matheus Rodrigues do Nascimento|matheus.1nascimento58@gmail.com|[@mrodrigues](https://github.com/mrodrigues)
+MDS|Matheus Rodrigues do Nascimento|matheus.1nascimento58@gmail.com|[@m7rodrigues](https://github.com/mrodrigues)
