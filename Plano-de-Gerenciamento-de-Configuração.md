@@ -61,11 +61,11 @@ Como pode ser visto, após a etapa de desenvolvimento em uma branch de funcional
 ### 4.3 - Padrões para criação e uso das branches
 Deve-se criar novas branches para trabalho em casos de uso, issues ou histórias de usuário. Estas devem ser galhos da branch `devel`, e devem seguir a nomeclatura indicada abaixo, redigidas no idioma inglês. 
 #### 4.3.1 Padrões para Casos de Uso
-Branches de caso de uso devem seguir a convenção `cammel-case` e usar o prefixo `UC`. Como exemplo, suponha o caso de uso para registrar usuário, deverá ser criada uma branch chamada `UC_RegisterUser`.
+Branches de caso de uso devem seguir a convenção `cammel case` e usar o prefixo `UC`. Como exemplo, suponha o caso de uso para registrar usuário, deverá ser criada uma branch chamada `UC_RegisterUser`.
 #### 4.3.2 Padrões para Histórias de Usuário:
 De forma semelhante ao padrão de casos de uso, o padrão de história de usuário segue a mesma convenção e obedece às mesmas orientações. Porém, deve-se adotar o prefixo us para criação, como segue: `US_RegisterUser`.
 #### 4.3.3 - Padrões para Issues
-Issues devem ser criadas para tarefas que estejam inclusas nos casos de uso ou histórias de usuário. Caso uma issue não esteja implícita em uma história ou caso de uso e sua complexidade justifique a criação de uma nova branch, esta deve ser criada obedecendo a convenção `cammel-case` com o prefixo `ISSUE` seguida de seu número. Como exemplo, suponha uma issue cujo objetivo seja corrigir a conexão com o banco de dados e seu número seja 8, uma branch para tratar esta issue teria um nome como: `ISSUE_08_FixConnectionWithDatabase`.
+Issues devem ser criadas para tarefas que estejam inclusas nos casos de uso ou histórias de usuário. Caso uma issue não esteja implícita em uma história ou caso de uso e sua complexidade justifique a criação de uma nova branch, esta deve ser criada obedecendo a convenção `cammel case` com o prefixo `ISSUE` seguida de seu número. Como exemplo, suponha uma issue cujo objetivo seja corrigir a conexão com o banco de dados e seu número seja 8, uma branch para tratar esta issue teria um nome como: `ISSUE_08_FixConnectionWithDatabase`.
 
 ### 4.4 - Política de aprovação
 A aprovação dos commities serão feitos de forma automatizada. Os serviços do Travis CI serão configurados nas branchs de desevolvimento. Caso falhe algum teste unitário, caso a folha de estilo não seja seguida ou a build não obtenha o status desejado, o commit não será aceito. A aprovação de pull requests depende, além da aprovação do Travis CI, da aprovação de um desenvolvedor da equipe diferente daquele que o submeteu.
