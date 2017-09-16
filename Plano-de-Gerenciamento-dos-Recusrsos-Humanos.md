@@ -43,17 +43,17 @@ Tendo em vista a falta de domínio de alguns dos membros da equipe sobre as tecn
 ### 6.1. Planejameto de treinamento e capacitação
 Apresenta-se abaixo o planejamento do projeto para capacitação dos recursos humanos para que obtenham as habilidades necessárias para o êxito do projeto. Os treinamentos acontecem a cada encontro, cada qual com uma tecnologia ou processo como assunto.
 
-|Encontro|Tecnologia|Descrição|Responsável|Material|
-|----|------|---------|-----------|-----|
-|1º|Git e Github||Rodrigo |[aqui](https://docs.google.com/presentation/d/1npeQvf0Qzu2eF9AprF9yWqTt1B5G0z52wcMLtvZ9t7A/edit#slide=id.p)|
-|2º|RUP| |Josué|[aqui](https://docs.google.com/presentation/d/1o-QjF_nNxxvcAPYIotr_gLewsjDQSSYZCD5D98_PDls/edit#slide=id.p)|
-|3º|MVC| |Pablo|-|
-|4º|Doc Visão| |Josué|-|
-|5º|Python/Django| |Hugo|[aqui](https://docs.google.com/presentation/d/1CKcEzxtPY0aIS9BuPTKdhSA6hoF1iiOBMwoVLCeX_Ds/edit#slide=id.p)|
-|6º|Doc Arquitetura| |Josué|-|
-|7º|Python/Django| |Hugo|[aqui](https://docs.google.com/presentation/d/1CKcEzxtPY0aIS9BuPTKdhSA6hoF1iiOBMwoVLCeX_Ds/edit#slide=id.p)|
-|8º|Casos de uso| |Josué|-|
-|9º|docker|Conheceitos de docker e docker compose, instalação e uso|Jeferson Alves|[aqui](https://docs.google.com/presentation/d/1mco3NqHlTalvm3iSnhBE1rHj8EnrTRgdcNY_JcTgEy0/edit#slide=id.g267b73cdcc_3_18)|
+|Encontro|Assunto|Descrição|Responsável|Material|
+|--|---|---------|-----------|-----|
+|1º|Git e Github|Controle de versão com GIT e Github|Rodrigo Oliveira Campos|[aqui](https://docs.google.com/presentation/d/1npeQvf0Qzu2eF9AprF9yWqTt1B5G0z52wcMLtvZ9t7A/edit#slide=id.p)|
+|2º|RUP|O processo RUP, suas fases e artefatos|Josué Nascimento|[aqui](https://docs.google.com/presentation/d/1o-QjF_nNxxvcAPYIotr_gLewsjDQSSYZCD5D98_PDls/edit#slide=id.p)|
+|3º|MVC|A arquitetura MVC|Pablo Diego Silva da Silva|-|
+|4º|Doc. de Visão|A Visão do projeto e o documento de visão|Josué Nascimento|-|
+|5º|Python/Django|Criando uma aplicação com Django Framework|Hugo neves de Carvalho|[aqui](https://docs.google.com/presentation/d/1CKcEzxtPY0aIS9BuPTKdhSA6hoF1iiOBMwoVLCeX_Ds/edit#slide=id.p)|
+|6º|Doc. de Arquitetura|Conceitos de Arquitura|Josué Nascimento|-|
+|7º|Python/Django|Praticando Python e Django|Hugo neves de Carvalho|-|
+|8º|Casos de uso|Criação e especificando de casos usos|Josué Nascimento|-|
+|9º|Docker/Docker Compose|Conheceitos de Docker e Docker Compose, instalação e uso|Jeferson Alves Ferreira|[aqui](https://docs.google.com/presentation/d/1mco3NqHlTalvm3iSnhBE1rHj8EnrTRgdcNY_JcTgEy0/edit#slide=id.g267b73cdcc_3_18)|
 
 ## 7. Mobilização do pessoal
 ## 8. Controle e Acompanhamento da equipe
