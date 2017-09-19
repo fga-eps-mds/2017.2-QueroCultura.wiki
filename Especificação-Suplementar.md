@@ -6,6 +6,7 @@ Data|Versão|Descrição|Autor(es)
 3/09/2017| 1.1 | Criação e desenvolvimento dos tópicos| Lucas Siqueira Rodrigues
 08/09/2017| 1.2 | Adição do sumário | Cleber José de Castro Júnior
 11/09/2017 | 1.3 | Adição do Desempenho e Referências Bibliográficas | Lucas Pereira de Andrade Macêdo
+18/09/2017 | 1.4 | Adição do protótipo | Cleber José de Castro Júnior
 
 ## Sumário
 1. [**Introdução**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-Suplementar#1-introdu%C3%A7%C3%A3o)
@@ -59,7 +60,7 @@ A aplicação web deverá funcionar a todo momento, ou seja 24 horas por dia.
 ## 7. Interfaces
 ----------------
 ### 7.1 Interfaces do Usuário
-=============================
+[Protótipo](https://marvelapp.com/jhd3296/screen/32436400)
 
 ### 7.2 Interfaces de Software
 Navegadores contidos em : computador , notebook, tablet, smartphone, e qualquer outro aparelho eletrônico com acesso a internet.
