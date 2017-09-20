@@ -19,6 +19,7 @@ Data|Versão|Descrição|Autor(es)
 8/09/2017|2.4|Criação do Sumário|Caio Oliveira de Moraes
 10/09/2017|2.5|Criação de Alternativas|Igor Guimarães Veludo
 11/09/2017|2.6|Atualização do tópico 3|Caio Oliveira de Moraes
+20/09/2017|2.7|Atualização dos tópicos 3 e 4.1|Caio Oliveira de Moraes
 
 
 ## Sumário
@@ -118,7 +119,7 @@ O Mapas Culturais é um website que possui informações a respeito de eventos, 
 | Jousé Nascimento | Membro da equipe de gerenciamento | Gerir o projeto e administrar o andamento, indicando os melhores caminhos e soluções. 
 | Pablo Diego Silva da Silva | Membro da equipe de gerenciamento | Gerir o projeto e administrar o andamento, indicando os melhores caminhos e soluções. 
 | Rodrigo Oliveira Campos | Membro da equipe de gerenciamento | Gerir o projeto e administrar o andamento, indicando os melhores caminhos e soluções.
-| Gabriela Alves | Coach da equipe de desenvolvimento | Auxiliar no desenvolvimento do projeto.
+|  | Coachs da equipe de desenvolvimento | Auxiliar no desenvolvimento do projeto.
 
 ## 4. Visão geral do produto
 -------------------------------------
@@ -127,7 +128,7 @@ A principal funcionalidade da aplicação é a partir de dados brutos gerar indi
 
 ### 4.1 Perspectiva do produto
 
-O sistema irá oferecer de uma forma eficiente a visualização dos dados da API Mapas Culturais, que por sua vez contém diversos dados sobre eventos e espaços culturais, o projeto QueroCultura trará indicadores com informações quantitativas sobre a cultura no Brasil.
+O sistema irá oferecer a visualização dos dados da API Mapas Culturais, que por sua vez contém diversos dados sobre eventos e espaços culturais, o projeto QueroCultura trará indicadores com informações quantitativas sobre a cultura no Brasil.
 
 ### 4.2. Declaração de posição do produto
 
