@@ -11,7 +11,7 @@
 O objetivo deste artefato é definir os meios de comunicação pelos quais os envolvidos no projeto Quero cultura utilizrão 
 
 ## 2. Introdução 
-Segundo o PMBOOK, a Gerencia de comunicações do projeto inclui os processos responsaveis por coleta, armazenamento , coleta , controle, geração, gerenciamento e distribuição de forma apropriada os envolvidos no projeto. A equipe de gerencia se comunica com os membros da equipe de desenvolvimento e com as partes interessadas tanto internamente quanto externamente, essas comunicações inflenciam diretamente no andamento e na execução do processo de desenvolvimento
+Segundo o PMBOK, a Gerencia de comunicações do projeto inclui os processos responsaveis por coleta, armazenamento , coleta , controle, geração, gerenciamento e distribuição de forma apropriada os envolvidos no projeto. A equipe de gerencia se comunica com os membros da equipe de desenvolvimento e com as partes interessadas tanto internamente quanto externamente, essas comunicações inflenciam diretamente no andamento e na execução do processo de desenvolvimento
 ## 3. Comunicação
 
 ### 3.1 Tecnologias de Comunicação
