@@ -43,7 +43,7 @@ Estes três elementos nos permitem calcular então os indicadores que utilizarem
 
 ## 3.1. Variação de Custos
 
-<p align="justify"> A quantidade de déficit ou excedente orçamentário em um determinado momento, expressa como a diferença entre o valor agregado e o custo real (<a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Custos#2-refer%C3%AAncias">PMBOK</a>, pág. 224). </p>
+<p align="justify"> A quantidade de déficit ou excedente orçamentário em um determinado momento, expressa como a diferença entre o valor agregado e o custo real (PMBOK</a>, pág. 224). </p>
 
 Fórmula: **VC = VA – CR**
 
@@ -57,7 +57,7 @@ Fórmula: **VC = VA – CR**
 
 ## 3.2. Variação de Prazos
 
-<p align="justify"> A quantidade de tempo em que o projeto está adiantado ou atrasado em relação à data de entrega planejada, em um determinado momento, expressa como a diferença entre o valor agregado e o valor planejado (<a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Custos#2-refer%C3%AAncias">PMBOK</a>, pág. 224). </p>
+<p align="justify"> A quantidade de tempo em que o projeto está adiantado ou atrasado em relação à data de entrega planejada, em um determinado momento, expressa como a diferença entre o valor agregado e o valor planejado (PMBOK, pág. 224). </p>
 
 Fórmula: **VP = VA – VP**
 
@@ -71,7 +71,7 @@ Fórmula: **VP = VA – VP**
 
 ## 3.3. Índice de Desempenho de Custos
 
-<p align="justify"> Uma medida da eficiência de custos dos recursos orçados expressa como a relação valor agregado/custo real (<a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Custos#2-refer%C3%AAncias">PMBOK</a>, pág. 224). </p>
+<p align="justify"> Uma medida da eficiência de custos dos recursos orçados expressa como a relação valor agregado/custo real (PMBOK, pág. 224). </p>
 
 Fórmula: **IDC = VA/CR**
 
@@ -85,7 +85,7 @@ Fórmula: **IDC = VA/CR**
 
 ## 3.4. Índice de Desempenho de Prazos
 
-<p align="justify"> Uma medida de eficiência do cronograma expressa como a relação do valor agregado/valor planejado (<a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Custos#2-refer%C3%AAncias">PMBOK</a>, pág. 224). </p>
+<p align="justify"> Uma medida de eficiência do cronograma expressa como a relação do valor agregado/valor planejado (PMBOK, pág. 224). </p>
 
 Fórmula: **IDP= VA/VP**
 
@@ -103,9 +103,9 @@ Fórmula: **IDP= VA/VP**
 
 | :---: | Atraso no Cronograma | Dentro do Prazo | Adiantado no Cronograma |
 | :---: | :---: | :---: | :---: |
-| **Abaixo do Orçamento**| Faltam Dados 	| Bom 	| Bom 					|
-| **Dentro do Orçamento** | Ruim				| Bom 	| Bom 					|
-| **Acima do Orçamento**  | Ruim 				| Ruim 	| Faltam Dados 	|
+| **Abaixo do Orçamento**| Faltam Dados | Bom | Bom |
+| **Dentro do Orçamento** | Ruim | Bom | Bom |
+| **Acima do Orçamento**  | Ruim | Ruim | Faltam Dados |
 
 # 6. Referências
 
