@@ -45,7 +45,7 @@ Este documento consiste na tentativa de identificar e categorizar possíveis ris
 # 2. Gerência dos Riscos
 
 ## 2.1 Responsabilidades
-Os responsáveis pelo monitoramento e controle dos riscos serão dois integrantes da equipe de gerência, um para os riscos técnicos e externos, e outro para os riscos organizacionais e de gerenciamento de projetos. Estes membros serão definidos por reunião remota, com base nas qualificações de cada membro.
+Os responsáveis pelo monitoramento e controle dos riscos serão todos os integrantes da equipe de gerência, onde cada membro assumirá de 1 a 3 riscos do projeto. Os membros e os riscos por quais ficaram responsáveis serão definidos por reunião remota, com base nas qualificações de cada membro.
 
 ## 2.2 Categoria dos Riscos
 As categorias que serão utilizadas neste projeto são:
