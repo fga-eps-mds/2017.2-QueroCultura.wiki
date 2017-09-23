@@ -22,6 +22,8 @@
 * [Custos](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/wiki/Plano-de-Gerenciamento-de-Custos)
 * [Aquisições](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/wiki/Plano-de-Gerenciamento-de-Aquisi%C3%A7%C3%B5es)
 * [Qualidade](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/wiki/Plano-de-Gerenciamento-de-Qualidade)
+* [Medição e Analise](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/wiki/Medição-e-Analise)
+
 * [Riscos](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/wiki/Plano-de-Gerenciamento-de-Riscos)
 * [Tempo](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/wiki/Plano-de-Gerenciamento-de-Tempo)
 * [Configuração](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o)
