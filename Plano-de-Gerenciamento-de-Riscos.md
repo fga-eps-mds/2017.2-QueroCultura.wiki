@@ -135,17 +135,17 @@ Após a documentação dos riscos, eles devem ser avaliados quanto seu *impacto*
 |RN10|Médio|Alta|Alta|Mitigar|Jeferson|Monitorar o grau de entendimento da equipe sobre o tema do projeto|Promover reuniões gerais para esclarecimentos|
 
 |ID| Impacto | Probabilidade | Prioridade | Estratégia | Responsável |Monitoramento|Resposta|
-|:--:|:-------:|:-------------:|:----------:|:----------:|:-----------:|
+|:--:|:-------:|:-------------:|:----------:|:----------:|:-----------:|:----------:|:-----:|
 |RN11|Médio|Média|Média|Transferir|Josué|Monitorar bugs da API utilizada|Informar aos desenvolvedores da API|
 
 |ID| Impacto | Probabilidade | Prioridade | Estratégia | Responsável |Monitoramento|Resposta|
-|:--:|:-------:|:-------------:|:----------:|:----------:|:-----------:|
+|:--:|:-------:|:-------------:|:----------:|:----------:|:-----------:|:---------:|:------:|
 |RN12|Médio|Baixa|Baixa|Aceitar|Pablo|Verificar os prazos da disciplina para definição de escopo|Fazer reuniões de brainstorming|
 
 ### 4.2.2. Riscos Positivos
 
 |ID| Impacto | Probabilidade | Prioridade | Estratégia | Responsável |Monitoramento|Resposta|
-|:--:|:-------:|:-------------:|:----------:|:----------:|:-----------:|
+|:--:|:-------:|:-------------:|:----------:|:----------:|:-----------:|:--------:|:-------:|
 |RP01|Médio|Baixa|Baixa|Aceitar|Pablo|Acompanhar interesse do cliente|Utilizar um abiente replicável|
 
 # 5. Análise qualitativa dos Riscos
