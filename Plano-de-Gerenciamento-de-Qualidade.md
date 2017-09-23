@@ -1,8 +1,8 @@
 
 # Plano de qualidade
 
-## 1. Introdução 
- 
+## 1. Introdução
+
 De acordo com o Pmbok A gerencia de qualidade do Projeto inclui os processos requeridos
 para garantir que o projeto ira satisfazer as necessidades para as quais ele foi empreendido
 
@@ -47,9 +47,10 @@ ao contexto das disciplina de GPP/MDS
 
 ## 3.1 Processo geral de medição
 
-
+[[images/processoGeraldemediçãoPreview .png]]
 ### 3.2.1 Processo fase de Planejamento
 
+[[images/processoGeraldemediçãoPreview1 .png]]
 
 ### 3.2.1.2 Atividades da fase de planejamento
 
@@ -66,6 +67,7 @@ para a atividade de medição
 
 ### 3.2.1.3 Atividades da fase de Definição
 
+[[images/processoGeraldemediçãoPreview2 .png]]
 * **Definir objetivos**
 
   Nesta atividade são definidos o objetivos de medição do projeto
@@ -86,7 +88,7 @@ medição e analise
 
   * **GQM:** O plano de GQM contem os objetivos, questões, metricas e HIpotese
 definidas nos passo anteriores.
-  
+
  * **Medição:** O plano de medição prove:
      - Definição formal de medições diretas
      - descrição de medições diretas
@@ -94,11 +96,13 @@ definidas nos passo anteriores.
      - Definir o momento de coleta
      - Definir o momento de coleta
      - Definir ferramentas de coleta
-  
+
 * **Analise:** simula a interpretação dos dados de acordo com GQM da medição
   acontecer
 
 ### 3. 2 .2 Processo fase de Coleta
+
+[[images/processoGeraldemediçãoPreview3 .png]]
 
 ### 3.2.1.4 Atividades da fase de Coleta
 
@@ -111,6 +115,9 @@ definidas nos passo anteriores.
 ### 3. 2 .2 Processo fase de Interpretação
 
 ### 3.2.1.5 Atividades da fase de Interpretação
+
+[[images/processoGeraldemediçãoPreview4 .png]]
+
 * **Sessão de feedback:**
   É realizada a a apresentação das métricas definidas
 
