@@ -46,6 +46,8 @@ Data|Versão|Descrição |Autor(es)
 **Pré Condições:** Conexão com a internet.
 
 **Fluxo Principal:** Este caso de uso é iniciado quando o cidadão abre a pagina principal da aplicação em seu navegador web.
+
+> - **1.** A aplicação exibe informações atualizadas em tempo real.
   
 **Fluxo alternativo:** Este caso de uso não possui fluxo alternativo.
 
@@ -54,13 +56,16 @@ Data|Versão|Descrição |Autor(es)
 ## UC02: Atualizar dados brutos do sistema
 -----------------------------------------
 
-**Descrição:** Neste caso de uso, o sistema irá atualizar os dados da API QueroCultura com base nas APIs do Mapas Culturais. 
+**Descrição:** Neste caso de uso, o sistema irá atualizar a base de dados QueroCultura com base nas APIs do Mapas Culturais. 
 
 **Ator Principal:** Sistema.
 
 **Pré Condições:** Conexão com API da plataforma mapas culturais.
 
 **Fluxo Principal:** Este caso de uso é iniciado quando um novo dado das APIs base se torna disponível.
+
+> - **1.** O sistema requere da API do Mapas Culturais os dados que serão atualizados na base de dados QueroCultura.
+> - **2.** - O caso de uso é encerrado.
 
 **Fluxo Alternativo:** Não há.
 
@@ -71,13 +76,16 @@ Data|Versão|Descrição |Autor(es)
 ## UC03: Atualizar dados refinados
 --------------------
 
-**Descrição:** Este caso de uso permite ao sistema atualizar os dados que foram refinados com base nos dados brutos da API QueroCultura.
+**Descrição:** Este caso de uso permite ao sistema atualizar os dados que foram refinados com fundamentos na base de dados do QueroCultura.
 
 **Ator Principal:** Sistema.
 
-**Pré Condições:** Deve-se estar conectado á internet e os dados brutos da API QueroCultura devem ter sido atualizados.
+**Pré Condições:** Deve-se estar conectado á internet e o banco de dados do QueroCultura deve ter sido atualizado.
 
 **Fluxo Principal:** Este caso de uso se inicia quando um novo dado refinado torna-se disponível para o sistema.
+
+> - **1.** O sistema requere da API do Mapas Culturais os dados que serão refinados.
+> - **2.** - O caso de uso é encerrado.
 
 **Fluxo de Alternativo:** Este caso de uso não possui fluxo alternativo.
 
