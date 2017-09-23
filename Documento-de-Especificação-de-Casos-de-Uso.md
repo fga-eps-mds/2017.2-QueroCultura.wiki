@@ -16,6 +16,7 @@ Data|Versão|Descrição |Autor(es)
 10/09/2017 | 2.1 | Adição UC14 | Caio Oliveira de Moraes
 11/09/2017 | 2.2 | Atualização UC14 | Matheus rodrigues do Nascimento
 11/09/2017 | 2.3 | Adição das Referências Bibliográficas e atualização do sumário | Lucas Pereira de Andrade Macêdo
+23/09/2017 | 2.4 | Alterações nos fluxos de exceção | Lucas Siqueira Rodrigues
 
 
 ## Sumário
@@ -42,13 +43,13 @@ Data|Versão|Descrição |Autor(es)
 
 **Ator Principal:** Cidadão.
 
-**Pré Condições:** Sem pré condições.
+**Pré Condições:** Conexão com a internet.
 
 **Fluxo Principal:** Este caso de uso é iniciado quando o cidadão abre a pagina principal da aplicação em seu navegador web.
   
 **Fluxo alternativo:** Este caso de uso não possui fluxo alternativo.
 
-**Fluxo de exceção:** Se não for estabelecido uma conexão com a internet a pagina não será inicializada.
+**Fluxo de exceção:** Não há fluxo de exceção.
 
 ## UC02: Atualizar dados brutos do sistema
 -----------------------------------------
@@ -74,13 +75,13 @@ Data|Versão|Descrição |Autor(es)
 
 **Ator Principal:** Sistema.
 
-**Pré Condições:** Os dados brutos da API QueroCultura devem ter sido atualizados.
+**Pré Condições:** Deve-se estar conectado á internet e os dados brutos da API QueroCultura devem ter sido atualizados.
 
 **Fluxo Principal:** Este caso de uso se inicia quando um novo dado refinado torna-se disponível para o sistema.
 
 **Fluxo de Alternativo:** Este caso de uso não possui fluxo alternativo.
 
-**Fluxo de Exceção:** Se não for estabelecido conexão com a rede, não serão atualizados os dados.
+**Fluxo de Exceção:** Não há fluxo de exceção..
 
 **Pós Condição:** Dados refinados atualizados.
 
@@ -104,8 +105,7 @@ Data|Versão|Descrição |Autor(es)
 > - **1.** O cidadão clica no botão "X" ou "Fechar" do modal ou clica fora da área de tela que o modal ocupa.
 > - **2.** O sistema vai para o passo 4 do fluxo principal.
 
-**Fluxo de exceção:** Se não houver conexão com a internet ou se a conexão de internet for perdida durante o passo 3 do fluxo principal a página da rede social não será carregada na nova guia ou aba.
-
+**Fluxo de exceção:** Não há fluxo de exceção.
 
 ## UC05: Visualizar indicadores de Projetos culturais
 -----------------------------------------
@@ -125,7 +125,7 @@ Data|Versão|Descrição |Autor(es)
 
 **Fluxo alternativo:** Este caso de uso não possui fluxo alternativo.
 
-**Fluxo de exceção:** Se não houver conexão com a internet ou se a conexão de internet for perdida durante o passo 3 do fluxo principal indicador não será carregado na nova guia ou aba.
+**Fluxo de exceção:** Não há fluxo de exceção.
 
 ## UC06: Visualizar indicadores de Pontos de Cultura
 -----------------------------------------
@@ -145,7 +145,7 @@ Data|Versão|Descrição |Autor(es)
 
 **Fluxo alternativo:** Este caso de uso não possui fluxo alternativo.
 
-**Fluxo de exceção:** Se não houver conexão com a internet ou se a conexão de internet for perdida durante o passo 3 do fluxo principal indicador não será carregado na nova guia ou aba.
+**Fluxo de exceção:** Não há fluxo de exceção.
 
 ## UC07: Visualizar indicadores de Eventos
 -----------------------------------------
@@ -165,7 +165,7 @@ Data|Versão|Descrição |Autor(es)
 
 **Fluxo alternativo:** Este caso de uso não possui fluxo alternativo.
 
-**Fluxo de exceção:** Se não houver conexão com a internet ou se a conexão de internet for perdida durante o passo 3 do fluxo principal indicador não será carregado na nova guia ou aba.
+**Fluxo de exceção:** Não há fluxo de exceção.
 
 ## UC08: Visualizar indicadores de Museus
 -----------------------------------------
@@ -185,7 +185,7 @@ Data|Versão|Descrição |Autor(es)
 
 **Fluxo alternativo:** Este caso de uso não possui fluxo alternativo.
 
-**Fluxo de exceção:** Se não houver conexão com a internet ou se a conexão de internet for perdida durante o passo 3 do fluxo principal indicador não será carregado na nova guia ou aba.
+**Fluxo de exceção:** Não há fluxo de exceção.
 
 ## UC09: Visualizar indicadores de Bibliotecas
 -----------------------------------------
@@ -205,7 +205,7 @@ Data|Versão|Descrição |Autor(es)
 
 **Fluxo alternativo:** Este caso de uso não possui fluxo alternativo.
 
-**Fluxo de exceção:** Se não houver conexão com a internet ou se a conexão de internet for perdida durante o passo 3 do fluxo principal indicador não será carregado na nova guia ou aba.
+**Fluxo de exceção:** Não há fluxo de exceção.
 
 ## UC10: Visualizar indicadores de Agentes Culturais
 -----------------------------------------
@@ -225,7 +225,7 @@ Data|Versão|Descrição |Autor(es)
 
 **Fluxo alternativo:** Este caso de uso não possui fluxo alternativo.
 
-**Fluxo de exceção:** Se não houver conexão com a internet ou se a conexão de internet for perdida durante o passo 3 do fluxo principal indicador não será carregado na nova guia ou aba.
+**Fluxo de exceção:** Não há fluxo de exceção.
 
 ## UC11: Visualizar indicadores nacionais
 -----------------------------------------
@@ -245,7 +245,7 @@ Data|Versão|Descrição |Autor(es)
 
 **Fluxo alternativo:** Este caso de uso não possui fluxo alternativo.
 
-**Fluxo de exceção:** Se não houver conexão com a internet ou se a conexão de internet for perdida durante o passo 3 do fluxo principal indicador não será carregado na nova guia ou aba.
+**Fluxo de exceção:** Não há fluxo de exceção.
 
 ## UC12: Visualizar indicadores estaduais
 -----------------------------------------
@@ -265,7 +265,7 @@ Data|Versão|Descrição |Autor(es)
 
 **Fluxo alternativo:** Este caso de uso não possui fluxo alternativo.
 
-**Fluxo de exceção:** Se não houver conexão com a internet ou se a conexão de internet for perdida durante o passo 3 do fluxo principal indicador não será carregado na nova guia ou aba.
+**Fluxo de exceção:** Não há fluxo de exceção.
 
 ## UC13: Visualizar indicadores municipais
 -----------------------------------------
@@ -285,7 +285,7 @@ Data|Versão|Descrição |Autor(es)
 
 **Fluxo alternativo:** Este caso de uso não possui fluxo alternativo.
 
-**Fluxo de exceção:** Se não houver conexão com a internet ou se a conexão de internet for perdida durante o passo 3 do fluxo principal indicador não será carregado na nova guia ou aba.
+**Fluxo de exceção:** Não há fluxo de exceção.
 
 ## UC14: Visualizar indicadores mistos
 ---
@@ -301,7 +301,7 @@ Data|Versão|Descrição |Autor(es)
 
 **Fluxo alternativo:** Este caso de uso não possui fluxo alternativo.
 
-**Fluxo de exceção:** Se não houver conexão com a internet ou se a conexão de internet for perdida durante o passo 3 do fluxo principal indicador não será carregado na nova guia ou aba.
+**Fluxo de exceção:** Não há fluxo de exceção.
 
 ## 15. Referências Bibliográficas:
 -------------------------
