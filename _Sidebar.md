@@ -15,7 +15,7 @@
 * [Projeto](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/wiki/Plano-de-Gerenciamento-do-Projeto)
 * [Escopo](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/wiki/Plano-de-Gerenciamento-de-Escopo)
 * [Partes Interessadas](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/wiki/Plano-de-Gerenciamento-das-Partes-Interessadas)
-* [Requisitos]()
+* [Requisitos](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/wiki/Plano-de-Gerenciamento-Requisitos)
 * [Recursos Humanos](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-dos-Recusrsos-Humanos)
 * [Comunicação](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o)
 * [Cronograma]()
@@ -23,7 +23,7 @@
 * [Aquisições](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/wiki/Plano-de-Gerenciamento-de-Aquisi%C3%A7%C3%B5es)
 * [Qualidade](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/wiki/Plano-de-Gerenciamento-de-Qualidade)
 * [Medição e Analise](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/wiki/Medição-e-Analise)
-
+* [Requisitos](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/wiki/Requisitos)
 * [Riscos](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/wiki/Plano-de-Gerenciamento-de-Riscos)
 * [Tempo](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/wiki/Plano-de-Gerenciamento-de-Tempo)
 * [Configuração](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o)

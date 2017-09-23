@@ -18,6 +18,7 @@ Data|Versão|Descrição|Autor(es)
 11/09/2017 | 2.3 | Adição diagrama de camadas | Caio Oliveira de Moraes 
 11/09/2017 | 2.4 | Adição do diagrama de casos de uso | Lucas Siqueira Rodrigues
 12/09/2017 | 2.5 | Correção no diagrama de casos de uso | Lucas Siqueira Rodrigues
+23/09/2017 | 2.6 | Correção no diagrama de camadas | Caio Oliveira de Moraes
 
 ## Sumário
 1. [**Introdução**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Arquitetura#1-introdu%C3%A7%C3%A3o)
@@ -59,7 +60,7 @@ Descrição da camada "DAO":
 
 - **"DAO"** - Desempenhará um papel semelhante ao de um pacote DAO tendo a responsabilidade de cuidar da comunicação com uma API, gerando encapsulamento das transações e disponibilizando as outras partes do sistema os dados provenientes de uma API que necessitam para realizar suas funções dentro do contexto de processamento de dados, geração de indicadores e atualizações em tempo real. Tem iteração direta com a camada View e indireta com as demais através da camada View.        
 
-[[images/diagrama_de_camadas2.png]]
+[[images/diagrama_de_camadas_4.png]]
 
 **Figura 1** - Diagrama de Camadas.
 
