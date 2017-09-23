@@ -47,7 +47,7 @@ ao contexto das disciplina de GPP/MDS
 
 ## 3.1 Processo geral de medição
 
-[[images/processoGeraldemediçãoPreview.png]]
+[[images/processo1.png| height = 1200px |width = 1000px]]]
 ### 3.2.1 Processo fase de Planejamento
 
 [[images/processoGeraldemediçãoPreview1.png]]
@@ -67,7 +67,7 @@ para a atividade de medição
 
 ### 3.2.1.3 Atividades da fase de Definição
 
-[[images/processoGeraldemediçãoPreview2.png]]
+[[images/precesso2.png| height = 1200px |width = 1000px]]
 * **Definir objetivos**
 
   Nesta atividade são definidos o objetivos de medição do projeto
@@ -102,7 +102,7 @@ definidas nos passo anteriores.
 
 ### 3. 2 .2 Processo fase de Coleta
 
-[[images/processoGeraldemediçãoPreview3.png]]
+[[images/processo5.png| height = 1200px |width = 1000px]]
 
 ### 3.2.1.4 Atividades da fase de Coleta
 
@@ -116,7 +116,7 @@ definidas nos passo anteriores.
 
 ### 3.2.1.5 Atividades da fase de Interpretação
 
-[[images/processoGeraldemediçãoPreview4.png]]
+[[images/preocesso3.png| height = 1200px |width = 1000px]]
 
 * **Sessão de feedback:**
   É realizada a a apresentação das métricas definidas
