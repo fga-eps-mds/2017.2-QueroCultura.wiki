@@ -58,3 +58,40 @@ na produção de um código com alta manutenibilidade
 |Escala de medição|Escala Absoluta|
 |Coleta|<p>Responsável:<br/>Periodicidade:<br/>Procedimentos</p>|
 |Analise|Responsavel:<br/>Procedimentos: |
+
+
+## Plano de Analise
+
+### complexidade ciclomatica
+|||
+|:---:|:---:|
+|INDICADOR|Complexidade ciclomática|
+|RESPONSÁVEL PELA COLETA||
+|DEFINIÇÃO||
+|FORMULA||
+|ANÁLISE||
+|FREQUÊNCIA|Acada interação|
+|ORIGEM|Repositório do Github|
+
+### LOC
+|||
+|:---:|:---:|
+|INDICADOR|Loc por método|
+|RESPONSÁVEL PELA COLETA||
+|DEFINIÇÃO||
+|FORMULA||
+|ANÁLISE||
+|FREQUÊNCIA|Acada interação|
+|ORIGEM|Repositório do Github|
+
+### Cloc
+|||
+|:---:|:---:|
+|INDICADOR|Cloc|
+|RESPONSÁVEL PELA COLETA||
+|DEFINIÇÃO||
+|FORMULA||
+|ANÁLISE||
+|FREQUÊNCIA|Acada interação|
+|ORIGEM|Repositório do Github|
+
