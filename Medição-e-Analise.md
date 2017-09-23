@@ -30,7 +30,10 @@ Os objetivos da medição são definidos em termos da entidade, propósito, atri
 |**Foco na qualidade** <br/> **- Q.1.1** O produto apresenta uma boa manutenibilidade? <br/> **- Q.1.2** O produto é confiável?|**Fatores de variação** <br/> - A produtividade não atender a expectativa; <br/> - Conhecimento da equipe limitado;|
 |**Hipótese de baseline** <br/> - 30% de cobertura de teste até a primeira release; <br/> - 90% de cobertura de teste até a segunda release; <br/>Falta de coesão <br/>|**Impacto das hipóteses de base line**<br/> - Baixa qualidade do produto de software;<br/> - Baixa manutenibilidade.|
 
-## 2.3.Metricas
+## 2.3.Métricas
+
+Nesta seção iremos apresentar as métricas que serão aplicadas ao projeto
+
 ### 2.3.1.Loc por método
 |||
 |:---:|:---:|
