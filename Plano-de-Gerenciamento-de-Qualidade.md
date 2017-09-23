@@ -47,10 +47,10 @@ ao contexto das disciplina de GPP/MDS
 
 ## 3.1 Processo geral de medição
 
-[[images/processo1.png| height = 1200px |width = 1000px]]]
+[[images/processo1.png| height = 800px |width = 1000px]]]
 ### 3.2.1 Processo fase de Planejamento
 
-[[images/processoGeraldemediçãoPreview1.png]]
+[[images/processo.png| height = 400px |width = 1000px]]
 
 ### 3.2.1.2 Atividades da fase de planejamento
 
