@@ -30,7 +30,7 @@ Data|Versão|Descrição|Autor(es)
 14. [**UC14: Visualizar indicadores mistos**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-teste#uc14-visualizar-indicadores-mistos)
 15. [**Referências Bibliográficas**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-teste#15-refer%C3%AAncias-bibliogr%C3%A1ficas)
 
-## UC01: Visualizar o mapa em tempo real
+## UC01 Visualizar o mapa de atualizações culturais em tempo real
 
 ### CT001_01: Atualizar o mapa do brasil para interagir como novas atualizações.
 
@@ -56,13 +56,13 @@ Data|Versão|Descrição|Autor(es)
 ## UC03 Atualizar dados refinados
 
 ### CT003_01: Verificar se os dados refinados do sistema foram atualizados.
-**Descrição:** Esse caso de teste verifica se os dados refinados com base nos dados brutos da API QueroCultura foram atualizados.
+**Descrição:** Esse caso de teste verifica se os dados refinados da base de dados do QueroCultura foram atualizados.
 
-**Pré condições:** Conexão com os dados brutos atualizados da API QueroCultura.
+**Pré condições:** Conexão com os dados brutos atualizados do QueroCultura.
 
 **Pós condições:** Dados refinados atualizados.
 
-**Dados requeridos:** Dados brutos da API QueroCultura atualizados.
+**Dados requeridos:** Dados brutos do QueroCultura atualizados.
 
 ## UC04 Compartilhar indicadores em redes sociais
 
