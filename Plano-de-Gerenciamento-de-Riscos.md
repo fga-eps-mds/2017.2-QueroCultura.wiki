@@ -37,7 +37,7 @@
         * 7.2.4. [Aceitar](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Riscos#724-aceitar)
 8. [Controle dos Riscos](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Riscos#8-controle-dos-riscos)
     * 8.1. [Reuniões](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Riscos#81-reuni%C3%B5es)
-9. [Referências]()
+9. [Referências](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Riscos#9-refer%C3%AAncias)
 
 # 1. Introdução
 Este documento consiste na tentativa de identificar e categorizar possíveis riscos e suas gravidades, além de prover medidas de controle e monitoramento para tais, juntamente com os responsáveis pelo seu gerenciamento.
@@ -299,5 +299,7 @@ Para garantir o monitoramento dos riscos, o gerenciamento dos riscos deve ser um
 # 9. Referências
 
 *PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: Project Management Institute, 2013.*
+
 *https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Riscos*
+
 *https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Riscos*
