@@ -295,3 +295,9 @@ O Controle dos riscos é a implementação da **resposta aos riscos**. Tendo em 
 ## 8.1. Reuniões
 
 Para garantir o monitoramento dos riscos, o gerenciamento dos riscos deve ser um item das reuniões periódicas do projeto. O tempo e atenção devem ser alocados de acordo com o estado de cada risco. A aplicação dessa técnica visa melhorar a gerência de riscos com o monitoramento frequente dos riscos.
+
+# 9. Referências
+
+*PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: Project Management Institute, 2013.*
+*https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Riscos*
+*https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Riscos*
