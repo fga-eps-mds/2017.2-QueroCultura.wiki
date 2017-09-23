@@ -7,7 +7,7 @@ Data|Versão|Descrição|Autor(es)
 08/09/2017| 1.2 | Adição do sumário | Cleber José de Castro Júnior
 11/09/2017 | 1.3 | Adição do Desempenho e Referências Bibliográficas | Lucas Pereira de Andrade Macêdo
 18/09/2017 | 1.4 | Adição do protótipo | Cleber José de Castro Júnior
-23/09/2017 | 1.5 | Atualização na confiabilidade | Lucas Siqueira Rodrigues
+23/09/2017 | 1.5 | Atualização na confiabilidade | Lucas Siqueira Rodrigues, Igor Guimarães Veludo
 
 ## Sumário
 1. [**Introdução**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-Suplementar#1-introdu%C3%A7%C3%A3o)
@@ -56,7 +56,7 @@ O desempenho da aplicação é altamente dependente da conexão a internet do us
 
 ## 6. Confiabilidade
 --------------------
-Para a nossa aplicação funcionar da devida forma é necessário uma conexão com uma API externa, utilizada para interagir com o mapa de atualizações, gerar e atualizar os indicadores. Porém os dados para apresentação dos indicadores são salvos em um banco de dados.
+Para a nossa aplicação funcionar da devida forma é necessário uma conexão com uma API externa, utilizada para interagir com o mapa de atualizações, gerar e atualizar os indicadores. Porém os dados para apresentação dos indicadores são salvos em um banco de dados. Como o sistema depende de uma API externa para o funcionamento, a aplicação está sujeita a falhas em sua confiabilidade, pois o sistema não pode garantir que a API esteja sempre disponível. É necessário que a aplicação atenda às especificações de forma correta para que possua uma confiabilidade plena, e por isso o sistema deve manipular os dados recebidos da API corretamente para mostrá-los ao usuário. Esse aspecto também deve estar presente na modelagem, leitura e escrita do banco de dados, para que não ocorram falhas na apresentação dos indicadores, o que consequentemente diminuiria a confiabilidade do software.
 
 ## 7. Interfaces
 ----------------
@@ -78,7 +78,6 @@ O padrão arquitetural utilizado na aplicação foi: MVT(Model - View - Template
 > Artefato - Documento de Visão.
 Disponível em: < https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Vis%C3%A3o >
 Acesso em: 3 de setembro de 2017.
-
 
 
 
