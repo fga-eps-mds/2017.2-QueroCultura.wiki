@@ -44,6 +44,8 @@ Este documento consiste na tentativa de identificar e categorizar possíveis ris
 
 # 2. Gerência dos Riscos
 
+De acordo com o PMBOK, a aplicação do gerenciamento de riscos é vital para a comunicação, obtenção de acordo e apoio entre as partes interessadas. Para garantir que todos os riscos serão organizados aplicando os tópicos a seguir.
+
 ## 2.1 Responsabilidades
 Os responsáveis pelo monitoramento e controle dos riscos serão todos os integrantes da equipe de gerência, onde cada membro assumirá de 1 a 3 riscos do projeto. Os membros e os riscos por quais ficaram responsáveis serão definidos por reunião remota, com base nas qualificações de cada membro.
 
