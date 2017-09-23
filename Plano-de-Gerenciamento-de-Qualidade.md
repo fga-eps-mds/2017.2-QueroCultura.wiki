@@ -67,7 +67,7 @@ para a atividade de medição
 
 ### 3.2.1.3 Atividades da fase de Definição
 
-[[images/precesso2.png| height = 1200px |width = 1000px]]
+[[images/precesso2.png| height = 500px |width = 1000px]]
 * **Definir objetivos**
 
   Nesta atividade são definidos o objetivos de medição do projeto
@@ -102,7 +102,7 @@ definidas nos passo anteriores.
 
 ### 3. 2 .2 Processo fase de Coleta
 
-[[images/processo5.png| height = 1200px |width = 1000px]]
+[[images/processo5.png| height = 300px |width = 800px]]
 
 ### 3.2.1.4 Atividades da fase de Coleta
 
@@ -116,7 +116,7 @@ definidas nos passo anteriores.
 
 ### 3.2.1.5 Atividades da fase de Interpretação
 
-[[images/preocesso3.png| height = 1200px |width = 1000px]]
+[[images/preocesso3.png| height = 300px |width = 800px]]
 
 * **Sessão de feedback:**
   É realizada a a apresentação das métricas definidas
