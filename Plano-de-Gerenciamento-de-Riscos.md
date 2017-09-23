@@ -94,7 +94,7 @@ Após a documentação dos riscos, eles devem ser avaliados quanto seu *impacto*
 ### 4.2.1. Riscos Negativos
 
 |ID| Impacto | Probabilidade | Prioridade | Estratégia | Responsável | Monitoramento | Resposta |
-|:--:|:-------:|:-------------:|:----------:|:----------:|:-----------:|
+|:--:|:-------:|:-------------:|:----------:|:----------:|:-----------:|:------------:|:-------:|
 |RN01|Alto|Média|Alta|Mitigar|Pablo|Estar sempre atento aos prazos da disciplina|Tentar guiar o cliente da melhor maneira possível|
 
 
@@ -111,7 +111,7 @@ Após a documentação dos riscos, eles devem ser avaliados quanto seu *impacto*
 |RN04|Médio|Média|Média|Mitigar|Josué|Assegurar que todos os membros estejam nos canais de comunicação|Manter a comunicação de acordo com o plano de gerenciamento de comunicação|
 
 |ID| Impacto | Probabilidade | Prioridade | Estratégia | Responsável |Monitoramento|Resposta|
-|:--:|:-------:|:-------------:|:----------:|:----------:|:-----------:|
+|:-:|:-------:|:-------------:|:----------:|:----------:|:-----------:|
 |RN05|Alto|Média|Alta|Aceitar|Hugo|Manter sempre contato com o cliente, assegurando a validação do escopo|Acatar as mudanças requeridas pelo cliente, mas sempre seguindo o plano de gerenciamento de escopo|
 
 |ID| Impacto | Probabilidade | Prioridade | Estratégia | Responsável |Monitoramento|Resposta|
