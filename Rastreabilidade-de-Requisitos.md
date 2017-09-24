@@ -17,50 +17,50 @@ O ministério da cultura deseja transforma esses dados em informações para a p
 | NE 02 |  Monitoramento de Eventos|Compreender os índices de eventos| inexistente |
 | NE 03 |Monitoramento de Pontos de cultura|Compreender ações em pontos de cultura|inexistente |
 | NE 04 |Monitoramento de Agente de cultura|Compreender  as ações de agentes|inexistente |
-| NE 05 |Monitoramento Ações culturais nos estados||inexistente |
-| NE 06 |Monitoramento Ações culturais no Pais||inexistente |
+| NE 05 |Monitoramento Ações culturais nos estados|Compreender as ações culturais nos estados|inexistente |
+| NE 06 |Monitoramento Ações culturais no Pais|Compreender as ações culturais no pais|inexistente |
 
 ## 4 - Requisitos do sistema
 
 ## 4.1 - Requisitos Funcionais
 
-| ID    | Requisito Funcional |Observação|
-|-------|---------------------|----------|
-| RF 01 | O usuário deve visualizar indicadores de agentes | |
+| ID    | Requisito Funcional |
+|-------|---------------------|
+| RF 01 | O usuário deve visualizar indicadores de agentes | 
 | RF 02 | O usuário deve visualizar indicadores de Projetos|
-| RF 03 | O usuário deve visualizar indicadores de Eventos| |
-| RF 04 | O usuário deve visualizar indicadores de Museus| |
-| RF 05 | O usuário deve visualizar indicadores de Bibliotecas| |
-| RF 06 | O usuário deve visualizar Relações entre agente e pontos de cultural | |
-| RF 07 | O usuário deve visualizar atualizações culturais em tempo real| |
+| RF 03 | O usuário deve visualizar indicadores de Eventos| 
+| RF 04 | O usuário deve visualizar indicadores de Museus| 
+| RF 05 | O usuário deve visualizar indicadores de Bibliotecas| 
+| RF 06 | O usuário deve visualizar Relações entre agente e pontos de cultural | 
+| RF 07 | O usuário deve visualizar atualizações culturais em tempo real| 
 
 
 ## 4.2 - Requisitos Não-Funcionais
 | ID    | Requisito Não-Funcional |
 |-------|-------------------------------|
-| RNF 01 |  |
-| RNF 02 | |
-| RNF 03 | |
-| RNF 04 |  |
+| RNF 01 | Portabilidade |
+| RNF 02 | Desempenho|
+| RNF 03 |Confiabilidade |
+| RNF 04 | Usabilidade |
 
 ## 5 - Casos de Uso
 
-|Identificador|Nome|Descrição|
-|-------------|----|---------|
+|Identificador|Nome|
+|-------------|----|
 |UC01|Visualizar o mapa de atualizações culturais em tempo real|
 |UC02|Atualizar dados brutos do sistema|
-|UC03|Atualizar dados refinados||
-|UC04|Compartilhar indicadores em redes sociais||
-|UC05|Visualizar indicadores de Projetos culturais||
-|UC06|Visualizar indicadores de Pontos de Cultura||
-|UC07|Visualizar indicadores de Eventos||
+|UC03|Atualizar dados refinados|
+|UC04|Compartilhar indicadores em redes sociais|
+|UC05|Visualizar indicadores de Projetos culturais|
+|UC06|Visualizar indicadores de Pontos de Cultura|
+|UC07|Visualizar indicadores de Eventos|
 |UC08|Visualizar indicadores de Museus|
 |UC09|Visualizar indicadores de Bibliotecas|
-|UC10|Visualizar indicadores de Agentes Culturais||
+|UC10|Visualizar indicadores de Agentes Culturais|
 |UC11|Visualizar indicadores nacionais|
 |UC12|Visualizar indicadores estaduais|
-|UC13|Visualizar indicadores municipais||
-|UC14|UC14: Visualizar indicadores mistos||
+|UC13|Visualizar indicadores municipais|
+|UC14|UC14: Visualizar indicadores mistos|
 
 ## 6 - Matriz de rastreabilidade
 
