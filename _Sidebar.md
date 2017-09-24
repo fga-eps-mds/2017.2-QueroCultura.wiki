@@ -25,6 +25,7 @@
 * [Medição e Analise](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/wiki/Medição-e-Analise)
 * [Requisitos](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/wiki/Requisitos)
 * [Riscos](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/wiki/Plano-de-Gerenciamento-de-Riscos)
+    * [Relatório de Riscos](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Relat%C3%B3rio-de-Riscos)
 * [Tempo](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/wiki/Plano-de-Gerenciamento-de-Tempo)
 * [Configuração](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o)
 * [Integração](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/wiki/Plano-de-Gerenciamento-Integra%C3%A7%C3%A3o)
