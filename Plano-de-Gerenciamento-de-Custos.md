@@ -10,9 +10,9 @@
 O plano de gerenciamento de custos é o responsável por garantir que o projeto seja terminado dentro do orçamento planejado. Neste serão descritas as atividades de estimativas, orçamentos, acompanhamento de atividades, financiamentos e principalmente os custos que incidem sobre este projeto.
 
 # 2. Estimar Custos
-Para estimarmos os custos de cada atividade será utilizada a técnica de 3 pontos. Onde para cada atividade um especialista deve definir três estimativas de tempo em horas para a realização da mesma, sendo estas: 
+Para estimarmos os custos de cada atividade será utilizada a técnica de 3 pontos. Onde para cada atividade um especialista deve definir três estimativas de tempo em horas para a realização da mesma, sendo estas:
 
-* Uma **Otimista** onde é definido um custo ótimo; 
+* Uma **Otimista** onde é definido um custo ótimo;
 * Uma mais **Provável** onde temos uma duração realista da atividade;
 * Uma **Pessimista** para representar o pior cenário daquela atividade.
 
@@ -27,17 +27,17 @@ A estimativa de duração das atividades será calculada utilizando a <b>PERT</b
 # 3. Controlar Custos
 Após definidas as estimativas de custo para cada atividade, será realizado o controle e monitoramento das atividades para podermos mensurar os valores reais de orçamento e mudanças para o projeto.
 
-Utilizaremos neste processo a técnica de **GVA**(Gerenciamento de Valor Agregado), composta por três elementos e aplicada sobre as estimativas para cada atividade: 
-* **Valor Planejado**: Quanto foi planejado para ser gasto até agora. 
+Utilizaremos neste processo a técnica de **GVA**(Gerenciamento de Valor Agregado), composta por três elementos e aplicada sobre as estimativas para cada atividade:
+* **Valor Planejado**: Quanto foi planejado para ser gasto até agora.
 * **Custo Real**: Qual o esforço realizado até o momento.
 * **Valor Agregado**: Qual o valor orçado para as tarefas já realizadas
 
-Estes três elementos nos permitem calcular então os indicadores que utilizaremos para definir a situação do projeto. 
+Estes três elementos nos permitem calcular então os indicadores que utilizaremos para definir a situação do projeto.
 
-| Sigla | Significado | 
-| :---: | :---: | 
+| Sigla | Significado |
+| :---: | :---: |
 | **VC** | Variação de Custos |
-| **VP** |Variação de Prazos | 
+| **VP** |Variação de Prazos |
 | **IDC** | Índice de Desempenho de Custos |
 | **IDP** | Índice de Desempenho de Prazos |
 
@@ -49,10 +49,10 @@ Fórmula: **VC = VA – CR**
 
 ### Interpretação
 
-| Resultado | Interpretação do Resultado | 
-| :---: | :---: | 
+| Resultado | Interpretação do Resultado |
+| :---: | :---: |
 | *VC > 0* | Custo mais baixo que o planejado |
-| *VC < 0* | Custo mais alto que o planejado | 
+| *VC < 0* | Custo mais alto que o planejado |
 | *VC = 0* | Custo conforme planejado |
 
 ## 3.2. Variação de Prazos
@@ -63,10 +63,10 @@ Fórmula: **VP = VA – VP**
 
 ### Interpretação
 
-| Resultado | Interpretação do Resultado | 
-| :---: | :---: | 
+| Resultado | Interpretação do Resultado |
+| :---: | :---: |
 | *VP > 0* | Adiantado |
-| *VP < 0* | Atrasado | 
+| *VP < 0* | Atrasado |
 | *VP = 0* | No prazo |
 
 ## 3.3. Índice de Desempenho de Custos
@@ -77,10 +77,10 @@ Fórmula: **IDC = VA/CR**
 
 ### Interpretação
 
-| Resultado | Interpretação do Resultado | 
-| :---: | :---: | 
+| Resultado | Interpretação do Resultado |
+| :---: | :---: |
 | *IDC > 1* | Custo mais baixo que o planejado |
-| *IDC < 1* | Custo mais alto que o planejado | 
+| *IDC < 1* | Custo mais alto que o planejado |
 | *IDC = 1* | Custo conforme planejado |
 
 ## 3.4. Índice de Desempenho de Prazos
@@ -91,10 +91,10 @@ Fórmula: **IDP= VA/VP**
 
 ### Interpretação
 
-| Resultado | Interpretação do Resultado | 
-| :---: | :---: | 
+| Resultado | Interpretação do Resultado |
+| :---: | :---: |
 | *IDP > 1* | Adiantado |
-| *IDP < 1* | Atrasado | 
+| *IDP < 1* | Atrasado |
 | *IDP = 1* | No prazo |
 
 # 4. Análise Tempo X Orçamento
@@ -107,10 +107,23 @@ Fórmula: **IDP= VA/VP**
 | **Dentro do Orçamento** | Ruim | Bom | Bom |
 | **Acima do Orçamento**  | Ruim | Ruim | Faltam Dados |
 
+# 5. Controle de atividades
+
+O acompanhamento das atividades será feito periodicamente, garantindo que as atividades previstas estejam sendo executadas. Para o um bom andamento deste acompanhamento, foram definidos 3 índices:
+
+|Porcentagem de conclusão|Descrição|
+|:---------:|:-------:|
+|0%|Atividade ainda não iniciada|
+|50%|Atividade já iniciada porém incompleta|
+|100%|Atividade concluída e revisada|
+
+Para casos de antecipação, deve-se verificar no cronograma qual a próxima atividade direcionada à responsabilidade do membro, caso ela esteja em dependência com outra atividade não concluida o membro deve procurar estudar, revisar, auxiliar nas demais atividades.
+
+Para os casos de atraso na entrega, a tarefa em questão deverá ser replanejada no cronograma de forma que cause o menor impacto possível no prazo final de entrega, ou em algum caminho crítico. Nos casos em que o atraso é justamente em um destes caminhos, deve-se alocar maior quantidade de recursos para a execução da tarefa de forma a não comprometer o prazo final estabelecido.
+
 # 6. Referências
 
 * PMI. *Um guia do conhecimento em gerenciamento de projetos.* Guia PMBOK® 5a. ed. - EUA: Project Management Institute, 2013
 * **Escola-X**. Plano de Gerenciamento de Custos. Disponível em <[https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Custos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Custos)>
-
-
-
+* **PlafatormaJogosUnB**. Plano de Gerenciamento de Tempo. Disponível em
+<[https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Tempo](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Tempo)>
