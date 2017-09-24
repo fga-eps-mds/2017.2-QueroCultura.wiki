@@ -72,10 +72,26 @@ Nesta seção iremos apresentar as métricas que serão aplicadas ao projeto
 ### 2.3.4.Cobertura de teste
 |||
 |:---:|:---:|
-|Objetivo da |Garantir qualidade do produto|
+|Objetivo da |Garantir a qualidade do produto|
 |Escala de medição|Escala Absoluta|
 |Coleta|<p>**Responsável:** Hugo Neves<br/>**Periodicidade:** Semanal<br/>P**rocedimentos:** Clonar o repositório do github</p>|
 |Analise|**Responsavel:** Hugo Neves<br/>Procedimentos: |
+
+### 2.3.5. GPA
+|||
+|:---:|:---:|
+|Objetivo da |Garantir qualidade do produto|
+|Escala de medição|Escala Absoluta|
+|Coleta|<p>**Responsável:** Pablo Diego<br/>**Periodicidade:** Semanal<br/>P**rocedimentos:** Acessar o CodeClimate e anotar os resultados</p>|
+|Analise|**Responsavel:** Pablo Diego<br/>Procedimentos: |
+
+### 2.3.6. Code Health
+|||
+|:---:|:---:|
+|Objetivo da |Garantir qualidade do produto|
+|Escala de medição|Escala Absoluta|
+|Coleta|<p>**Responsável:** Rodrigo Oliveira<br/>**Periodicidade:** Semanal<br/>P**rocedimentos:** Acessar o landscape e anotar os resultados</p>|
+|Analise|**Responsavel:** Rodrigo Oliveira<br/>Procedimentos: |
 
 
 # 3.Plano de Analise
