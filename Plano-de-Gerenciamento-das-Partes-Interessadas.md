@@ -3,11 +3,11 @@
 | 23/09/2017 | 1.0 | Primeira versão do documento | Hugo Neves de Carvalho |
 
 # **Sumário**
-1. [Introdução](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-das-Partes-Interessadas/#1-introdu%C3%A7%C3%A3o)
-2. [Identificação das partes interessadas](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-das-Partes-Interessadas/#2-identifica%C3%A7%C3%A3o-das-partes-interessadas)
-3. [Gerenciamento das partes interessadas](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-das-Partes-Interessadas/#3-gerenciamento-das-partes-interessadas)
-4. [Controle das partes interessadas](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-das-Partes-Interessadas/#4-controle-das-partes-interessadas)
-5. [Referências](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-das-Partes-Interessadas/#https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-das-Partes-Interessadas/#5-refer%C3%AAncias)
+1. [Introdução](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-das-Partes-Interessadas#1-introdu%C3%A7%C3%A3o)
+2. [Identificação das partes interessadas](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-das-Partes-Interessadas#2-identifica%C3%A7%C3%A3o-das-partes-interessadas)
+3. [Gerenciamento das partes interessadas](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-das-Partes-Interessadas#3-gerenciamento-das-partes-interessadas)
+4. [Controle das partes interessadas](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-das-Partes-Interessadas#4-controle-das-partes-interessadas)
+5. [Referências](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-das-Partes-Interessadas#5-refer%C3%AAncias)
 
 # 1. Introdução
   Este documento apresenta a identificação das partes interessadas para esse projeto, observando seus impactos e explicitando meios para maior controle das partes, com objetivo de manter o engajamento de todos participantes.
