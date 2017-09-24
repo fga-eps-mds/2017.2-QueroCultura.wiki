@@ -65,9 +65,10 @@ para a atividade de medição
 
 ### 3.2.2 Processo fase de Definição
 
-### 3.2.1.3 Atividades da fase de Definição
 
 [[images/precesso2.png| height = 500px |width = 1000px]]
+### 3.2.1.3 Atividades da fase de Definição
+
 * **Definir objetivos**
 
   Nesta atividade são definidos o objetivos de medição do projeto
