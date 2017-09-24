@@ -3,7 +3,7 @@
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
 | 24/09/2017 | 1.0 | Criação do Documento | Pablo Diego |
-| 24/09/2017| 1.1 | Adição das ferramentas | Pablo Diego | 
+| 24/09/2017| 1.1 | Adição das ferramentas e Pull Requests | Pablo Diego | 
 
 ## 1. Introdução
 [**Code Review**](https://en.wikipedia.org/wiki/Code_review) é a examinação sistemática de códigos fonte. O objetivo desta prática é encontrar erros que foram criados durante o desenvolvimento do software, aumentando então a qualidade geral do software.
@@ -23,3 +23,10 @@ Este indicador de *Code Health* deverá ser utilizado para revisar problemas rel
 ### 2.2 CodeClimate
 
 O CodeClimate fornece um indicador chamado GPA. Uma classificação de A a F para os arquivos do projeto em uma determinada branch. Este valor deverá ser utilizado como base para revisões de Complexidade Ciclomática, Duplicação de código, Compatibilidade, Claridade e Risco de bugs.
+
+### 2.3 Pull Requests
+Para aceitação de um Pull request o processo de revisão deverá seguir as definições feitas acima também, sendo estas resumidamente:
+* CodeClimate GPA: >= 3.0
+* Landscape Health: >= 70%
+* CodeClimate Coverage: >= 30%
+* Travis Build: Passing.
