@@ -22,7 +22,17 @@ Este indicador de *Code Health* deverá ser utilizado para revisar problemas rel
 
 ### 2.2 CodeClimate
 
-O CodeClimate fornece um indicador chamado GPA. Uma classificação de A a F para os arquivos do projeto em uma determinada branch. Este valor deverá ser utilizado como base para revisões de Complexidade Ciclomática, Duplicação de código, Compatibilidade, Claridade e Risco de bugs.
+O CodeClimate fornece um indicador chamado [GPA](https://docs.codeclimate.com/v1.0/docs/code-climate-glossary#gpa). Uma classificação de A a F para os arquivos do projeto em uma determinada branch, onde cada classificação recebe um valor e o projeto recebe uma média das classificações de acordo com a tabela abaixo.
+ 
+| Performance | Grade | Valor Numérico |
+|-------------|-------|----------------|
+| Excelente   |   A   |       4.0      |
+| Bom         |   B   |       3.0      |
+| Médio       |   C   |       2.0      |
+| Ruim        |   D   |       1.0      |
+| Falhando    |   F   |       0.0      |
+
+Este valor deverá ser utilizado como base para revisões de Complexidade Ciclomática, Duplicação de código, Compatibilidade, Claridade e Risco de bugs.
 
 ### 2.3 Pull Requests
 Para aceitação de um Pull request o processo de revisão deverá seguir as definições feitas acima também, sendo estas resumidamente:
