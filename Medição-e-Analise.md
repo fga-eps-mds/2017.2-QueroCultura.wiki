@@ -146,7 +146,26 @@ a sua utilização e garantir a permanência do foco sobre os objetivos
 |ORIGEM|Repositório do Github|
 
 
+### 3.4. GPA
+|||
+|:---:|:---:|
+|INDICADOR|GPA|
+|RESPONSÁVEL PELA COLETA|Pablo Diego|
+|DEFINIÇÃO||
+|FORMULA||
+|ANÁLISE|<p align="justify">**Ótimo:** GPA - A<br/>**Medidas:** Manter qualidade de código.<br/>**Bom:** GPA - B<br/>**Medidas:** Manter a qualidade do código e buscar o nível acima<br/>**Médio:** GPA - C<br/>**Medidas:** Direcionar esforços para melhorar a qualidade do código<br/>**Ruim:** GPA - D<br/>**Medidas:** Priorizar qualidade em detrimento das demais coisas</p>|**Péssimo:** GPA - F<br/>**Medidas:** Direcionar esforços do código como fator crítico</p>|
+|FREQUÊNCIA|Acada interação|
+|ORIGEM|Repositório do Github|
 
-
+### 3.4. Code Health
+|||
+|:---:|:---:|
+|INDICADOR|CodeHealth|
+|RESPONSÁVEL PELA COLETA|Rodrigo Oliveira|
+|DEFINIÇÃO||
+|FORMULA||
+|ANÁLISE|<p align="justify">**Ótimo:** GPA - A<br/>**Medidas:** Manter qualidade de código.<br/>**Bom:** GPA - B<br/>**Medidas:** Manter a qualidade do código e buscar o nível acima<br/>**Médio:** GPA - C<br/>**Medidas:** Direcionar esforços para melhorar a qualidade do código<br/>**Ruim:** GPA - D<br/>**Medidas:** Priorizar qualidade em detrimento das demais coisas</p>|**Péssimo:** GPA - F<br/>**Medidas:** Direcionar esforços do código como fator crítico</p>|
+|FREQUÊNCIA|Acada interação|
+|ORIGEM|Repositório do Github|
 
 ## 4.Coleta das métricas
