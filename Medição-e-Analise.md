@@ -34,6 +34,14 @@ Os objetivos da medição são definidos em termos da entidade, propósito, atri
 
 Nesta seção iremos apresentar as métricas que serão aplicadas ao projeto
 
+### 2.3.1.Ferramentas
+
+|Ferramenta|
+|:---:|
+|Code climate|
+|Landscape.io|
+|Cloc|
+
 ### 2.3.1.Loc por método
 |||
 |:---:|:---:|
