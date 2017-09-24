@@ -114,9 +114,10 @@ definidas nos passo anteriores.
 
 ### 3. 2 .2 Processo fase de Interpretação
 
+[[images/preocesso3.png| height = 300px |width = 800px]]
 ### 3.2.1.5 Atividades da fase de Interpretação
 
-[[images/preocesso3.png| height = 300px |width = 800px]]
+
 
 * **Sessão de feedback:**
   É realizada a a apresentação das métricas definidas
