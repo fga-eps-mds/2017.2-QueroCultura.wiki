@@ -4,27 +4,50 @@
 | 23/09/2017 | 1.0 | Primeira Versão Completa | Rodrigo Oliveira Campos |
 
 # **Sumário**
-1. [Introdução]()
-2. [Gerência dos Riscos]()
-    * 2.1 [Responsabilidades]()
-    * 2.2 [Categoria dos Riscos]()
-    * 2.3 [EAR]()
-3. [Identificação dos Riscos]()
-    * 3.1 [SWOT]()
-4. [Registro dos Riscos]()
-5. [Análise Qualitativa dos Riscos]()
-6. [Análise Quantitativa dos Riscos]()
-7. [Planejamento de Resposta aos Riscos]()
-8. [Controle dos Riscos]()
-9. [Referências]()
+1. [Introdução](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Riscos#1-introdu%C3%A7%C3%A3o)
+2. [Gerência dos Riscos](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Riscos#2-ger%C3%AAncia-dos-riscos)
+    * 2.1. [Responsabilidades](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Riscos#21-responsabilidades)
+    * 2.2. [Categoria dos Riscos](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Riscos#22-categoria-dos-riscos)
+    * 2.3. [EAR](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Riscos#23-ear)
+3. [Identificação dos Riscos](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Riscos#3-identifica%C3%A7%C3%A3o-dos-riscos)
+    * 3.1. [SWOT](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Riscos#31-swot)
+4. [Registro dos Riscos](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Riscos#4-registro-dos-riscos)
+    * 4.1. [Documentação dos Riscos](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Riscos#41-documenta%C3%A7%C3%A3o-dos-riscos)
+        * 4.1.1. [Riscos Negativos](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Riscos#411-riscos-negativos)
+        * 4.1.2. [Riscos Positivos](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Riscos#412-riscos-positivos)
+    * 4.2. [Interpretação dos Riscos](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Riscos#42-interpreta%C3%A7%C3%A3o-dos-riscos)
+        * 4.2.1. [Riscos Negativos](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Riscos#421-riscos-negativos)
+        * 4.2.2. [Riscos Positivos](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Riscos#422-riscos-positivos)
+5. [Análise Qualitativa dos Riscos](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Riscos#5-an%C3%A1lise-qualitativa-dos-riscos)
+    * 5.1. [Categorização de Riscos](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Riscos#51-categoriza%C3%A7%C3%A3o-de-riscos)
+6. [Análise Quantitativa dos Riscos](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Riscos#6-an%C3%A1lise-quantitativa-dos-riscos)
+    * 6.1. [Quantificação do Impacto](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Riscos#61-quatifica%C3%A7%C3%A3o-do-impacto)
+    * 6.2. [Quantificação da Probabilidade](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Riscos#62-quatifica%C3%A7%C3%A3o-da-probabilidade)
+    * 6.3. [Quantificação da Prioridade](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Riscos#63-quatifica%C3%A7%C3%A3o-da-prioridade)
+7. [Planejamento de Resposta aos Riscos](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Riscos#7-planejamento-de-resposta-dos-riscos)
+    * 7.1. [Riscos Negativos](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Riscos#71-riscos-negativos)
+        * 7.1.1. [Prevenir](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Riscos#711-prevenir)
+        * 7.1.2. [Transferir](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Riscos#712-transferir)
+        * 7.1.3. [Mitigar](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Riscos#713-mitigar)
+        * 7.1.4. [Aceitar](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Riscos#714-aceitar)
+   * 7.2. [Riscos Positivos](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Riscos#72-riscos-positivos)
+        * 7.2.1. [Explorar](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Riscos#721-explorar)
+        * 7.2.2. [Melhorar](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Riscos#722-melhorar)
+        * 7.2.3. [Compartilhar](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Riscos#723-compartilhar)
+        * 7.2.4. [Aceitar](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Riscos#724-aceitar)
+8. [Controle dos Riscos](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Riscos#8-controle-dos-riscos)
+    * 8.1. [Reuniões](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Riscos#81-reuni%C3%B5es)
+9. [Referências](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Riscos#9-refer%C3%AAncias)
 
 # 1. Introdução
 Este documento consiste na tentativa de identificar e categorizar possíveis riscos e suas gravidades, além de prover medidas de controle e monitoramento para tais, juntamente com os responsáveis pelo seu gerenciamento.
 
 # 2. Gerência dos Riscos
 
+De acordo com o PMBOK, a aplicação do gerenciamento de riscos é vital para a comunicação, obtenção de acordo e apoio entre as partes interessadas. Para garantir que todos os riscos serão organizados aplicando os tópicos a seguir.
+
 ## 2.1 Responsabilidades
-Os responsáveis pelo monitoramento e controle dos riscos serão dois integrantes da equipe de gerência, um para os riscos técnicos e externos, e outro para os riscos organizacionais e de gerenciamento de projetos. Estes membros serão definidos por reunião remota, com base nas qualificações de cada membro.
+Os responsáveis pelo monitoramento e controle dos riscos serão todos os integrantes da equipe de gerência, onde cada membro assumirá de 1 a 3 riscos do projeto. Os membros e os riscos por quais ficaram responsáveis serão definidos por reunião remota, com base nas qualificações de cada membro.
 
 ## 2.2 Categoria dos Riscos
 As categorias que serão utilizadas neste projeto são:
@@ -94,58 +117,58 @@ Após a documentação dos riscos, eles devem ser avaliados quanto seu *impacto*
 ### 4.2.1. Riscos Negativos
 
 |ID| Impacto | Probabilidade | Prioridade | Estratégia | Responsável | Monitoramento | Resposta |
-|:--:|:-------:|:-------------:|:----------:|:----------:|:-----------:|
+|:--:|:-------:|:-------------:|:----------:|:----------:|:-----------:|:------------:|:-------:|
 |RN01|Alto|Média|Alta|Mitigar|Pablo|Estar sempre atento aos prazos da disciplina|Tentar guiar o cliente da melhor maneira possível|
 
 
 |ID| Impacto | Probabilidade | Prioridade | Estratégia | Responsável |Monitoramento|Resposta|
-|:--:|:-------:|:-------------:|:----------:|:----------:|:-----------:|
+|:--:|:-------:|:-------------:|:----------:|:----------:|:-----------:|:------------:|:-------:|
 |RN02|Muito Alto|Média|Muito Alta|Mitigar|Josué|Verificar a quantidade de horas, dos membros de gerência, dedicadas a atividades de capacitação|Indicar a ajuda dos coachs para a equipe de desenvolvimento|
 
 |ID| Impacto | Probabilidade | Prioridade | Estratégia | Responsável |Monitoramento|Resposta|
-|:--:|:-------:|:-------------:|:----------:|:----------:|:-----------:|
+|:--:|:-------:|:-------------:|:----------:|:----------:|:-----------:|:------------:|:-------:|
 |RN03|Muito Alto|Média|Muito Alta|Prevenir|Jeferson|Verificar a presença em reuniões e vídeo-chamadas| Manter um nível de conhecimento parelho entre todos os integrantes, de maneira que minimize a perda de um membro|
 
 |ID| Impacto | Probabilidade | Prioridade | Estratégia | Responsável |Monitoramento|Resposta|
-|:--:|:-------:|:-------------:|:----------:|:----------:|:-----------:|
+|:--:|:-------:|:-------------:|:----------:|:----------:|:-----------:|:------------:|:-------:|
 |RN04|Médio|Média|Média|Mitigar|Josué|Assegurar que todos os membros estejam nos canais de comunicação|Manter a comunicação de acordo com o plano de gerenciamento de comunicação|
 
 |ID| Impacto | Probabilidade | Prioridade | Estratégia | Responsável |Monitoramento|Resposta|
-|:--:|:-------:|:-------------:|:----------:|:----------:|:-----------:|
+|:-:|:-------:|:-------------:|:----------:|:----------:|:-----------:|:------------:|:-------:|
 |RN05|Alto|Média|Alta|Aceitar|Hugo|Manter sempre contato com o cliente, assegurando a validação do escopo|Acatar as mudanças requeridas pelo cliente, mas sempre seguindo o plano de gerenciamento de escopo|
 
 |ID| Impacto | Probabilidade | Prioridade | Estratégia | Responsável |Monitoramento|Resposta|
-|:--:|:-------:|:-------------:|:----------:|:----------:|:-----------:|
+|:--:|:-------:|:-------------:|:----------:|:----------:|:-----------:|:------------:|:-------:|
 |RN06|Médio|Média|Média|Mitigar|Hugo|Verificar se todos os membros estão alinhados a respeito da arquitetura do sistema|Manter o documento de arquitetura atualizado e entedido pela equipe de desenvolvimento|
 
 |ID| Impacto | Probabilidade | Prioridade | Estratégia | Responsável |Monitoramento|Resposta|
-|:--:|:-------:|:-------------:|:----------:|:----------:|:-----------:|
+|:--:|:-------:|:-------------:|:----------:|:----------:|:-----------:|:------------:|:-------:|
 |RN07|Médio|Baixa|Baixa|Prevenir|Rodrigo|Acompanhar se os equipamentos dos membros forem roubados ou extraviados|Priorização de reuniões diurnas ou remotas|
 
 |ID| Impacto | Probabilidade | Prioridade | Estratégia | Responsável |Monitoramento|Resposta|
-|:--:|:-------:|:-------------:|:----------:|:----------:|:-----------:|
+|:--:|:-------:|:-------------:|:----------:|:----------:|:-----------:|:------------:|:-------:|
 |RN08|Médio|Médio|Médio|Mitigar|Pablo|Acompanhar se os prazos reais estão próximos dos estimados|Reestimar futuros prazos e alocamentos com base nos passados|
 
 |ID| Impacto | Probabilidade | Prioridade | Estratégia | Responsável |Monitoramento|Resposta|
-|:--:|:-------:|:-------------:|:----------:|:----------:|:-----------:|
+|:--:|:-------:|:-------------:|:----------:|:----------:|:-----------:|:------------:|:-------:|
 |RN09|Médio|Alta|Alta|Prevenir|Rodrigo|Monitorar as métricas definidas|Sugerir alterações com base nas métricas|
 
 |ID| Impacto | Probabilidade | Prioridade | Estratégia | Responsável |Monitoramento|Resposta|
-|:--:|:-------:|:-------------:|:----------:|:----------:|:-----------:|
+|:--:|:-------:|:-------------:|:----------:|:----------:|:-----------:|:------------:|:-------:|
 |RN10|Médio|Alta|Alta|Mitigar|Jeferson|Monitorar o grau de entendimento da equipe sobre o tema do projeto|Promover reuniões gerais para esclarecimentos|
 
 |ID| Impacto | Probabilidade | Prioridade | Estratégia | Responsável |Monitoramento|Resposta|
-|:--:|:-------:|:-------------:|:----------:|:----------:|:-----------:|
+|:--:|:-------:|:-------------:|:----------:|:----------:|:-----------:|:----------:|:-----:|
 |RN11|Médio|Média|Média|Transferir|Josué|Monitorar bugs da API utilizada|Informar aos desenvolvedores da API|
 
 |ID| Impacto | Probabilidade | Prioridade | Estratégia | Responsável |Monitoramento|Resposta|
-|:--:|:-------:|:-------------:|:----------:|:----------:|:-----------:|
+|:--:|:-------:|:-------------:|:----------:|:----------:|:-----------:|:---------:|:------:|
 |RN12|Médio|Baixa|Baixa|Aceitar|Pablo|Verificar os prazos da disciplina para definição de escopo|Fazer reuniões de brainstorming|
 
 ### 4.2.2. Riscos Positivos
 
 |ID| Impacto | Probabilidade | Prioridade | Estratégia | Responsável |Monitoramento|Resposta|
-|:--:|:-------:|:-------------:|:----------:|:----------:|:-----------:|
+|:--:|:-------:|:-------------:|:----------:|:----------:|:-----------:|:--------:|:-------:|
 |RP01|Médio|Baixa|Baixa|Aceitar|Pablo|Acompanhar interesse do cliente|Utilizar um abiente replicável|
 
 # 5. Análise qualitativa dos Riscos
@@ -274,3 +297,11 @@ O Controle dos riscos é a implementação da **resposta aos riscos**. Tendo em 
 ## 8.1. Reuniões
 
 Para garantir o monitoramento dos riscos, o gerenciamento dos riscos deve ser um item das reuniões periódicas do projeto. O tempo e atenção devem ser alocados de acordo com o estado de cada risco. A aplicação dessa técnica visa melhorar a gerência de riscos com o monitoramento frequente dos riscos.
+
+# 9. Referências
+
+*PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: Project Management Institute, 2013.*
+
+*https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Riscos*
+
+*https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Riscos*
