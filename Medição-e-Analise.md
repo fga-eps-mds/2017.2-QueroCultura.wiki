@@ -153,7 +153,7 @@ a sua utilização e garantir a permanência do foco sobre os objetivos
 |RESPONSÁVEL PELA COLETA|Pablo Diego|
 |DEFINIÇÃO||
 |FORMULA||
-|ANÁLISE|<p align="justify">**Ótimo:** GPA - A<br/>**Medidas:** Manter qualidade de código.<br/>**Bom:** GPA - B<br/>**Medidas:** Manter a qualidade do código e buscar o nível acima<br/>**Médio:** GPA - C<br/>**Medidas:** Direcionar esforços para melhorar a qualidade do código<br/>**Ruim:** GPA - D<br/>**Medidas:** Priorizar qualidade em detrimento das demais coisas</p>|**Péssimo:** GPA - F<br/>**Medidas:** Direcionar esforços do código como fator crítico</p>|
+|ANÁLISE|<p align="justify">**Ótimo:** GPA - A<br/>**Medidas:** Manter qualidade de código.<br/>**Bom:** GPA - B<br/>**Medidas:** Manter a qualidade do código e buscar o nível acima<br/>**Médio:** GPA - C<br/>**Medidas:** Direcionar esforços para melhorar a qualidade do código<br/>**Ruim:** GPA - D<br/>**Medidas:** Priorizar qualidade em detrimento das demais coisas<br/>**Péssimo:** GPA - F<br/>**Medidas:** Direcionar esforços do código como fator crítico<br/></p>|
 |FREQUÊNCIA|Acada interação|
 |ORIGEM|Repositório do Github|
 
@@ -164,7 +164,8 @@ a sua utilização e garantir a permanência do foco sobre os objetivos
 |RESPONSÁVEL PELA COLETA|Rodrigo Oliveira|
 |DEFINIÇÃO||
 |FORMULA||
-|ANÁLISE|<p align="justify">**Ótimo:** GPA - A<br/>**Medidas:** Manter qualidade de código.<br/>**Bom:** GPA - B<br/>**Medidas:** Manter a qualidade do código e buscar o nível acima<br/>**Médio:** GPA - C<br/>**Medidas:** Direcionar esforços para melhorar a qualidade do código<br/>**Ruim:** GPA - D<br/>**Medidas:** Priorizar qualidade em detrimento das demais coisas</p>|**Péssimo:** GPA - F<br/>**Medidas:** Direcionar esforços do código como fator crítico</p>|
+|ANÁLISE|<p align="justify">**Ótimo:** Acima de 80%<br/>**Medidas:** Manter qualidade de código.<br/>**Bom:** De 60%
+ a 80%<br/>**Medidas:** Manter a qualidade do código<br/>**Médio:** De 40% a 60%<br/>**Medidas:** Direcionar esforços para melhorar a qualidade do código<br/>**Ruim:** Abaixo de 30%<br/>**Medidas:** Priorizar qualidade em detrimento das demais coisas</p>|
 |FREQUÊNCIA|Acada interação|
 |ORIGEM|Repositório do Github|
 
