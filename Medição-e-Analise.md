@@ -127,4 +127,16 @@ a sua utilização e garantir a permanência do foco sobre os objetivos
 |FREQUÊNCIA|Acada interação|
 |ORIGEM|Repositório do Github|
 
+
+### 3.4. Corbetura de Teste
+|||
+|:---:|:---:|
+|INDICADOR|Corbetura de Teste|
+|RESPONSÁVEL PELA COLETA|Hugo Neves|
+|DEFINIÇÃO|Ferramenta Landscape.io|
+|FORMULA||
+|ANÁLISE|<p align="justify">**Ótimo:** Porcentagem de cobertura igual ou superior à 90%, este nível de cobertura é indicado pela cor verde na ferramenta.<br/>**Medidas:** Manter nível de cobertura de código.<br/>**Bom:** Porcentagem de cobertura entre 80% e 89%, este nível de cobertura é indicado pela cor amarela na ferramenta.<br/>**Medidas:** Manter nível de cobertura de código, e se possível aumentar o nível para que este alcance o nível acima.<br/>**Médio:** Porcentagem de cobertura entre 30% e 79%, este nível de cobertura é indicado pela cor vermelha na ferramenta.<br/>**Medidas:** Direcionar esforços da equipe a fim de aumentar o nível de cobertura atual para o nível acima.<br/>**Ruim:**  Porcentagem de cobertura inferior a 30%, este nível de cobertura é indicado pela cor vermelha na ferramenta.<br/>**Medidas:** Priorizar cobertura de testes como um fator crítico na equipe, e focar todos os esforços possíveis a fim de aumentar o nível de cobertura</p>|
+|FREQUÊNCIA|Acada interação|
+|ORIGEM|Repositório do Github|
+
 ## 4.Coleta das métricas
