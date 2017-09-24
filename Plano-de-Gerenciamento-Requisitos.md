@@ -31,11 +31,17 @@ As Necessidades são requisitos que visam atender a demanda para resolver o prob
 * **Descrição**: informação resumo da necessidade;
 * **Contexto atual**: soluções atuais da necessidade;
 
-### 3.2 - Não-Funcionais
+### 3.2 - Funcionais e Não-Funcionais
 
 Os Requisitos Funcionais mapeiam as características do sistema em funcionalidades requeridas que derivarão ações a serem executadas, ou em atributos não funcionais que caracterizam o sistema. Sua documentação deve conter os seguintes campos:
+Os Requisitos Funcionais mapeiam as características do sistema em funcionalidades requeridas que derivarão ações a serem executadas.
 
 * Identificador : RNF_# , onde # é o numero atribuído ao requisito não funcional 
+
+* Nome: Nome do requisito;
+
+* Descrição: Descrição do requisito;
+* Identificador : RF_# , onde # é o numero atribuído ao requisito não funcional 
 
 * Nome: Nome do requisito;
 
