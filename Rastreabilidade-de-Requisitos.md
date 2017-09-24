@@ -11,6 +11,11 @@ O ministério da cultura deseja transforma esses dados em informações para a p
 
 
 ## 2 - Elicitação de Requisitos
+Nosso processo de elicitação teve duas reuniões presenciais com o cliente e três reuniões de brainstorming entre os membros da equipe. A primeira reunião com o cliente foi planejada para se usar a técnica de entrevista semi-aberta, onde fizemos algumas perguntas abertas importantes para a definição do escopo, porém o cliente veio com uma abordagem que não seguia o nosso plano e guiou a reunião para outro caminho, nos dando a responsabilidade de elaborar uma proposta de projeto.
+
+Após a primeira reunião, a equipe fez três reuniões presenciais de brainstorming para elaborar uma proposta de projeto, cada membro tinha uma ideia, compartilhava e propunha mudanças nas ideias de outros membros. Ao fim das três reuniões foi concebida uma proposta de projeto.
+
+Na última reunião com o cliente, tínhamos planejado apresentar a proposta e definido algumas perguntas para guiar a reunião, porém nossa proposta não foi muito bem recebida e mais uma vez o cliente guiou a reunião para outros rumos de indecisão. Mesmo assim, nossa equipe limitou o escopo às ideias que já tínhamos e encerramos o processo de elicitação.
 
 ## 3 - Necessidades
 
