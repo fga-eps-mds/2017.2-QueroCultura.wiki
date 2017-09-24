@@ -9,7 +9,10 @@ Os mapas culturais geram uma grande quantidade de dados, atualmente o ministéri
 provenientes desta plataforma, só que são apenas dados, não tem um significado comercial.
 O ministério da cultura deseja transforma esses dados em informações para a população através de indicadores de cultura, onde qualquer cidadão possa acompanhar o desenvolvimento cultural brasileiro.
 
-## 2 - Necessidades
+
+## 2 - Elicitação de Requisitos
+
+## 3 - Necessidades
 
 | ID | Nome | Necessidade | Solução atual |
 |----|------|-------------|---------------|
