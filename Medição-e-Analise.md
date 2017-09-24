@@ -66,7 +66,7 @@ Nesta seção iremos apresentar as métricas que serão aplicadas ao projeto
 |Objetivo da |Melhorar a documentação do código|
 |Escala de medição|Escala Absoluta|
 |Coleta|<p>**Responsável**: Pablo Diego <br/>**Periodicidade:** Semanal<br/>**Procedimentos:** Clonar o repositório do Github</p>|
-|Analise|Responsável: Pablo Diego<br/>Procedimentos: |
+|Analise|Responsável: Pablo Diego<br/>|
 
 
 ### 2.3.4.Cobertura de teste
@@ -75,7 +75,7 @@ Nesta seção iremos apresentar as métricas que serão aplicadas ao projeto
 |Objetivo da |Garantir a qualidade do produto|
 |Escala de medição|Escala Absoluta|
 |Coleta|<p>**Responsável:** Hugo Neves<br/>**Periodicidade:** Semanal<br/>P**rocedimentos:** Clonar o repositório do github</p>|
-|Analise|**Responsavel:** Hugo Neves<br/>Procedimentos: |
+|Analise|**Responsavel:** Hugo Neves<br/>|
 
 ### 2.3.5. GPA
 |||
@@ -83,7 +83,7 @@ Nesta seção iremos apresentar as métricas que serão aplicadas ao projeto
 |Objetivo da |Garantir qualidade do produto|
 |Escala de medição|Escala Absoluta|
 |Coleta|<p>**Responsável:** Pablo Diego<br/>**Periodicidade:** Semanal<br/>P**rocedimentos:** Acessar o CodeClimate e anotar os resultados</p>|
-|Analise|**Responsavel:** Pablo Diego<br/>Procedimentos: |
+|Analise|**Responsavel:** Pablo Diego<br/>|
 
 ### 2.3.6. Code Health
 |||
@@ -91,7 +91,7 @@ Nesta seção iremos apresentar as métricas que serão aplicadas ao projeto
 |Objetivo da |Garantir qualidade do produto|
 |Escala de medição|Escala Absoluta|
 |Coleta|<p>**Responsável:** Rodrigo Oliveira<br/>**Periodicidade:** Semanal<br/>P**rocedimentos:** Acessar o landscape e anotar os resultados</p>|
-|Analise|**Responsavel:** Rodrigo Oliveira<br/>Procedimentos: |
+|Analise|**Responsavel:** Rodrigo Oliveira<br/>|
 
 
 # 3.Plano de Analise
