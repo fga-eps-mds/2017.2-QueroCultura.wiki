@@ -4,18 +4,18 @@
 
 # **Sumário**
 
-1. [Introdução]()
-2. [Relato]()
-    * 2.1. [Definição de escopo]()
-    * 2.2. [Outras fases do projeto]()
-3. [Conclusão]()
+1. [Introdução](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Relat%C3%B3rio-de-Riscos#1-introdu%C3%A7%C3%A3o)
+2. [Relato](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Relat%C3%B3rio-de-Riscos#2-relato)
+    * 2.1. [Definição de escopo](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Relat%C3%B3rio-de-Riscos#21-defini%C3%A7%C3%A3o-de-escopo)
+    * 2.2. [Outras fases do projeto](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Relat%C3%B3rio-de-Riscos#22-outras-fases-do-projeto)
+3. [Conclusão](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Relat%C3%B3rio-de-Riscos#3-conclus%C3%A3o)
 
 
 # 1. Introdução
 Este documento tem o intuito de relatar os acontecimentos do projeto, bem como os problemas enfrentados e ressaltando principalmente as tomadas de decisão acerca dos riscos que foram se formando no decorrer das atividades.
 
 # 2. Relato
-
+Os acontecimentos do projeto foram divididos em duas partes principais, salientando os maiores problemas ocorridos.
 ## 2.1. Definição de escopo
 Os clientes de cada grupo da disciplina foram definidos na segunda semana de aula, na terça-feira **(15/08/2017)**. No dia seguinte tivemos nossa primeira reunião com o grupo de MDS e enviamos um e-mail nos apresentando para o cliente e verificando a disponibilidade para uma reunião. Apenas na sexta-feira **(18/08/2017)**, o cliente nos respondeu e começamos a nos comunicar pelo telegram, onde marcamos a primeira reunião para terça-feira **(22/08/2017)** da semana seguinte. Foi nesta sexta-feira também que fizemos nosso primeiro treinamento, com o intuito de não ficarmos ociosos, sobre MVC e Orientação a Objetos.
 
