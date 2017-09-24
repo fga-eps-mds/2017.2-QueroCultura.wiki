@@ -20,6 +20,7 @@ Data|Versão|Descrição|Autor(es)
 10/09/2017|2.5|Criação de Alternativas|Igor Guimarães Veludo
 11/09/2017|2.6|Atualização do tópico 3|Caio Oliveira de Moraes
 20/09/2017|2.7|Atualização dos tópicos 3 e 4.1|Caio Oliveira de Moraes
+24/09/2017|2.8|Atualização do tópico 3|Lucas Siqueira Rodrigues
 
 
 ## Sumário
@@ -119,7 +120,6 @@ O Mapas Culturais é um website que possui informações a respeito de eventos, 
 | Jousé Nascimento | Membro da equipe de gerenciamento | Gerir o projeto e administrar o andamento, indicando os melhores caminhos e soluções. 
 | Pablo Diego Silva da Silva | Membro da equipe de gerenciamento | Gerir o projeto e administrar o andamento, indicando os melhores caminhos e soluções. 
 | Rodrigo Oliveira Campos | Membro da equipe de gerenciamento | Gerir o projeto e administrar o andamento, indicando os melhores caminhos e soluções.
-|  | Coachs da equipe de desenvolvimento | Auxiliar no desenvolvimento do projeto.
 
 ## 4. Visão geral do produto
 -------------------------------------
