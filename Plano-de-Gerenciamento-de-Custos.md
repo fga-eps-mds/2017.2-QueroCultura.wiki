@@ -3,6 +3,7 @@
 | Data | Versão | Descrição | Autor(es) |
 | :---: | :---: | --- | :---: |
 | 21/09/17 | 1.0 | Criação do documento| Pablo Diego Silva da Silva|
+| 21/09/17 | 1.1 | Adição de controle de atividades| Rodrigo Oliveira|
 
 # 1. Objetivo
 ["Custo é tudo aquilo que incide e afeta diretamente no preço de aquisição e/ou produção de um produto."](https://consulting.blog.br/wp/demonstrativo-do-resultado-do-exercicio/)  
@@ -107,21 +108,8 @@ Fórmula: **IDP= VA/VP**
 | **Dentro do Orçamento** | Ruim | Bom | Bom |
 | **Acima do Orçamento**  | Ruim | Ruim | Faltam Dados |
 
-# 5. Controle de atividades
 
-O acompanhamento das atividades será feito periodicamente, garantindo que as atividades previstas estejam sendo executadas. Para o um bom andamento deste acompanhamento, foram definidos 3 índices:
-
-|Porcentagem de conclusão|Descrição|
-|:---------:|:-------:|
-|0%|Atividade ainda não iniciada|
-|50%|Atividade já iniciada porém incompleta|
-|100%|Atividade concluída e revisada|
-
-Para casos de antecipação, deve-se verificar no cronograma qual a próxima atividade direcionada à responsabilidade do membro, caso ela esteja em dependência com outra atividade não concluida o membro deve procurar estudar, revisar, auxiliar nas demais atividades.
-
-Para os casos de atraso na entrega, a tarefa em questão deverá ser replanejada no cronograma de forma que cause o menor impacto possível no prazo final de entrega, ou em algum caminho crítico. Nos casos em que o atraso é justamente em um destes caminhos, deve-se alocar maior quantidade de recursos para a execução da tarefa de forma a não comprometer o prazo final estabelecido.
-
-# 6. Referências
+# 5. Referências
 
 * PMI. *Um guia do conhecimento em gerenciamento de projetos.* Guia PMBOK® 5a. ed. - EUA: Project Management Institute, 2013
 * **Escola-X**. Plano de Gerenciamento de Custos. Disponível em <[https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Custos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Custos)>
