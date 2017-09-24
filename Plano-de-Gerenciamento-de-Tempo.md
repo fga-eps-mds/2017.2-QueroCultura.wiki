@@ -21,11 +21,12 @@ Os recursos para cada atividade incluindo pessoas e duração serão definidos n
 
 ## 3. Controle de atividades
 O acompanhamento das atividades será feito periodicamente, garantindo que as atividades previstas estejam sendo executadas. Para o um bom andamento deste acompanhamento, foram definidos 3 índices:
-|Porcentagem de conclusão|Descrição|
-|:---------:|:-------:|
-|0%|Atividade ainda não iniciada|
-|50%|Atividade já iniciada porém incompleta|
-|100%|Atividade concluída e revisada|
+
+| Porcentagem de conclusão | Descrição |
+| :---: | :---: |
+| 0% | Atividade ainda não iniciada |
+| 50% | Atividade já iniciada porém incompleta |
+| 100% | Atividade concluída e revisada |
 
 Para casos de antecipação, deve-se verificar no cronograma qual a próxima atividade direcionada à responsabilidade do membro, caso ela esteja em dependência com outra atividade não concluída o membro deve procurar estudar, revisar, auxiliar nas demais atividades.
 
