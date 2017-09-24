@@ -247,7 +247,7 @@ Data|Versão|Descrição|Autor(es)
 
 ### CT012_02: Verificar se os dados foram apresentados é diferente de nulos.
 
-**Descrição:** Este caso de teste irá verificar se todos os dados são diferentes de null.
+**Descrição:** Este caso de teste irá verificar se todos os dados são diferentes de nulo.
 
 **Pré condições:** Não existem pré condições.
 
