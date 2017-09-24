@@ -38,10 +38,9 @@ Nesta seção iremos apresentar as métricas que serão aplicadas ao projeto
 |||
 |:---:|:---:|
 |Objetivo da | Melhorar a manutenibilidade|
-|Formula|Loc = Sloc - comentários - String Multilinha|
 |Escala de medição|Escala Absoluta|
-|Coleta|<p>Responsável:<br/>Periodicidade:<br/>Procedimentos</p>|
-|Analise|Responsavel: |       
+|Coleta|<p>**Responsável:** Josué Nascimento<br/>**Periodicidade:** Semanal<br/>**Procedimentos:** Clonar o repositório do Github</p>|
+|Analise|**Responsavel:** Josué Nascimento |       
 
  
 
@@ -49,49 +48,44 @@ Nesta seção iremos apresentar as métricas que serão aplicadas ao projeto
 |||
 |:---:|:---:|
 |Objetivo da | Melhorar a documentação do codigo|
-|Formula||
 |Escala de medição|Escala Absoluta|
-|Coleta|<p>Responsável:<br/>Periodicidade:<br/>Procedimentos</p>|
-|Analise|Responsavel:<br/>Procedimentos|
+|Coleta|<p>**Responsável**: Jeferson Alves <br/>**Periodicidade**:Semanal<br/>**Procedimentos:** Clonar o repositorio do github</p>|
+|Analise|**Responsavel:** Jeferson Alves<br/>|
 
 ### 2.3.3.Cloc
 |||
 |:---:|:---:|
 |Objetivo da |Melhorar a documentação do código|
-|Formula||
 |Escala de medição|Escala Absoluta|
-|Coleta|<p>Responsável:<br/>Periodicidade:<br/>Procedimentos</p>|
-|Analise|Responsavel:<br/>Procedimentos: |
+|Coleta|<p>**Responsável**: Pablo Diego <br/>**Periodicidade:** Semanal<br/>**Procedimentos:** Clonar o repositório do Github</p>|
+|Analise|Responsável: Pablo Diego<br/>Procedimentos: |
 
 
-### 2.3.3.Cobertura de teste
+### 2.3.4.Cobertura de teste
 |||
 |:---:|:---:|
 |Objetivo da |Garantir qualidade do produto|
-|Formula||
 |Escala de medição|Escala Absoluta|
-|Coleta|<p>Responsável:<br/>Periodicidade:<br/>Procedimentos</p>|
-|Analise|Responsavel:<br/>Procedimentos: |
+|Coleta|<p>**Responsável:** Hugo Neves<br/>**Periodicidade:** Semanal<br/>P**rocedimentos:** Clonar o repositório do github</p>|
+|Analise|**Responsavel:** Hugo Neves<br/>Procedimentos: |
 
 
-### 2.3.3.Conexões Aferentes media por classe(Acc)
+### 2.3.5.Conexões Aferentes media por classe(Acc)
 
 |||
 |:---:|:---:|
 |Objetivo da |Garantir que não existem dependências demais entre as classes|
-|Formula||
 |Escala de medição|Escala Absoluta|
-|Coleta|<p>Responsável:<br/>Periodicidade:<br/>Procedimentos</p>|
-|Analise|Responsavel:<br/>Procedimentos: |
+|Coleta|<p>**Responsável:** Rodrigo Oliveira<br/>**Periodicidade:** Semanal<br/>**Procedimentos:** Clonar o repositório do Github</p>|
+|Analise|**Responsável:** Rodrigo Oliveira<br/>Procedimentos: |
 
-### 2.3.3.Fator acoplamento (COF)
+### 2.3.6.Fator acoplamento (COF)
 |||
 |:---:|:---:|
 |Objetivo da |Garantir que não existem dependências demais entre as classes|
-|Formula||
 |Escala de medição|Escala Absoluta|
-|Coleta|<p>Responsável:<br/>Periodicidade:<br/>Procedimentos</p>|
-|Analise|Responsavel:<br/>Procedimentos: |
+|Coleta|<p>**Responsável:** Pablo Diego <br/>**Periodicidade:** Semanal <br/>**Procedimentos:** Clonar o repositório do Github</p>|
+|Analise|**Responsável:** Pablo Diego<br/>**Procedimentos:** |
 
 
 # 3.Plano de Analise
@@ -104,10 +98,10 @@ a sua utilização e garantir a permanência do foco sobre os objetivos
 |||
 |:---:|:---:|
 |INDICADOR|Complexidade ciclomática|
-|RESPONSÁVEL PELA COLETA||
-|DEFINIÇÃO||
+|RESPONSÁVEL PELA COLETA|Jeferson Alves|
+|DEFINIÇÃO|Ferramenta Landscape.io|
 |FORMULA||
-|ANÁLISE||
+|ANÁLISE|<p align="justify">**Bom:** Abaixo de 25.<br/>**Medidas:** Manter as práticas de desenvolvimento a fim de evitar que a complexidade dos métodos cresça.<br/>**Ruim:** Maior ou igual a 25.<br/>**Medidas:** Direcionar atenção da equipe para a complexidade do código e criar pendências e tarefas de refatoração.<br/></p>|
 |FREQUÊNCIA|Acada interação|
 |ORIGEM|Repositório do Github|
 
@@ -115,10 +109,10 @@ a sua utilização e garantir a permanência do foco sobre os objetivos
 |||
 |:---:|:---:|
 |INDICADOR|Loc por método|
-|RESPONSÁVEL PELA COLETA||
-|DEFINIÇÃO||
+|RESPONSÁVEL PELA COLETA|Josué Nascimento|
+|DEFINIÇÃO|Ferramenta Landscape.io|
 |FORMULA||
-|ANÁLISE||
+|ANÁLISE|<p align="justify">**Ótimo:** Número de linhas do método entre 1 e 20 linhas.<br/>**Medidas:** Manter as práticas de desenvolvimento a fim de controlar o tamanho dos métodos.<br/>**Bom:** Número de linhas entre 20 e 30 linhas.<br/>**Medidas:** Manter as práticas de desenvolvimento e atentar os membros da equipe quanto ao tamanho dos métodos a fim de melhorar ainda mais.<br/>**Ruim:** Número de linhas entre 30 e 45 linhas.<br/>**Medidas:** Alertar os membros da equipe quanto a este fator e direcionar esforços em atividades de refatoração.<br/>**Crítico:** Número de linhas superior à 45 linhas.<br/>**Medidas:** Definir esse problemas como um fator crítico e priorizar tarefas de refatoração a fim de diminuir o tamanho dos métodos.</p>|
 |FREQUÊNCIA|Acada interação|
 |ORIGEM|Repositório do Github|
 
@@ -126,10 +120,10 @@ a sua utilização e garantir a permanência do foco sobre os objetivos
 |||
 |:---:|:---:|
 |INDICADOR|Cloc|
-|RESPONSÁVEL PELA COLETA||
-|DEFINIÇÃO||
+|RESPONSÁVEL PELA COLETA|Pablo Diego|
+|DEFINIÇÃO|Ferramenta Landscape.io|
 |FORMULA||
-|ANÁLISE||
+|ANÁLISE|<p align="justify">**Ótimo:** 1 comentário entre 10 e 25 linhas de código.<br/>**Medidas:** Manter as boas práticas do time até o presente momento.<br/>**Regular:** 1 comentário entre 26 e 49 linhas de código.<br/>**Medidas:** Incentivar o time a realização de mais comentários no código a fim de manter essa boa prática.<br/>**Ruim:** 1 comentário a cada 50 ou mais linhas de código <br/> Medidas: Focar o time na construção de código mais explicativos.</p>|
 |FREQUÊNCIA|Acada interação|
 |ORIGEM|Repositório do Github|
 
