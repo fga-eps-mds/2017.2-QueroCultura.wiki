@@ -64,6 +64,36 @@ Nesta seção iremos apresentar as métricas que serão aplicadas ao projeto
 |Analise|Responsavel:<br/>Procedimentos: |
 
 
+### 2.3.3.Cobertura de teste
+|||
+|:---:|:---:|
+|Objetivo da |Garantir qualidade do produto|
+|Formula||
+|Escala de medição|Escala Absoluta|
+|Coleta|<p>Responsável:<br/>Periodicidade:<br/>Procedimentos</p>|
+|Analise|Responsavel:<br/>Procedimentos: |
+
+
+### 2.3.3.Conexões Aferentes media por classe(Acc)
+
+|||
+|:---:|:---:|
+|Objetivo da |Garantir que não existem dependências demais entre as classes|
+|Formula||
+|Escala de medição|Escala Absoluta|
+|Coleta|<p>Responsável:<br/>Periodicidade:<br/>Procedimentos</p>|
+|Analise|Responsavel:<br/>Procedimentos: |
+
+### 2.3.3.Fator acoplamento (COF)
+|||
+|:---:|:---:|
+|Objetivo da |Garantir que não existem dependências demais entre as classes|
+|Formula||
+|Escala de medição|Escala Absoluta|
+|Coleta|<p>Responsável:<br/>Periodicidade:<br/>Procedimentos</p>|
+|Analise|Responsavel:<br/>Procedimentos: |
+
+
 # 3.Plano de Analise
 
 O plano de Analise é um documento que simula a interpretação dos dados, para a definição das métricas,
