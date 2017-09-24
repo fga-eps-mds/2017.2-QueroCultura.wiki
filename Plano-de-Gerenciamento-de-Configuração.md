@@ -25,6 +25,8 @@ No curso do deste projeto serão usadas ferramentas para apoiar no desenvolvimen
 |Github| [[images/gcs-images/github-logo.png| height = 80px]] |Responsável pela hospedagem do código fonte, documentações e outros itens do projeto|
 |Docker|[[images/gcs-images/docker-logo.png| height = 80px]]|Utilizado para automatizar a configuração do ambiente de desenvolvimento, garantir que os desenvolvedores trabalhem em ambientes padronizados e eliminar problemas de compatibilidade|
 |Travis CI|[[images/gcs-images/travis-logo.png| height = 80px]]|Ferramenta para auxiliar na integração contínua no repositório do GitHub|
+|Landscape|[[images/gcs-images/landscape-logo.png| height = 80px]]|Utilizada para análise estática, coleta de métricas e controle da qualidade do código|
+|Code Climate|[[images/gcs-images/code-climate-logo.png| height = 80px]]|Ferramenta para verificação da qualidade do código e testes|
 
 ## 4 - Repositório de código
 ### 4.1 - Política de Commits
