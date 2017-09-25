@@ -40,7 +40,7 @@ A aplicação deve ser intuitiva, ou seja de fácil entendimento para o usuário
 
 ### 2.2 Erros do sistema
 
-O sistema apresentará uma mensagem informativa para o usuário acusando caso ocorra um erro e as ações a serem tomadas. !!!!!!!!!!!!!
+Além de prevenir erros, o sistema deve alertar sobre possíveis ocorrências dos mesmos. E, caso ocorram, o sistema também é responsável por mostrar a sua descrição e sua possível solução.
 
 ## 3. Portabilidade
 -----------------------
