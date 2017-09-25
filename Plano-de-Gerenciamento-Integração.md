@@ -2,6 +2,7 @@
 |:----:|:------:|:---------:|:-----:|
 | 25/09/2017 | 1.0 | Primeira versão completa | Hugo Neves de Carvalho |
 | 25/09/2017 | 1.1 | Alteração do sumário e pequenos ajustes | Hugo Neves de Carvalho |
+| 25/09/2017 | 1.2 | Atualizando o links | Hugo Neves de Carvalho |
 
 ## Sumário
 
@@ -53,12 +54,12 @@ Neste projeto, o controle ocorre através de reuniões entre a parte interessada
 
 
 ## 7. Encerrar o projeto ou fase
-Encerrar o projeto envolve finalizar de todas as atividades planejadas para o projeto. Nessa tarefa ocorre a finalização formal do projeto, a liberação dos recursos para outros empreendimentos e a coleta das lições aprendidas pela equipe de trabalho através do [postmorten](). Este projeto possui duas datas importantes a Release 1, no dia 29/09/2017, e a Release 2, no dia 13/12/2017 a qual é a data de finalização do projeto.
+Encerrar o projeto envolve finalizar de todas as atividades planejadas para o projeto. Nessa tarefa ocorre a finalização formal do projeto, a liberação dos recursos para outros empreendimentos e a coleta das lições aprendidas pela equipe de trabalho através do [post morten](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Post-mortem). Este projeto possui duas datas importantes a Release 1, no dia 29/09/2017, e a Release 2, no dia 13/12/2017 a qual é a data de finalização do projeto.
 
 ## 8. Referências
 * *https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Integra%C3%A7%C3%A3o - 25/09/2017*
 
-* *https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/wiki/Plano-de-Integracao- 25/09/2017*
+* *https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/wiki/Plano-de-Integracao - 25/09/2017*
 
 * *Um Guia do Conhecimento em Gerenciamento de Projetos (Guia PMBOK ® ). — Quinta edição*
 
