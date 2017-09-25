@@ -1,25 +1,25 @@
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
-| 25/09/2017 | 1.0 | Primeira versão completa| Hugo Neves de Carvalho |
-
+| 25/09/2017 | 1.0 | Primeira versão completa | Hugo Neves de Carvalho |
+| 25/09/2017 | 1.1 | Alteração do sumário e pequenos ajustes | Hugo Neves de Carvalho |
 
 ## Sumário
 
-[1. Introdução]()
+[1. Introdução](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-Integra%C3%A7%C3%A3o#1-introdu%C3%A7%C3%A3o)
 
-[2. Termo de Abertura]()
+[2. Termo de Abertura](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-Integra%C3%A7%C3%A3o#2-termo-de-abertura-do-projeto)
 
-[3. Plano de Gerenciamento do Projeto]()
+[3. Plano de Gerenciamento do Projeto](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-Integra%C3%A7%C3%A3o#3-plano-de-gerenciamento-do-projeto)
 
-[4. Orientar e Gerenciar o trabalho do projeto]()
+[4. Orientar e Gerenciar o trabalho do projeto](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-Integra%C3%A7%C3%A3o#4-orientar-e-gerenciar-o-trabalho-do-projeto)
 
-[5. Monitorar e controlar o trabalho do projeto]()
+[5. Monitorar e controlar o trabalho do projeto](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-Integra%C3%A7%C3%A3o#5-monitorar-e-controlar-o-trabalho-do-projeto)
 
-[6. Realizar o controle integrado de mudanças]()
+[6. Realizar o controle integrado de mudanças](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-Integra%C3%A7%C3%A3o#6-realizar-o-controle-integrado-de-mudan%C3%A7as)
 
-[7. Encerrar o projeto ou fase]()
+[7. Encerrar o projeto ou fase](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-Integra%C3%A7%C3%A3o#7-encerrar-o-projeto-ou-fase)
 
-[8. Referências]()
+[8. Referências](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-Integra%C3%A7%C3%A3o#7-refer%C3%AAncias)
 
 ## 1. Introdução
 
@@ -53,7 +53,7 @@ Neste projeto, o controle ocorre através de reuniões entre a parte interessada
 
 
 ## 7. Encerrar o projeto ou fase
-Encerrar o projeto envolve finalizar de todas as atividades planejadas para o projeto. Nessa tarefa ocorre a finalização formal do projeto, a liberação dos recursos para outros empreendimentos e a coleta das lições aprendidas pela equipe de trabalho através do [postmorten](). Este projeto possui duas datas importantes a Release 1, no dia "", e a Release 2, no dia "" a qual é a data de finalização do projeto.
+Encerrar o projeto envolve finalizar de todas as atividades planejadas para o projeto. Nessa tarefa ocorre a finalização formal do projeto, a liberação dos recursos para outros empreendimentos e a coleta das lições aprendidas pela equipe de trabalho através do [postmorten](). Este projeto possui duas datas importantes a Release 1, no dia 29/09/2017, e a Release 2, no dia 13/12/2017 a qual é a data de finalização do projeto.
 
 ## 7. Referências
 * *https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Integra%C3%A7%C3%A3o - 25/09/2017*
