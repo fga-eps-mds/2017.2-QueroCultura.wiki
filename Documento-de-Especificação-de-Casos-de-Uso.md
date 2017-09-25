@@ -17,7 +17,8 @@ Data|Versão|Descrição |Autor(es)
 11/09/2017 | 2.2 | Atualização UC14 | Matheus rodrigues do Nascimento
 11/09/2017 | 2.3 | Adição das Referências Bibliográficas e atualização do sumário | Lucas Pereira de Andrade Macêdo
 23/09/2017 | 2.4 | Alterações nos fluxos de exceção | Lucas Siqueira Rodrigues
-24/09/2017 | 2.5 | Alterações no UC02 | Lucas Siqueira Rodrigues
+24/09/2017 | 2.5 | Alterações no UC02 e UC13 | Lucas Siqueira Rodrigues
+
 
 
 ## Sumário
@@ -33,9 +34,8 @@ Data|Versão|Descrição |Autor(es)
 10. [**UC10: Visualizar indicadores de Agentes Culturais**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#uc10-visualizar-indicadores-de-agentes-culturais)
 11. [**UC11: Visualizar indicadores nacionais**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#uc11-visualizar-indicadores-nacionais)
 12. [**UC12: Visualizar indicadores estaduais**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#uc12-visualizar-indicadores-estaduais)
-13. [**UC13: Visualizar indicadores municipais**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#uc13-visualizar-indicadores-municipais)
-14. [**UC14: Visualizar indicadores mistos**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#uc14-visualizar-indicadores-mistos)
-15. [**Referências Bibliográficas**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#15-refer%C3%AAncias-bibliogr%C3%A1ficas)
+13. [**UC14: Visualizar indicadores mistos**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#uc14-visualizar-indicadores-mistos)
+14. [**Referências Bibliográficas**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#15-refer%C3%AAncias-bibliogr%C3%A1ficas)
 
 
 ## UC01: Visualizar o mapa de atualizações culturais em tempo real
@@ -279,27 +279,7 @@ Data|Versão|Descrição |Autor(es)
 
 **Fluxo de exceção:** Não há fluxo de exceção.
 
-## UC13: Visualizar indicadores municipais
------------------------------------------
-
-**Descrição:** Este caso de uso permite ao cidadão visualizar os indicadores municipais.
-
-**Ator principal:** Cidadão.
-
-**Pré Condições:** O usuário deverá ter clicado na aba "Indicadores Municipais".
-
-**Fluxo principal:** Este caso se inicia quando o usuário clica na opção "Indicadores Municipais", localizado abaixo do nome da aplicação.
-
-> - **1** - O sistema abre uma nova guia ou aba que mostrará as opções de indicadores, para visualização.
-> - **2** - Um indicador é selecionado.
-> - **3** - O indicador selecionado é apresentado na tela.
-> - **4** - O caso de uso é encerrado.
-
-**Fluxo alternativo:** Este caso de uso não possui fluxo alternativo.
-
-**Fluxo de exceção:** Não há fluxo de exceção.
-
-## UC14: Visualizar indicadores mistos
+## UC13: Visualizar indicadores mistos
 ---
 **Descrição:** Este caso permite que o usuário visualize indicadores relacionados ás combinações de categorias.
 
