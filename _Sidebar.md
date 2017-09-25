@@ -6,6 +6,7 @@
 * [Contatos](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/wiki/Contatos)
 * [Políticas de Repositório](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Pol%C3%ADticas-de-Reposit%C3%B3rio)
 * [Atas de Reunião](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Atas-de-Reuni%C3%A3o)
+* [Post morten](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Post-mortem)
 
 ## **Gerência de Projeto**
 
