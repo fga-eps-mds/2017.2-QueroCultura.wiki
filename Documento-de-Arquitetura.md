@@ -20,6 +20,7 @@ Data|Versão|Descrição|Autor(es)
 12/09/2017 | 2.5 | Correção no diagrama de casos de uso | Lucas Siqueira Rodrigues
 23/09/2017 | 2.6 | Correção no diagrama de camadas | Caio Oliveira de Moraes
 24/09/2017 | 2.7 | Atualizações gerais no documento com base nas decisões arquiteturais tomadas após um maior entendimento dos requisitos e da plataforma Mapas Culturais | Lucas Pereira de Andrade Macêdo
+25/09/2017 | 2.8 | Correção no diagrama de camadas | Caio Oliveira de Moraes
 
 ## Sumário
 1. [**Introdução**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Arquitetura#1-introdu%C3%A7%C3%A3o)
@@ -61,7 +62,7 @@ Descrição da camada "API connection":
 
 - **"API connection"** - Cuidará da comunicação com a API Mapas Culturais, gerando encapsulamento das transações e disponibilizando as outras partes do sistema os dados provenientes da API Mapas Culturais que necessitam para realizar suas funções dentro do contexto de processamento de dados, geração de indicadores e afins. Tem iteração direta com a camada View e indireta com as demais através da camada View.        
 
-[[images/diagrama_de_camadas_4.png]]
+[[images/diagrama_de_camadas_final.png]]
 
 **Figura 1** - Diagrama de Camadas.
 
