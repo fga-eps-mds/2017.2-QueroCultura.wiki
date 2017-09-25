@@ -19,6 +19,7 @@ Data|Versão|Descrição|Autor(es)
 11/09/2017 | 2.4 | Adição do diagrama de casos de uso | Lucas Siqueira Rodrigues
 12/09/2017 | 2.5 | Correção no diagrama de casos de uso | Lucas Siqueira Rodrigues
 23/09/2017 | 2.6 | Correção no diagrama de camadas | Caio Oliveira de Moraes
+24/09/2017 | 2.7 | Atualizações gerais no documento com base nas decisões arquiteturais tomadas após um maior entendimento dos requisitos e da plataforma Mapas Culturais | Lucas Pereira de Andrade Macêdo
 
 ## Sumário
 1. [**Introdução**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Arquitetura#1-introdu%C3%A7%C3%A3o)
@@ -47,18 +48,18 @@ O documento é disposto de acordo com três visões de arquitetura, sendo elas: 
 ## 2. Representação arquitetural
 ------------------------------------------
 
-O padrão arquitetural da aplicação será o MVT(Model - View - Template) tendo em vista que ela será implementada através do framework Django que é escrito e faz uso da linguagem de programação Python, contando também com uma espécie de "DAO" responsável pela comunicação com a API Mapas Culturais que fornecerá dados para alimentação da aplicação QueroCultura.
+O padrão arquitetural da aplicação será o MVT(Model - View - Template) tendo em vista que ela será implementada através do framework Django que é escrito e faz uso da linguagem de programação Python, contando também com um "API connection" responsável pela comunicação com a API Mapas Culturais que fornecerá dados para alimentação da aplicação QueroCultura . O banco de dados usado será o MongoDB que é NoSql e orientado a documentos, tais particularidas do MongoDB nos daram a flexibilidade que nessesitamos para persistir os indicadores de forma indexada não tendo nessesariamente um modelo comum a todos.
 
 Descrição das camadas de dados do MVT:
 
-- **Model** - Está camada é responsável por gerir e modelar dados tendo como principais funções controlar o estado dos dados, responder a instruções para mudança de estado dos dados e cuidar das regras de negócio da aplicação.
-- **View** - É a camada encarregada de interpretar entradas vindas de outros sistemas ou da interface do próprio sistema(Template), distribuindo comandos que geram atualização, busca de dados ou requisições em outras partes do próprio sistema ou de outro sistema que esteja sendo consumido fazendo uso das classes definidas na camada de modelo(Model), tais comandos podem ser utilizados pela camada de visualização(Template) para realizar interação do usuário com sistema atendendo suas demandas de busca, visualização de dados, entre outras demandas.
+- **Model** - Está camada é responsável por gerir, modelar e persistir os dados tendo como principais funções controlar o estado dos dados, responder a instruções para mudança de estado dos dados, cuidar das regras de negócio da aplicação e controlar as transações com o banco de dados da aplicação.
+- **View** - É a camada encarregada de interpretar entradas vindas de outros sistemas ou da interface do próprio sistema(Template), distribuindo comandos que geram atualização, busca de dados ou requisições em outras partes do próprio sistema ou de outro sistema que esteja sendo consumido fazendo uso das classes definidas na camada de modelo(Model), tais comandos podem ser utilizados pela camada de visualização(Template) para realizar interação do usuário com sistema atendendo suas demandas de busca, visualização de dados, e afins.
 - **Template** - Camada incumbida de ser a interface do sistema sendo responsável por toda a comunicação entre usuário e aplicação, contém por trás de suas telas um uso intenso das camadas View e Model(De forma indireta) que podemos considerar como o "coração" e o "corpo" do sistema respectivamente. É composta de HTML, CSS e javascript, havendo possibilidade do uso de outras tecnologias menos conhecidas. Na maioria dos casos todas as tecnologias usadas nesta camada do sistema são voltadas a iteração com o usuário procurando gerar uma interface agradável, bonita e fácil de usar, um fluxo de dados leve visando um tempo de resposta curto, entre outros requisitos que uma camada de apresentação deve ter para ser considerada excelente.
 
 
-Descrição da camada "DAO":
+Descrição da camada "API connection":
 
-- **"DAO"** - Desempenhará um papel semelhante ao de um pacote DAO tendo a responsabilidade de cuidar da comunicação com uma API, gerando encapsulamento das transações e disponibilizando as outras partes do sistema os dados provenientes de uma API que necessitam para realizar suas funções dentro do contexto de processamento de dados, geração de indicadores e atualizações em tempo real. Tem iteração direta com a camada View e indireta com as demais através da camada View.        
+- **"API connection"** - Cuidará da comunicação com a API Mapas Culturais, gerando encapsulamento das transações e disponibilizando as outras partes do sistema os dados provenientes da API Mapas Culturais que necessitam para realizar suas funções dentro do contexto de processamento de dados, geração de indicadores e afins. Tem iteração direta com a camada View e indireta com as demais através da camada View.        
 
 [[images/diagrama_de_camadas_4.png]]
 
@@ -120,38 +121,38 @@ O padrão MVT vai nos proporcionar uma organização, manutenibilidade e reutili
 --------------------------------------------------
 ### 5.1. Visão lógica
 
-Pode-se repartir a visão lógica em quatro fardos sendo eles: Model, View, Template e uma especie de DAO para controlar as transações com a API MapasCulturais.
+Pode-se repartir a visão lógica em quatro fardos sendo eles: Model, View, Template e "API connection" que controlar as transações com a API MapasCulturais.
 
-- **Model** - Será a representação das entidades que fazem parte do sistema como por exemplo classes que irão representar os indicadores, a classe que vai simbolizar o mapa de atualizações em tempo real, entre outras necessidades de  representação dentro do projeto.
+- **Model** - Será a representação das entidades que fazem parte do sistema ou seja classes de indicadores, gerenciando toda parte da comunicação com o banco de dados da aplicação dês de a persistencia até busca de dados.
 
-- **"DAO"** - Contará com as com as classes que farão a comunicação da aplicação com a API MapasCulturais encapsulando as operações e oferecendo ao resto da aplicação acesso aos dados que requisitarem.
+- **"API connection"** - Contará com as com as classes que farão a comunicação da aplicação com a API MapasCulturais encapsulando as operações e oferecendo ao resto da aplicação acesso aos dados que requisitarem.
 
 - **Template** - Responsável pela iteração com o usuário, conterá as telas de apresentação dos indicadores, tela de apresentação do mapa de atualizações em tempo real e as demais páginas do sistema. 
 
-- **View** - Vai ser incumbida de gerenciar e fazer a comunicação entre as demais parte do sistema, alimentando as classes da Model através dos dados recebidos da "DAO" para que se possa por meio dos Templates apresentar as informações que o usuário deseja.  
+- **View** - Vai ser incumbida de gerenciar e fazer a comunicação entre as camadas do sistema, realizar calculos gerando indicadores , alimentar o banco de dados da aplicação através da camada Model, receber dados brutos da "API connection", apresentar informações através da camada Template, entre outras atividades do sistema.  
 
-Destacando que como estamos utilizando o framework Django para desenvolver o projeto podemos ter aplicações desenvolvidas para a maioria dos indicadores e o mapa, o que nos levaria a ter uma estrutura de fardos como a descrita a cima para cada aplicação. 
+Destacando que como estamos utilizando o framework Django para desenvolver o projeto podemos ter aplicações desenvolvidas para os casos de uso do sistema que envolvem indicadores, o que nos levaria a ter uma estrutura de fardos como a descrita a cima para cada aplicação. 
 
 ### 5.2. Visão de implementação
 
-Para realizar a implementação do projeto desenvolveremos aplicativos Django para os casos de uso do sistema que necessitam de backend, teremos uma estrutura MVT juntamente com uma "DAO" dentro de cada aplicativo. Haverá também um aplicativo "abstrato" que conterá o que há de comum em todos os apps evitando repetição de código.
+Para realizar a implementação do projeto desenvolveremos aplicativos Django para os casos de uso do sistema que envolvem indicadores, teremos uma estrutura MVT juntamente com uma "API connection" dentro de cada aplicativo.  
 
 Descrição da distribuição das camadas do MVT e da nossa "DAO" nos aplicativos Django:
 
-- **Arquivo models.py** - Implementando a camada Model temos o arquivo models.py, que é o lugar onde definimos as entidades, regras de negócio e validações do app.
+- **Arquivo models.py** - Implementando a camada Model temos o arquivo models.py, que é o lugar onde gerenciamos e executamos transações com o banco de dados além de definimos as entidades, regras de negócio e validações do app.
 
-- **Arquivo dao.py** - Implementando nossa "DAO" teremos o arquivo dao.py, que é onde cuidamos de toda a comunicação entre o app e a API que alimenta o sistema, a comunicação é feita através de requisições, o resultado das solicitações é capturado por componentes da "DAO" e repassado a camada solicitante. 
+- **Arquivo api_connection.py** - Implementando nossa camada "API connection" teremos o arquivo api_connection.py, que é onde cuidamos de toda a comunicação entre o app e a API que alimenta o sistema, a comunicação é feita através de requisições, o resultado das solicitações é capturado por componentes da "API connection" e repassado a camada solicitante. 
 
 - **Pasta templates** - Guardará nossos arquivos .html, os arquivos podem ser divididos em partes que desempenham funções especificas e juntados com a ferramenta **template extending** disponibilizada pelo Django, os demais arquivos usados como os .css ficam em uma pasta separada chamada **static** que é destinada somente a arquivos estáticos. Toda nossa interface de usuário é implementada nessa pasta.
 
-- **Arquivo views.py** - Implementado a camada View temos o arquivo views.py, que é onde implementaremos a interação entre as camadas Template, "DAO" e Model.
+- **Arquivo views.py** - Implementado a camada View temos o arquivo views.py, que é onde implementaremos a interação entre as camadas Template, "API connection" e Model, além do cálculo de indicadores e alimentação do banco de dados através da camada Model.
 
-As camadas do nosso aplicativo "abstrato" serão importadas pelas camadas dos apps que se encaixam na generalização criada, os recurso de herança e sobrescrita cuidaram da especialização dos apps que fizerem uso do app "abstrato".  
+Pode ocorrer reutilização de código entre os apps do sistema, no entanto existem poucas semelhanças entre o código de requisição e geração da maioria dos indicadores, além do que, nossa intenção é manter o funcionamento dos apps o mais independente possível, para que a implementação de um não seja pré-requisito ao funcionamento de outro nos permitindo futuras ampliações do sistema sem grandes alterações nas funcionalidades já implementadas, tendo em vista que a plataforma Mapas Culturais trabalha instancias que crescem em número a cada dia e é dificíl prever quais indicadores podem vir a ser gerados futuramente.
+
+O mapa de atualizações será uma excessão a arquitetura do nosso sistema pois ele tem como requisito representar com pontos que piscam novos registros ou atualizaçoes de registros que ocorram na plataforma Mapas Culturais do Ministério da Cultura. Tendo em vista tal requisito, exclusivamente para o mapa teremos um "backend" em javascrip e ajax, que fará requisições verificando atualizaçoes nos registros da plataforma Mapas Culturais em pequenos intervalos de tempo passando dados diretamente para camada Template, o que nos leva a decisão de descartar a persistencia de dados em banco e as camadas View, Model e "API connection" para este caso.
 
 ## 6. Referências bibliográficas 
 --------------------------------------------------
 > Documentação oficial do Django disponível em : https://docs.djangoproject.com/pt-br/1.11/ Acesso em : Dia 03 de setembro de 2017
 
 > Página "Padrões Arquiteturais MVC x Arquitetura Django da wiki de fga-gpp-mds disponível em: https://github.com/fga-gpp-mds/00-Disciplina/wiki/Padr%C3%B5es-Arquiteturais Acesso em: Dia 05 de setembro de 2017
-
-
