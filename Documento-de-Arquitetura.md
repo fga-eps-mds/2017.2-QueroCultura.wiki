@@ -48,7 +48,7 @@ O documento é disposto de acordo com três visões de arquitetura, sendo elas: 
 ## 2. Representação arquitetural
 ------------------------------------------
 
-O padrão arquitetural da aplicação será o MVT(Model - View - Template) tendo em vista que ela será implementada através do framework Django que é escrito e faz uso da linguagem de programação Python, contando também com um "API connection" responsável pela comunicação com a API Mapas Culturais que fornecerá dados para alimentação da aplicação QueroCultura . O banco de dados usado será o MongoDB que é NoSql e orientado a documentos, tais particularidas do MongoDB nos daram a flexibilidade que nessesitamos para persistir os indicadores de forma indexada não tendo nessesariamente um modelo comum a todos.
+O padrão arquitetural da aplicação será o MVT(Model - View - Template) tendo em vista que ela será implementada através do framework Django que é escrito e faz uso da linguagem de programação Python, contando também com um "API connection" responsável pela comunicação com a API Mapas Culturais que fornecerá dados para alimentação da aplicação QueroCultura . O banco de dados usado será o MongoDB que é NoSql e orientado a documentos, tais particularidades do MongoDB nos darão a flexibilidade que necessitamos para persistir os indicadores de forma indexada não tendo necessariamente um modelo comum a todos.
 
 Descrição das camadas de dados do MVT:
 
