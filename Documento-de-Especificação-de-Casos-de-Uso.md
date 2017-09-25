@@ -17,11 +17,12 @@ Data|Versão|Descrição |Autor(es)
 11/09/2017 | 2.2 | Atualização UC14 | Matheus rodrigues do Nascimento
 11/09/2017 | 2.3 | Adição das Referências Bibliográficas e atualização do sumário | Lucas Pereira de Andrade Macêdo
 23/09/2017 | 2.4 | Alterações nos fluxos de exceção | Lucas Siqueira Rodrigues
+24/09/2017 | 2.5 | Alterações no UC02 | Lucas Siqueira Rodrigues
 
 
 ## Sumário
 1. [**UC01: Visualizar o mapa de atualizações culturais em tempo real**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#uc01-visualizar-o-mapa-de-atualiza%C3%A7%C3%B5es-culturais-em-tempo-real)
-2. [**UC02: Atualizar dados brutos do sistema**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#uc02-atualizar-dados-brutos-do-sistema)
+2. [**UC02: Requisitar dados brutos para o sistema**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#uc02-atualizar-dados-brutos-do-sistema)
 3. [**UC03: Atualizar dados refinados**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#uc03-atualizar-dados-refinados)
 4. [**UC04: Compartilhar indicadores em redes sociais**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#uc04-compartilhar-indicadores-em-redes-sociais)
 5. [**UC05: Visualizar indicadores de Projetos culturais**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#uc05-visualizar-indicadores-de-projetos-culturais)
@@ -53,23 +54,25 @@ Data|Versão|Descrição |Autor(es)
 
 **Fluxo de exceção:** Não há fluxo de exceção.
 
-## UC02: Atualizar dados brutos do sistema
+## UC02: Requisitar dados brutos para o sistema
 -----------------------------------------
 
-**Descrição:** Neste caso de uso, o sistema irá atualizar a base de dados QueroCultura com base nas APIs do Mapas Culturais. 
+**Descrição:** Neste caso de uso, o sistema irá requisitar dados da API QueroCultura.
 
 **Ator Principal:** Sistema.
 
 **Pré Condições:** Conexão com API da plataforma mapas culturais.
 
-**Fluxo Principal:** Este caso de uso é iniciado quando um novo dado das APIs base se torna disponível.
+**Fluxo Principal:** Este caso de uso é iniciado durante as atualizações dos dados refinados do sistema.
 
-> - **1.** O sistema requere da API do Mapas Culturais os dados que serão atualizados na base de dados QueroCultura.
-> - **2.** - O caso de uso é encerrado.
-
+> - **1.** O sistema se conecta com a API do Mapas Culturais.[FE]
+> - **2.** - O sistema faz a requisição dos dados necessários para geração ou atualização de dados refinados do sistema.
+> - **3.** - Retorna para o sistema os dados de resposta da requisição.
+> - **4.** - O caso de uso é encerrado.
 **Fluxo Alternativo:** Não há.
 
-**Fluxo de Exceção:** Se o sistema não conseguir se conectar a nenhuma API, ocorrerá uma nova tentativa. 
+**Fluxo de Exceção:** Se o sistema não conseguir se conectar a nenhuma API.
+> - **1.** Retornará um erro de conexão. 
 
 **Pós Condição:** Dados Atualizados
 
