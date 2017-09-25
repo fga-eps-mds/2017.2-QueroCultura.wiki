@@ -1,4 +1,4 @@
-## Histórico de Revisão
+__## Histórico de Revisão
 -------------------------
 Data|Versão|Descrição |Autor(es) 
 ---- |----------------------- |--------------------|-----------
@@ -69,6 +69,7 @@ Data|Versão|Descrição |Autor(es)
 > - **2.** - O sistema faz a requisição dos dados necessários para geração ou atualização de dados refinados do sistema.
 > - **3.** - Retorna para o sistema os dados de resposta da requisição.
 > - **4.** - O caso de uso é encerrado.
+
 **Fluxo Alternativo:** Não há.
 
 **Fluxo de Exceção:** Se o sistema não conseguir se conectar a nenhuma API.
