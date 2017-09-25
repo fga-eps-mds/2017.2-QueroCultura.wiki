@@ -8,6 +8,7 @@ Data|Versão|Descrição|Autor(es)
 11/09/2017 | 1.3 | Adição do Desempenho e Referências Bibliográficas | Lucas Pereira de Andrade Macêdo
 18/09/2017 | 1.4 | Adição do protótipo | Cleber José de Castro Júnior
 23/09/2017 | 1.5 | Atualização na confiabilidade | Lucas Siqueira Rodrigues, Igor Guimarães Veludo
+24/09/2017 | 1.6 | Atualizações e correções gerais no documentos | Lucas Pereira de Andrade Macêdo
 
 ## Sumário
 1. [**Introdução**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-Suplementar#1-introdu%C3%A7%C3%A3o)
@@ -35,20 +36,20 @@ A aplicação QueroCultura tem como objetivo converter os dados do Ministério d
 ----------------
 ### 2.1 Facilidade de Uso
 
-A aplicação deve ser intuitiva, ou seja de fácil entendimento para o usuário, não necessitando nenhum tipo de treinamento para usa-la.
+A aplicação deve ser intuitiva, ou seja de fácil entendimento para o usuário, necessitando apenas seguir nosso guia de uso para um melhor entendimento do funcionamento da aplicação.
 
 ### 2.2 Erros do sistema
 
-O sistema apresentará uma mensagem informativa para o usuário acusando que ocorreu um erro e as ações a serem tomadas.
+O sistema apresentará uma mensagem informativa para o usuário acusando caso ocorra um erro e as ações a serem tomadas. !!!!!!!!!!!!!
 
 ## 3. Portabilidade
 -----------------------
-A aplicação para ser utilizada depende da conexão com a internet e de um navegador web, portanto ela interage com o usuário a partir do navegador.
+A aplicação pode ser acessada por qualquer dispositivo que tenha acesso a internet e suporte à navegadores web que consigam fazer uso das tecnologias utilizadas no sistema, sendo assim, funcional na maioria dos celulares, tablets, computadores e afins.
 
 ## 4. Restrições de Design
 ----------------------
 **Responsividade:**
-A aplicação web deverá ser responsiva, ela deve se adaptar ao dispositivo que o usuário estiver utilizando.
+A aplicação web deverá ser responsiva, ela deve se adaptar ao tamanho da tela do dispositivo que o usuário estiver utilizando.
 
 ## 5. Desempenho
 ----------------
@@ -64,7 +65,7 @@ Para a nossa aplicação funcionar da devida forma é necessário uma conexão c
 [Protótipo](https://marvelapp.com/jhd3296/screen/32436400)
 
 ### 7.2 Interfaces de Software
-Navegadores contidos em : computador , notebook, tablet, smartphone, e qualquer outro aparelho eletrônico com acesso a internet.
+Navegadores de internet com suporte as tecnologias que o sistema utiliza.
 
 ## 8. Observações Legais e Direitos Autorais
 --------------------------------------------
@@ -72,7 +73,8 @@ GNU GENERAL PUBLIC LICENSE, Version 3, 29 June 2007
 
 ## 9. Padrões Aplicáveis
 -------------------------
-O padrão arquitetural utilizado na aplicação foi: MVT(Model - View - Template)
+MVT(Model - View - Template)
+
 ## 10. Referências Bibliográficas:
 -------------------------
 > Artefato - Documento de Visão.
