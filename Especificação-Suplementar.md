@@ -8,8 +8,8 @@ Data|Versão|Descrição|Autor(es)
 11/09/2017 | 1.3 | Adição do Desempenho e Referências Bibliográficas | Lucas Pereira de Andrade Macêdo
 18/09/2017 | 1.4 | Adição do protótipo | Cleber José de Castro Júnior
 23/09/2017 | 1.5 | Atualização na confiabilidade | Lucas Siqueira Rodrigues, Igor Guimarães Veludo
-24/09/2017 | 1.6 | Atualizações e correções gerais no documentos | Lucas Pereira de Andrade Macêdo
-24/09/2017 | 1.7 | Atualizações e correções gerais no documentos | Igor Guimarães Veludo
+24/09/2017 | 1.6 | Atualizações e correções gerais nos documentos | Lucas Pereira de Andrade Macêdo
+24/09/2017 | 1.7 | Atualizações e correções gerais nos documentos | Igor Guimarães Veludo
 
 ## Sumário
 1. [**Introdução**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-Suplementar#1-introdu%C3%A7%C3%A3o)
