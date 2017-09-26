@@ -183,7 +183,7 @@ Exemplo errado:
     # Something Something Something Something 
     for x in range(0, 3):
     
-    #Printing the iterator
+    # Printing the iterator
     print(x)
 
 # 3 Organização de estruturas de controle
