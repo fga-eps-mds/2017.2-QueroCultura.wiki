@@ -67,7 +67,36 @@ projeto e também resultar em atrasos no projeto.
 __Ação Adotada:__ A equipe de GPP optou pelo uso de ferramentas que auxiliassem 
 na realização de uma boa comunicação levando em consideração as
 
-## 2.5. RN08
+## 2.5 RN05
+
+__Descrição do risco:__ Caso o durante a execução do projeto o escopo não se estabilize.
+impossibilitando uma baseline bem definida para elaboração do projeto, dificultando o entendimento
+da equipe de desenvolvimento dos requisitos da aplicação. 
+
+__Ação Adotada:__  Buscamos uma abordagem modular na arquitetura da aplicação (https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Arquitetura#5-vis%C3%B5es-arquiteturais) 
+
+__Resultado:__ Um projeto modular com baixo acoplamento e alto coesão.
+
+
+## 2.6 RN06
+
+
+__Descrição do risco:__ A arquitetura do software for mal desenvolvida 
+
+__Ação Adotada:__ Foram realizados treinamentos de arquitetura, orientação a objetos
+e de linguagem ()
+
+__Resultado:__ A arquitetura foi bem implementada 
+
+## 2.7 RN07
+
+__Descrição do risco:__ Houver perda de equipamentos da equipe
+
+__Ação Adotada:__ Nenhuma ação adotada
+
+__Resultado:__ Nenhum
+
+## 2.8. RN08
 
 __Descrição do risco:__ O mau levantamento de estimativas pode levar a definições
 de prazos errôneas e com baixa confiabilidade.
@@ -78,7 +107,20 @@ Essa técnica consiste em cada membro da equipe de gerência fazer sua própria 
 para cada atividade, fazemos uma média com as estimativas dos membros e discutimos se o valor
 final é valido ou não.
 
-## 2.6. RN10
+
+## 2.9 RN09 
+
+__Descrição:__ O produto de software ter uma baixa qualidade 
+
+
+__Ação Adotada:__ A equipe de gerencia tomou as seguintes ações de acordo com esses
+documentos ()
+
+
+__Resultado:__ Produto maroto 
+
+
+## 2.10 RN10
 
 __Descrição do risco:__ Por conta do tema do projeto ser focado em *Data Science*, houve
 certa dificuldade no desenvolvimento das features do software.
@@ -91,7 +133,7 @@ com ambas equipes juntas.
 __Resultados:__ As reuniões foram produtivas e serviu para amadurecer, em parte, a equipe der
 desenvolvimento.
 
-## 2.7. RN11
+## 2.11 RN11
 
 __Descrição do risco:__ Alguns bugs, na API que estamos utilizando, foram encontrados e
 provocaram um pequeno atraso no desenvolvimento.
@@ -101,7 +143,7 @@ os bugs e se possível consertá-los.
 
 __Resultados:__ Os bugs não foram resolvidos, mas a equipe da API nos deu uma solução momentânea.
 
-## 2.8. RN12
+## 2.12 RN12
 
 __Descrição do risco:__ Por conta da abordagem que o cliente utilizou, surgiu um atraso na definição
 de um escopo.
