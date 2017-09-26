@@ -57,7 +57,7 @@ ao contexto das disciplina de GPP/MDS
 * **Estabelecer Área de melhoria:**
 
   Nesta atividade a equipe define a area de melhoria levando
-em consideração os objtivos das equipes de GPP/MDS
+em consideração os objetivos das equipes de GPP/MDS
 
 * **Definir plano de projeto:**
   Nesta atividade a equipe desenvolver o plano de projeto
