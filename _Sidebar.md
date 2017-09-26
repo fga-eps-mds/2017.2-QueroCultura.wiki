@@ -28,7 +28,6 @@
     * [Políticas de Code Review](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Pol%C3%ADticas-de-Code-Review)
 * [Riscos](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/wiki/Plano-de-Gerenciamento-de-Riscos)
     * [Relatório de Riscos](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Relat%C3%B3rio-de-riscos)
-    * [Relato de dificuldades](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Relato-de-dificuldades)
 * [Tempo](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/wiki/Plano-de-Gerenciamento-de-Tempo)
 * [Configuração](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o)
 * [Integração](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/wiki/Plano-de-Gerenciamento-Integra%C3%A7%C3%A3o)
