@@ -10,7 +10,7 @@
 5. [Referências](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Escopo#5-refer%C3%AAncias)
 
 # 1. Introdução
-Este documento apresenta os processos definidos para a **defnição**, **monitoramento** e **controle** do escopo do projeto [QueroCultura](https://github.com/fga-gpp-mds/2017.2-QueroCultura). O escopo compreende as funções e características do sistema a ser desenvolvido ao longo do projeto, sendo assim, um bom gerenciamento de escopo minimiza mal entendidos, fazendo com que o produto que será entregue ser entendido pelas partes interessadas.
+Este documento apresenta os processos definidos para a **defnição**, **monitoramento** e **controle** do escopo do projeto [QueroCultura](https://github.com/fga-gpp-mds/2017.2-QueroCultura). O escopo compreende as funções e características do sistema a ser desenvolvido ao longo do projeto, sendo assim, um bom gerenciamento de escopo minimiza mal entendidos, fazendo com que o produto que será entregue seja entendido pelas partes interessadas.
 
 # 2. Processo de gerenciamento do escopo
 O gerenciamento do escopo ocorrerá da seguinte forma:
