@@ -23,6 +23,7 @@ Data|Versão|Descrição|Autor(es)
 25/09/2017 | 2.8 | Correção no diagrama de camadas | Caio Oliveira de Moraes
 26/09/2017 | 2.9 | Atualização no diagrama de casos de uso | Lucas Siqueira Rodrigues
 26/09/2017 | 3.0 | Atualização da descrição de casos de uso | Matheus Rodrigues do Nascimento
+26/09/2017 | 3.1 | Melhoria do texto do tópico 5.1. | Lucas Pereira de Andrade Macêdo
 
 ## Sumário
 1. [**Introdução**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Arquitetura#1-introdu%C3%A7%C3%A3o)
@@ -128,7 +129,7 @@ Pode-se repartir a visão lógica em quatro fardos sendo eles: Model, View, Temp
 
 - **View** - Vai ser incumbida de gerenciar e fazer a comunicação entre as camadas do sistema, realizar calculos gerando indicadores, alimentar o banco de dados da aplicação através da camada Model, receber dados brutos da "API connection" e apresentar informações através da camada Template.  
 
-Destacando que como estamos utilizando o framework Django temos disponível os "Django Applications", os apps do django não são exatamente aplicações web no sentido que estamos acostumados, no django uma aplicação web está mais proxima de um "Django Project", no entanto é possível ter um projeto com apenas um aplicação django, mas não é algo muito usual. No nosso projeto django QueroCultura criaremos apps django para os casos de uso UC05 até o UC11 além do UC01, cada aplicativo irá possuir umas estrutura como a descrita a cima.
+Destacando que como estamos utilizando o framework Django temos disponível os "Django Applications", os apps do django não são exatamente aplicações web no sentido que estamos acostumados, no django uma aplicação web está mais proxima de um "Django Project", no entanto é possível ter um projeto com apenas um aplicação django, mas não é algo muito usual. No nosso "Django Project" QueroCultura vamos criar "Django Applications" para os casos de uso UC05 até o UC11 além do UC01, cada app vai possuir uma estrutura como a descrita a cima.
 
 ### 5.2. Visão de implementação
 
