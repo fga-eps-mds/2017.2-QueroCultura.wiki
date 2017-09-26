@@ -1,6 +1,7 @@
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
 | 25/09/2017 | 1.0 | Primeira versão do documento | Hugo Neves de Carvalho |
+| 26/09/2017 | 1.1 | Adicionando alguns riscos | Rodrigo Oliveira|
 
 ## 1. Introdução
   Este relatório tem como objetivo explicitar a aplicação do planejamento nos riscos ocorridos durante o projeto. Para maior clareza serão utilizados os IDs estabelecidos no [Plano de Gerenciamento de Riscos](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Riscos).
