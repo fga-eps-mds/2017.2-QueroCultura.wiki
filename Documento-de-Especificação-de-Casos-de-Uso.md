@@ -20,6 +20,7 @@ Data|Versão|Descrição |Autor(es)
 24/09/2017 | 2.5 | Alterações no UC02 e UC13 | Lucas Siqueira Rodrigues
 26/09/2017 | 2.6 | Remoção UC11 - Indicadores nacionais e UC12 - Indicadores estaduais| Matheus Rodrigues do Nascimento
 26/09/2017 | 2.7 | Atualização do sumário | Cleber José de Castro Júnior
+26/09/2017 | 2.8 | Atualização UC02 e UC03 | Lucas Pereira de Andrade Macêdo
 
 
 ## Sumário
@@ -60,18 +61,18 @@ Data|Versão|Descrição |Autor(es)
 
 **Ator Principal:** Sistema.
 
-**Pré Condições:** Conexão com API da plataforma mapas culturais.
+**Pré Condições:** Conexão a internet e API da plataforma mapas culturais no ar.
 
 **Fluxo Principal:** Este caso de uso é iniciado durante as atualizações dos dados refinados do sistema.
 
-> - **1.** O sistema se conecta com a API do Mapas Culturais.[FE]
+> - **1.** - O sistema se conecta a API Mapas Culturais.[FE]
 > - **2.** - O sistema faz a requisição dos dados necessários para geração ou atualização de dados refinados do sistema.
 > - **3.** - Retorna para o sistema os dados de resposta da requisição.
 > - **4.** - O caso de uso é encerrado.
 
 **Fluxo Alternativo:** Não há.
 
-**Fluxo de Exceção:** Se o sistema não conseguir se conectar a nenhuma API.
+**Fluxo de Exceção:** Se o sistema não conseguir se conectar a API.
 > - **1.** Retornará um erro de conexão. 
 
 **Pós Condição:** Dados Atualizados
@@ -83,16 +84,19 @@ Data|Versão|Descrição |Autor(es)
 
 **Ator Principal:** Sistema.
 
-**Pré Condições:** Deve-se estar conectado á internet e o banco de dados do QueroCultura deve ter sido atualizado.
+**Pré Condições:** Conexão á internet e sucesso na execução do UC02.
 
 **Fluxo Principal:** Este caso de uso se inicia quando um novo dado refinado torna-se disponível para o sistema.
 
-> - **1.** O sistema requere da API do Mapas Culturais os dados que serão refinados.
-> - **2.** - O caso de uso é encerrado.
+> - **1.** - O sistema se conecta a base de dados.[FE]
+> - **2.** - O sistema envia dados refinados para atualização da base de dados refinados.
+> - **3.** - A base de dados refinados é atualizada.
+> - **4.** - O caso de uso é encerrado.
 
 **Fluxo de Alternativo:** Este caso de uso não possui fluxo alternativo.
 
-**Fluxo de Exceção:** Não há fluxo de exceção..
+**Fluxo de Exceção:** Se o sistema não conseguir se conectar a base de dados.
+> - **1.** Retornará um erro de conexão.
 
 **Pós Condição:** Dados refinados atualizados.
 
