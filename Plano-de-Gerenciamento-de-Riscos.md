@@ -169,7 +169,7 @@ Após a documentação dos riscos, eles devem ser avaliados quanto seu *impacto*
 
 |ID| Impacto | Probabilidade | Prioridade | Estratégia | Responsável |Monitoramento|Resposta|
 |:--:|:-------:|:-------------:|:----------:|:----------:|:-----------:|:--------:|:-------:|
-|RP01|Médio|Baixa|Baixa|Aceitar|Pablo|Acompanhar interesse do cliente|Utilizar um abiente replicável|
+|RP01|Médio|Baixa|Baixa|Aceitar|Pablo|Acompanhar interesse do cliente|Utilizar um abiente de fácil replicação usando a ferramenta Dockers|
 
 # 5. Análise qualitativa dos Riscos
 A análise qualitativa dos riscos consiste no processo de priorização de riscos para que seja possível relaciona-los com a sua probabilidade de ocorrência e impacto. Com a sua aplicação os gerentes do projeto podem reduzir o nível de incerteza e focar os ricos de alta prioridade. Essa análise é vista nas tabelas definidas anteriormente.
