@@ -60,7 +60,7 @@ ao contexto das disciplina de GPP/MDS
 em consideração os objetivos das equipes de GPP/MDS
 
 * **Definir plano de projeto:**
-  Nesta atividade a equipe desenvolver o plano de projeto
+  Nesta atividade a equipe desenvolve o plano de projeto
 para a atividade de medição
 
 ### 3.2.2 Processo fase de Definição
