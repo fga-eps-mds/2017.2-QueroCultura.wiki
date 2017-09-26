@@ -3,6 +3,19 @@
 | 25/09/2017 | 1.0 | Primeira versão do documento | Hugo Neves de Carvalho |
 | 26/09/2017 | 1.1 | Adicionando alguns riscos | Rodrigo Oliveira|
 
+# Sumário
+
+* 1. [Introdução]()
+* 2. [Riscos Negativos]()
+    * 2.1. [RN01]()
+    * 2.2. [RN02]()
+    * 2.3. [RN03]()
+    * 2.4. [RN04]()
+    * 2.5. [RN08]()
+    * 2.6. [RN10]()
+    * 2.7. [RN11]()
+    * 2.1. [RN12]()
+
 ## 1. Introdução
   Este relatório tem como objetivo explicitar a aplicação do planejamento nos riscos ocorridos durante o projeto. Para maior clareza serão utilizados os IDs estabelecidos no [Plano de Gerenciamento de Riscos](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Riscos).
 
@@ -65,7 +78,7 @@ Nossa técnica consiste em cada membro da equipe de gerência fazer sua própria
 para cada atividade, fazemos uma média com as estimativas dos membros e discutimos se o valor
 final é valido ou não.
 
-## 2.5. RN10
+## 2.6. RN10
 
 __Descrição do risco:__ Por conta do tema do projeto ser focado em *Data Science*, houve
 certa dificuldade no desenvolvimento das features do software.
@@ -78,7 +91,7 @@ com ambas equipes juntas.
 __Resultados:__ As reuniões foram produtivas e serviu para amadurecer, em parte, a equipe der
 desenvolvimento.
 
-## 2.6. RN11
+## 2.7. RN11
 
 __Descrição do risco:__ Alguns bugs, na API que estamos utilizando, foram encontrados e
 provocaram um pequeno atraso no desenvolvimento.
@@ -88,7 +101,7 @@ os bugs e se possível consertá-los.
 
 __Resultados:__ Os bugs foram
 
-## 2.7. RN12
+## 2.8. RN12
 
 __Descrição do risco:__ Por conta da abordagem que o cliente utilizou, surgiu um atraso na definição
 de um escopo.
