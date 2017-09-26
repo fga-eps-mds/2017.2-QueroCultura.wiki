@@ -12,11 +12,12 @@ Data|Versão|Descrição|Autor(es)
 11/09/2017 | 1.7 | CT2 e CT3 | Iago Neres Oliveira
 12/09/2017 | 1.8 | Adição das Referências Bibliográficas e atualização do sumário | Lucas Pereira de Andrade Macêdo
 26/09/2017 | 1.9 | Atualização CT2 e remoção de casos de testes não necessários | Lucas Siqueira Rodrigues
+26/09/2017 | 2.0 | Atualização do sumário | Cleber José de Castro Júnior
 
 ## Sumário
 ---
 1. [**UC01: Visualizar o mapa de atualizações culturais em tempo real**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-teste#uc01-visualizar-o-mapa-de-atualizações-culturais-em-tempo-real)
-2. [**UC02: Atualizar dados brutos do sistema**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-teste#uc02-atualizar-dados-brutos-do-sistema)
+2. [**UC02: Requisitar dados brutos para o sistema**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-teste#uc02-requisitar-dados-brutos-para-o-sistema)
 3. [**UC03: Atualizar dados refinados**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-teste#uc03-atualizar-dados-refinados)
 4. [**UC04: Compartilhar indicadores em redes sociais**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-teste#uc04-compartilhar-indicadores-em-redes-sociais)
 5. [**UC05: Visualizar indicadores de Projetos culturais**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-teste#uc05-visualizar-indicadores-de-projetos-culturais)
@@ -25,8 +26,8 @@ Data|Versão|Descrição|Autor(es)
 8. [**UC08: Visualizar indicadores de Museus**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-teste#uc08-visualizar-indicadores-de-museus)
 9. [**UC09: Visualizar indicadores de Bibliotecas**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-teste#uc09-visualizar-indicadores-de-bibliotecas)
 10. [**UC10: Visualizar indicadores de Agentes Culturais**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-teste#uc10-visualizar-indicadores-de-agentes-culturais)
-11. [**UC11: Visualizar indicadores mistos**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-teste#uc14-visualizar-indicadores-mistos)
-12. [**Referências Bibliográficas**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-teste#15-refer%C3%AAncias-bibliogr%C3%A1ficas)
+11. [**UC11: Visualizar indicadores mistos**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-teste#uc11-visualizar-indicadores-mistos)
+12. [**Referências Bibliográficas**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-teste#12-refer%C3%AAncias-bibliogr%C3%A1ficas)
 
 ## UC01 Visualizar o mapa de atualizações culturais em tempo real
 
