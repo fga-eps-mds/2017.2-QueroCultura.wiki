@@ -5,8 +5,8 @@
 
 # Sumário
 
-* 1. [Introdução](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Relat%C3%B3rio-de-riscos#1-introdu%C3%A7%C3%A3o)
-* 2. [Riscos Negativos](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Relat%C3%B3rio-de-riscos#2-riscos-negativos)
+1. [Introdução](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Relat%C3%B3rio-de-riscos#1-introdu%C3%A7%C3%A3o)
+2. [Riscos Negativos](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Relat%C3%B3rio-de-riscos#2-riscos-negativos)
     * 2.1. [RN01](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Relat%C3%B3rio-de-riscos#21-rn01)
     * 2.2. [RN02](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Relat%C3%B3rio-de-riscos#22-rn02)
     * 2.3. [RN03](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Relat%C3%B3rio-de-riscos#23-rn03)
