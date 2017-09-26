@@ -3,8 +3,7 @@
 Data|Versão|Descrição|Autor(es)
 ---- |----------------------- |--------------------|-----------
 25/09/2017|1|Abertura do documento| Caio Oliveira de Moraes,	Cleber José de Castro Júnior, Iago Neres Oliveira, Igor Guimarães Veludo,	Lucas Pereira de Andrade Macêdo,	Lucas Siqueira Rodrigues, Matheus Rodrigues do Nascimento
-
-
+26/09/2017|1.1|Arrumando indentação dos exemplos de código|Igor Guimarães Veludo
 
 
 ## Introdução
