@@ -99,7 +99,7 @@ provocaram um pequeno atraso no desenvolvimento.
 __Ação Adotada:__ Entramos em contato com a equipe que desenvolveu e mantém a API, para informar
 os bugs e se possível consertá-los.
 
-__Resultados:__ Os bugs foram
+__Resultados:__ Os bugs não foram resolvidos, mas a equipe da API nos deu uma solução momentânea.
 
 ## 2.8. RN12
 
