@@ -64,8 +64,37 @@ Nossa técnica consiste em cada membro da equipe de gerência fazer sua própria
 para cada atividade, fazemos uma média com as estimativas dos membros e discutimos se o valor
 final é valido ou não.
 
-__Resultados:__ Nossa técnica aumentou consideravelmente a precisão das nossas estimativas.
+## 2.5. RN10
 
-## 3. Riscos Positivos
+__Descrição do risco:__ Por conta do tema do projeto ser focado em *Data Science*, houve
+certa dificuldade no desenvolvimento das features do software.
 
-### 2.1. RP01
+__Ação Adotada:__ A equipe de gerência percebeu que a equipe de desenvolvimento estava
+com dificuldade de entender o que de fato desenvolveriam e como desenvolveriam, foi então
+que realizamos algumas reuniões presenciais, para esclarecimento e desenvolvimento, aos sábados
+com ambas equipes juntas.
+
+__Resultados:__ As reuniões foram produtivas e serviu para amadurecer, em parte, a equipe der
+desenvolvimento.
+
+## 2.6. RN11
+
+__Descrição do risco:__ Alguns bugs, na API que estamos utilizando, foram encontrados e
+provocaram um pequeno atraso no desenvolvimento.
+
+__Ação Adotada:__ Entramos em contato com a equipe que desenvolveu e mantém a API, para informar
+os bugs e se possível consertá-los.
+
+__Resultados:__ Os bugs foram
+
+## 2.7. RN12
+
+__Descrição do risco:__ Por conta da abordagem que o cliente utilizou, surgiu um atraso na definição
+de um escopo.
+
+__Ação Adotada:__ Fizemos 3 reuniões de brainstorming e 1 de consolidação de ideias, para elaborar
+uma proposta de projeto, porém com a indecisão do cliente, fechamos o escopo com o que já tínhamos e
+passamos para outra fase do processo.
+
+__Resultados:__ Faltou um alinhamento sobre a visão do projeto em alguns momentos pela equipe e o escopo
+do projeto ficou meio genérico.
