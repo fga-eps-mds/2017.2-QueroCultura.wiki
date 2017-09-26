@@ -18,7 +18,7 @@ Data|Versão|Descrição |Autor(es)
 11/09/2017 | 2.3 | Adição das Referências Bibliográficas e atualização do sumário | Lucas Pereira de Andrade Macêdo
 23/09/2017 | 2.4 | Alterações nos fluxos de exceção | Lucas Siqueira Rodrigues
 24/09/2017 | 2.5 | Alterações no UC02 e UC13 | Lucas Siqueira Rodrigues
-26/09/2017 | 2.5 | Alterações no UC11 e UC12 | Matheus Rodrigues do Nascimento
+26/09/2017 | 2.5 | Remoção UC11 - Indicadores nacionais e UC12 - Indicadores estaduais| Matheus Rodrigues do Nascimento
 
 
 ## Sumário
