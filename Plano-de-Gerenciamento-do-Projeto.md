@@ -36,13 +36,11 @@ O projeto [QueroCultura](https://github.com/fga-gpp-mds/2017.2-QueroCultura) tem
 O ciclo de vida deste projeto consiste em dois marcos principais, chamados de **releases** e para o sucesso de cada release, é pedido que se trabalhe de uma determinada maneira.
 
 Do início do projeto até a **primeira release**, a equipe de desenvolvimento trabalha seguindo as técnicas e fases do **RUP**, enquanto a equipe de gerência toma suas decisões com o auxílio do **PMBOK**.
-Esta primeira etapa do projeto é constituída por 3 fases iterativas do **RUP**:
+Esta primeira etapa do projeto é constituída por 2 fases iterativas do **RUP**:
 
 1. **Iniciação:** Comprende todos os processos de entendimento das necessidades do cliente, elicitar requisitos, estabelecer uma visão em comum entre os **stakeholders** sobre o escopo que será desenvolvido.
 
 2. **Elaboração:** Definição da arquitetura e funcionamento da aplicação que será desenvolvida.
-
-3. **Construção:** Implementação da solução elaborada na fase anterior.
 
 Além das fases de desenvolvimento, a equipe de gerência irá sincronizar algumas etapas sugeridas pelo **PMBOK**, sendo elas: Iniciação, Organização e Preparação, e Execução do trabalho. Também serão adicionadas as atividades de monitoramento e controle do projeto, que são fortemente citadas no **PMBOK**, pois visam manter os resultado da equipe sempre em boas condições.
 
