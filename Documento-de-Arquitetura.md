@@ -86,27 +86,27 @@ Ator | Descrição
 
 - **UC01 Visualizar o mapa de atualizações culturais em tempo real:** Essa funcionalidade permite o usuário visualizar o mapa do Brasil em tempo real de acordo com edições que acontecerem em eventos, agentes, espaços e projetos da plataforma mapas culturais
 
-- **UC02 Requisitar dados brutos para o sistema:** Essa funcionalidade tem o objetivo manter os dados brutos que são coletados da plataforma mapas culturais atualizados.
+- **UC02 Requisitar dados brutos para o sistema:** Essa funcionalidade tem o objetivo obter os dados brutos que são coletados das várias instâncias segregadas dos Mapas Culturais e mantê-los atualizados.
 
-- **UC03 Atualizar dados refinados do sistema:** Essa funcionalidade tem o objetivo manter os dados que forem refinados, para serem utilizados nos outros casos de uso atualizados.
+- **UC03 Atualizar dados refinados do sistema:** Essa funcionalidade tem o objetivo manter os dados que forem refinados, para serem utilizados nos outros casos de uso.
 
-- **UC04 Compartilhar indicadores em redes sociais:** Essa funcionalidade permite o usuário compartilhar informações sobre um indicador cultural.
+- **UC04 Compartilhar indicadores em redes sociais:** Essa funcionalidade permite ao usuário compartilhar informações sobre um indicador cultural em uma determinada rede social.
 
 - **UC05 Visualizar indicadores de projetos:** Essa funcionalidade permite ao usuário visualizar informações relacionadas aos projetos.
 
-- **UC06 Visualizar indicadores de espaços:** Essa funcionalidade permite ao usuário visualizar informações relacionas aos espaços.
+- **UC06 Visualizar indicadores de espaços:** Essa funcionalidade permite ao usuário visualizar informações relacionadas aos espaços.
 
-- **UC07 Visualizar indicadores de eventos:** Essa funcionalidade permite ao usuário visualizar informações relacionas aos eventos.
+- **UC07 Visualizar indicadores de eventos:** Essa funcionalidade permite ao usuário visualizar informações relacionadas aos eventos.
 
-- **UC08 Visualizar indicadores de museus:** Essa funcionalidade permite ao usuário visualizar informações relacionas aos museus.
+- **UC08 Visualizar indicadores de museus:** Essa funcionalidade permite ao usuário visualizar informações relacionadas aos museus.
 
-- **UC09 Visualizar indicadores de bibliotecas:** Essa funcionalidade permite ao usuário visualizar informações relacionas as bibliotecas.
+- **UC09 Visualizar indicadores de bibliotecas:** Essa funcionalidade permite ao usuário visualizar informações relacionadas as bibliotecas.
 
-- **UC10 Visualizar indicadores de agentes:** Essa funcionalidade permite ao usuário visualizar informações relacionas aos agentes.
+- **UC10 Visualizar indicadores de agentes:** Essa funcionalidade permite ao usuário visualizar informações relacionadas aos agentes.
 
 - **UC11 Visualizar indicadores nacionais:** Essa funcionalidade permite ao usuário visualizar informações nacionais relacionadas a cultura.
 
-- **UC12 Visualizar indicadores estaduais:** Essa funcionalidade permite ao usuário visualizar informações estaduais relacionas a cultura.
+- **UC12 Visualizar indicadores estaduais:** Essa funcionalidade permite ao usuário visualizar informações estaduais relacionadas a cultura.
 
 - **UC13 Visualizar indicadores mistos:** Essa funcionalidade permite que o usuário visualize um indicador de uma combinação de categorias.
 
@@ -122,21 +122,21 @@ O padrão MVT vai nos proporcionar uma organização, manutenibilidade e reutili
 
 Pode-se repartir a visão lógica em quatro fardos sendo eles: Model, View, Template e "API connection" que controlar as transações com a API MapasCulturais.
 
-- **Model** - Será a representação das entidades que fazem parte do sistema ou seja classes de indicadores, gerenciando toda parte da comunicação com o banco de dados da aplicação dês de a persistencia até busca de dados.
+- **Model** - Será a representação das entidades que fazem parte do sistema ou seja classes de indicadores, gerenciando toda parte da comunicação com o banco de dados da aplicação desde a persistência até busca de dados.
 
-- **"API connection"** - Contará com as com as classes que farão a comunicação da aplicação com a API MapasCulturais encapsulando as operações e oferecendo ao resto da aplicação acesso aos dados que requisitarem.
+- **"API connection"** - Contará com as classes que farão a comunicação da aplicação com as APIs dos Mapas Culturais encapsulando as operações e oferecendo ao resto da aplicação acesso aos dados que requisitarem.
 
 - **Template** - Responsável pela iteração com o usuário, conterá as telas de apresentação dos indicadores, tela de apresentação do mapa de atualizações em tempo real e as demais páginas do sistema. 
 
-- **View** - Vai ser incumbida de gerenciar e fazer a comunicação entre as camadas do sistema, realizar calculos gerando indicadores , alimentar o banco de dados da aplicação através da camada Model, receber dados brutos da "API connection", apresentar informações através da camada Template, entre outras atividades do sistema.  
+- **View** - Vai ser incumbida de gerenciar e fazer a comunicação entre as camadas do sistema, realizar calculos gerando indicadores, alimentar o banco de dados da aplicação através da camada Model, receber dados brutos da "API connection" e apresentar informações através da camada Template.  
 
-Destacando que como estamos utilizando o framework Django para desenvolver o projeto podemos ter aplicações desenvolvidas para os casos de uso do sistema que envolvem indicadores, o que nos levaria a ter uma estrutura de fardos como a descrita a cima para cada aplicação. 
+Destacando que como estamos utilizando o framework Django para desenvolver o projeto podemos ter aplicações desenvolvidas para os casos de uso do sistema que envolvem indicadores, o que nos levaria a ter uma estrutura de fardos como a descrita a cima para cada aplicação.
 
 ### 5.2. Visão de implementação
 
 Para realizar a implementação do projeto desenvolveremos aplicativos Django para os casos de uso do sistema que envolvem indicadores, teremos uma estrutura MVT juntamente com uma "API connection" dentro de cada aplicativo.  
 
-Descrição da distribuição das camadas do MVT e da nossa "DAO" nos aplicativos Django:
+Descrição da distribuição das camadas do MVT e da nossa "API Connection" nos aplicativos Django:
 
 - **Arquivo models.py** - Implementando a camada Model temos o arquivo models.py, que é o lugar onde gerenciamos e executamos transações com o banco de dados além de definimos as entidades, regras de negócio e validações do app.
 
@@ -146,9 +146,9 @@ Descrição da distribuição das camadas do MVT e da nossa "DAO" nos aplicativo
 
 - **Arquivo views.py** - Implementado a camada View temos o arquivo views.py, que é onde implementaremos a interação entre as camadas Template, "API connection" e Model, além do cálculo de indicadores e alimentação do banco de dados através da camada Model.
 
-Pode ocorrer reutilização de código entre os apps do sistema, no entanto existem poucas semelhanças entre o código de requisição e geração da maioria dos indicadores, além do que, nossa intenção é manter o funcionamento dos apps o mais independente possível, para que a implementação de um não seja pré-requisito ao funcionamento de outro nos permitindo futuras ampliações do sistema sem grandes alterações nas funcionalidades já implementadas, tendo em vista que a plataforma Mapas Culturais trabalha instancias que crescem em número a cada dia e é dificíl prever quais indicadores podem vir a ser gerados futuramente.
+Pode ocorrer reutilização de código entre os apps do sistema, no entanto existem poucas semelhanças entre o código de requisição e geração da maioria dos indicadores, além do que, nossa intenção é manter o acoplamento entre os apps o mais baixo possível e alta coesão, para que a implementação de um não seja pré-requisito ao funcionamento de outro nos permitindo futuras ampliações do sistema sem grandes alterações nas funcionalidades já implementadas, tendo em vista que a plataforma Mapas Culturais trabalha com instâncias municipais que crescem em número a cada dia, sendo dificíl prever as abstrações futuras para novos indicadores.
 
-O mapa de atualizações será uma excessão a arquitetura do nosso sistema pois ele tem como requisito representar com pontos que piscam novos registros ou atualizaçoes de registros que ocorram na plataforma Mapas Culturais do Ministério da Cultura. Tendo em vista tal requisito, exclusivamente para o mapa teremos um "backend" em javascrip e ajax, que fará requisições verificando atualizaçoes nos registros da plataforma Mapas Culturais em pequenos intervalos de tempo passando dados diretamente para camada Template, o que nos leva a decisão de descartar a persistencia de dados em banco e as camadas View, Model e "API connection" para este caso.
+O mapa de atualizações será uma excessão ao padrão dos outros apps pois ele tem como requisito representar com pontos temporários novos registros ou atualizações que ocorram na plataforma Mapas Culturais do Ministério da Cultura. Tendo em vista tal requisito, exclusivamente para o mapa teremos uma controller Javascript e Ajax, que fará requisições de verificação nos registros da plataforma Mapas Culturais em pequenos intervalos de tempo passando dados diretamente para camada Template. Assim, o mapa representará um fluxo de tempo real simulado com algum pequeno delay das reais alterações da plataforma MinC.
 
 ## 6. Referências bibliográficas 
 --------------------------------------------------
