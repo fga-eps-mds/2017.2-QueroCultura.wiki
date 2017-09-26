@@ -4,9 +4,9 @@ O plano de projeto se encontra [aqui](https://github.com/fga-gpp-mds/2017.2-Quer
 
 # 2.Plano de Medição
 
-### 2.1.Definir objetivos
+## 2.1.Definir objetivos
 
-### 2.1.1Qualidade de Produto
+### 2.1.1. Qualidade de Produto
 
 Tendo em vista que o software será mantido pela a equipe
 de desenvolvimento do ministério da cultura , temos que priorizar
@@ -19,22 +19,22 @@ na produção de um código com alta manutenibilidade
 |Aobre o ponto de vista do | desenvolvedor|
 |No contexto do | projeto quero cultura|
 
-## 2.2.Questões
+## 2.2. Questões
 
 Os objetivos da medição são definidos em termos da entidade, propósito, atributos de qualidade, ponto de vista e ambiente. Cada objetivo é refinado em um conjunto de perguntas que representam uma definição operacional do objetivo.
 
-### 2.2.1.Abstraction Sheet
+### 2.2.1. Abstraction Sheet
 
 |||
 |:---:|:---:|
 |**Foco na qualidade** <br/> **- Q.1.1** O produto apresenta uma boa manutenibilidade? <br/> **- Q.1.2** O produto é confiável?|**Fatores de variação** <br/> - A produtividade não atender a expectativa; <br/> - Conhecimento da equipe limitado;|
 |**Hipótese de baseline** <br/> - 30% de cobertura de teste até a primeira release; <br/> - 90% de cobertura de teste até a segunda release; <br/>Falta de coesão <br/>|**Impacto das hipóteses de base line**<br/> - Baixa qualidade do produto de software;<br/> - Baixa manutenibilidade.|
 
-## 2.3.Métricas
+## 2.3. Métricas
 
 Nesta seção iremos apresentar as métricas que serão aplicadas ao projeto
 
-### 2.3.1.Ferramentas
+### 2.3.1. Ferramentas
 
 |Ferramenta|
 |:---:|
@@ -42,7 +42,7 @@ Nesta seção iremos apresentar as métricas que serão aplicadas ao projeto
 |Landscape.io|
 |Cloc|
 
-### 2.3.1.Loc por método
+### 2.3.1. Loc por método
 |||
 |:---:|:---:|
 |Objetivo da | Melhorar a manutenibilidade|
@@ -52,7 +52,7 @@ Nesta seção iremos apresentar as métricas que serão aplicadas ao projeto
 
  
 
-### 2.3.2.Complexidade ciclomática 
+### 2.3.2. Complexidade ciclomática 
 |||
 |:---:|:---:|
 |Objetivo da | Melhorar a documentação do codigo|
@@ -60,7 +60,7 @@ Nesta seção iremos apresentar as métricas que serão aplicadas ao projeto
 |Coleta|<p>**Responsável**: Jeferson Alves <br/>**Periodicidade**:Semanal<br/>**Procedimentos:** Clonar o repositorio do github</p>|
 |Analise|**Responsavel:** Jeferson Alves<br/>|
 
-### 2.3.3.Cloc
+### 2.3.3. Cloc
 |||
 |:---:|:---:|
 |Objetivo da |Melhorar a documentação do código|
@@ -69,7 +69,7 @@ Nesta seção iremos apresentar as métricas que serão aplicadas ao projeto
 |Analise|Responsável: Pablo Diego<br/>|
 
 
-### 2.3.4.Cobertura de teste
+### 2.3.4. Cobertura de teste
 |||
 |:---:|:---:|
 |Objetivo da |Garantir a qualidade do produto|
@@ -94,13 +94,13 @@ Nesta seção iremos apresentar as métricas que serão aplicadas ao projeto
 |Analise|**Responsavel:** Rodrigo Oliveira<br/>|
 
 
-# 3.Plano de Analise
+# 3. Plano de Analise
 
 O plano de Analise é um documento que simula a interpretação dos dados, para a definição das métricas,
 ele fornece orientação sobre como as informações a serem coletadas precisam ser organizada para facilitar
 a sua utilização e garantir a permanência do foco sobre os objetivos
 
-### 3.1.complexidade ciclomática
+### 3.1. Complexidade Ciclomática
 |||
 |:---:|:---:|
 |INDICADOR|Complexidade ciclomática|
@@ -111,7 +111,7 @@ a sua utilização e garantir a permanência do foco sobre os objetivos
 |FREQUÊNCIA|Acada interação|
 |ORIGEM|Repositório do Github|
 
-### 3.2.LOC
+### 3.2. LOC
 |||
 |:---:|:---:|
 |INDICADOR|Loc por método|
@@ -122,7 +122,7 @@ a sua utilização e garantir a permanência do foco sobre os objetivos
 |FREQUÊNCIA|Acada interação|
 |ORIGEM|Repositório do Github|
 
-### 3.3.Cloc
+### 3.3. Cloc
 |||
 |:---:|:---:|
 |INDICADOR|Cloc|
@@ -134,7 +134,7 @@ a sua utilização e garantir a permanência do foco sobre os objetivos
 |ORIGEM|Repositório do Github|
 
 
-### 3.4. Corbetura de Teste
+### 3.4. Cobertura de Teste
 |||
 |:---:|:---:|
 |INDICADOR|Corbetura de Teste|
