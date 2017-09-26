@@ -73,8 +73,8 @@ __Descrição do risco:__ O mau levantamento de estimativas pode levar a defini�
 de prazos errôneas e com baixa confiabilidade.
 
 __Ação Adotada:__ A partir do momento em que foi detectada baixa confiabilidade das
-estimativas, nossa equipe criou uma técnica que chamamos de "estimativa das estimativas".
-Nossa técnica consiste em cada membro da equipe de gerência fazer sua própria estimativa
+estimativas, nossa equipe utilizou uma técnica que chamamos de "estimativa das estimativas".
+Essa técnica consiste em cada membro da equipe de gerência fazer sua própria estimativa
 para cada atividade, fazemos uma média com as estimativas dos membros e discutimos se o valor
 final é valido ou não.
 
