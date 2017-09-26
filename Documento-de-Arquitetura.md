@@ -23,7 +23,7 @@ Data|Versão|Descrição|Autor(es)
 25/09/2017 | 2.8 | Correção no diagrama de camadas | Caio Oliveira de Moraes
 26/09/2017 | 2.9 | Atualização no diagrama de casos de uso | Lucas Siqueira Rodrigues
 26/09/2017 | 3.0 | Atualização da descrição de casos de uso | Matheus Rodrigues do Nascimento
-26/09/2017 | 3.1 | Melhoria do texto do tópico 5.1. | Lucas Pereira de Andrade Macêdo
+26/09/2017 | 3.1 | Melhoria do texto do tópico Visão lógica | Lucas Pereira de Andrade Macêdo
 
 ## Sumário
 1. [**Introdução**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Arquitetura#1-introdu%C3%A7%C3%A3o)
