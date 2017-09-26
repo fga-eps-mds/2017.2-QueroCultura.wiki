@@ -21,6 +21,7 @@ Data|Versão|Descrição|Autor(es)
 11/09/2017|2.6|Atualização do tópico 3|Caio Oliveira de Moraes
 20/09/2017|2.7|Atualização dos tópicos 3 e 4.1|Caio Oliveira de Moraes
 24/09/2017|2.8|Atualização do tópico 3|Lucas Siqueira Rodrigues
+26/09/2017|2.9|Atualização do tópico 2.2|Matheus Rodrigues do Nascimento
 
 
 ## Sumário
@@ -68,7 +69,7 @@ Cidadão|Cidadão Brasileiro|Realizar consulta de informações sobre cultura.
 
 |Necessidade| Problema | Solução atual | Solução proposta|
 |:---------:|:--------:|:-------------:|:---------------:|
-|O usuário tem a necessidade de verificar de forma clara e objetiva, informações quantitativas, por exemplo o número de indicadores culturais que ocorrem em uma determinada região, relacionadas aos eventos e espaços existentes na plataforma Mapas Culturais|A inexistência de informações quantitativas detalhadas á respeito dos registros contidos nos Mapas Culturais |Aplicação web "Mapas Culturais" que exibe informações relacionadas aos eventos e espaços culturais, de forma não detalhada|Uma aplicação web que gere indicadores culturais e auxilie na exibição de informações claras e objetivas
+|O usuário tem a necessidade de verificar de forma clara e objetiva, informações quantitativas relacionadas á aos registros contidos na plataforma "Mapas culturais", como por exemplo, a quantidade de eventos culturais por estado|A inexistência de informações quantitativas detalhadas á respeito dos registros contidos nos Mapas Culturais |Aplicação web "Mapas Culturais" exibe apenas informações cadastrais relacionadas aos eventos, projetos, espaços culturais e agentes|Uma aplicação web que gere indicadores culturais e auxilie na exibição de informações claras e objetivas
 
 ### 2.3. Ambiente do usuário
 
