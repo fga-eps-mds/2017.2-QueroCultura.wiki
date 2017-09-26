@@ -26,6 +26,10 @@ __Descrição do risco:__ Neste caso ocorreu atraso na definição do escopo por
 
 __Ação adotada:__ Como no planjemento o impacto e prioridade para este risco são altas, o responsável por gerenciar esse risco entrou em contato com a professora da disciplina para informar da discordância metodológica do cliente. A orientação foi explicitar para o mesmo quais os objetivos que a disciplina deveria atingir na Release 1. Após informar, houve um acordo com o cliente. Ficou decidido que a comunicação seria restabelicida depois da Release 1, pois nesse ponto a equipe já seria madura tecnicamente para enfrentar as mudanças exigidas.
 
+
+__Resultado:__ 
+
+
 ## 2.2. RN02 
 
 __Descrição do risco:__ A equipe de desenvolvimento apresentar
@@ -73,7 +77,7 @@ __Descrição do risco:__ Caso o durante a execução do projeto o escopo não s
 impossibilitando uma baseline bem definida para elaboração do projeto, dificultando o entendimento
 da equipe de desenvolvimento dos requisitos da aplicação. 
 
-__Ação Adotada:__  Buscamos uma abordagem modular na arquitetura da aplicação (https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Arquitetura#5-vis%C3%B5es-arquiteturais) 
+__Ação Adotada:__  Buscamos uma abordagem modular na arquitetura da aplicação para visualizar clique [aqui](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Arquitetura#5-vis%C3%B5es-arquiteturais) 
 
 __Resultado:__ Um projeto modular com baixo acoplamento e alto coesão.
 
@@ -113,11 +117,12 @@ final é valido ou não.
 __Descrição:__ O produto de software ter uma baixa qualidade 
 
 
-__Ação Adotada:__ A equipe de gerencia tomou as seguintes ações de acordo com esses
-documentos ()
+__Ação Adotada:__ A equipe de gerencia tomou as seguintes ações para a entrega de um produto de qualidade
+[configuração de ambiente](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o), [monitoramento de desenvolvimento continuo das métricas](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Medi%C3%A7%C3%A3o-e-Analise), [definição de refatoração de código](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Pol%C3%ADticas-de-Code-Review), [politicas de repositorio](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Pol%C3%ADticas-de-Reposit%C3%B3rio)
 
 
-__Resultado:__ Produto maroto 
+
+__Resultado:__ Produto que respeita todas as especificações de qualidade citadas acima  
 
 
 ## 2.10 RN10
