@@ -159,7 +159,7 @@ Exemplo errado:
 
     # Loop to iterate in the range of table
       for x in range(0, 3):
-    #Printing the iterator
+    # Printing the iterator
         print(x)
 
 ## 2.8 Vários comentários de linha devem ser enviados com "" "(espaço) (comentário) (espaço)" "" no final
