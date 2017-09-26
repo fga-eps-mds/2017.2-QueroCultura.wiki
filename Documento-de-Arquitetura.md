@@ -22,6 +22,7 @@ Data|Versão|Descrição|Autor(es)
 24/09/2017 | 2.7 | Atualizações gerais no documento com base nas decisões arquiteturais tomadas após um maior entendimento dos requisitos e da plataforma Mapas Culturais | Lucas Pereira de Andrade Macêdo
 25/09/2017 | 2.8 | Correção no diagrama de camadas | Caio Oliveira de Moraes
 26/09/2017 | 2.9 | Atualização no diagrama de casos de uso | Lucas Siqueira Rodrigues
+26/09/2017 | 3.0 | Atualização da descrição de casos de uso | Matheus Rodrigues do Nascimento
 
 ## Sumário
 1. [**Introdução**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Arquitetura#1-introdu%C3%A7%C3%A3o)
@@ -105,11 +106,7 @@ Ator | Descrição
 
 - **UC10 Visualizar indicadores de agentes:** Essa funcionalidade permite ao usuário visualizar informações relacionadas aos agentes.
 
-- **UC11 Visualizar indicadores nacionais:** Essa funcionalidade permite ao usuário visualizar informações nacionais relacionadas a cultura.
-
-- **UC12 Visualizar indicadores estaduais:** Essa funcionalidade permite ao usuário visualizar informações estaduais relacionadas a cultura.
-
-- **UC13 Visualizar indicadores mistos:** Essa funcionalidade permite que o usuário visualize um indicador de uma combinação de categorias.
+- **UC11 Visualizar indicadores mistos:** Essa funcionalidade permite que o usuário visualize um indicador de uma combinação de categorias.
 
 ## 4. Metas e restrições de arquitetura
 --------------------------------------------------
