@@ -25,7 +25,7 @@ Data|Versão|Descrição|Autor(es)
 8. [**UC08: Visualizar indicadores de Museus**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-teste#uc08-visualizar-indicadores-de-museus)
 9. [**UC09: Visualizar indicadores de Bibliotecas**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-teste#uc09-visualizar-indicadores-de-bibliotecas)
 10. [**UC10: Visualizar indicadores de Agentes Culturais**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-teste#uc10-visualizar-indicadores-de-agentes-culturais)
-11. [**UC14: Visualizar indicadores mistos**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-teste#uc14-visualizar-indicadores-mistos)
+11. [**UC11: Visualizar indicadores mistos**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-teste#uc14-visualizar-indicadores-mistos)
 12. [**Referências Bibliográficas**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-teste#15-refer%C3%AAncias-bibliogr%C3%A1ficas)
 
 ## UC01 Visualizar o mapa de atualizações culturais em tempo real
