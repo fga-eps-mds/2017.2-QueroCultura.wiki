@@ -192,7 +192,7 @@ Os riscos então devem ser classificados usando a seguinte escala:
 
 A classificação de cada risco deve ser feita em reunião da equipe de gerenciamento para atribuir o valor correto a cada risco.
 
-## 6.1. Quatificação do Impacto
+## 6.1. Quantificação do Impacto
 
 Para conseguir quantificar o impacto a equipe de gerenciamento deve levar em conta **custo**, **tempo**, **escopo** e **qualidade**.
 
@@ -206,7 +206,7 @@ A tabela abaixo deve ser usada como referência:
 | **Alto** | de 61% a 80% |
 | **Muito Alto** | Acima de 80% |
 
-## 6.2. Quatificação da Probabilidade
+## 6.2. Quantificação da Probabilidade
 
 Para quantificar os riscos em relação a sua probabilidade de ocorrência a seguinte tabela deve ser usada:
 
@@ -218,7 +218,7 @@ Para quantificar os riscos em relação a sua probabilidade de ocorrência a seg
 | **Alta** | de 51% a 60% |
 | **Muito Alta** | de 61% a 70% |
 
-## 6.3. Quatificação da Prioridade
+## 6.3. Quantificação da Prioridade
 
 Para definir a prioridade do risco deve-se relacionar a Probabilidade com o Impacto do risco como na tabela a seguir:
 
