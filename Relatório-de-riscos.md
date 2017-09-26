@@ -12,6 +12,46 @@ __Descrição do risco:__ Neste caso ocorreu atraso na definição do escopo por
 
 __Ação adotada:__ Como no planjemento o impacto e prioridade para este risco são altas, o responsável por gerenciar esse risco entrou em contato com a professora da disciplina para informar da discordância metodológica do cliente. A orientação foi explicitar para o mesmo quais os objetivos que a disciplina deveria atingir na Release 1. Após informar, houve um acordo com o cliente. Ficou decidido que a comunicação seria restabelicida depois da Release 1, pois nesse ponto a equipe já seria madura tecnicamente para enfrentar as mudanças exigidas.
 
+## 2.2. RN02 
+
+__Descrição do risco:__ A equipe de desenvolvimento apresentar
+deficiencia tecnica quanto ao uso da tecnologia adotada.
+
+__Ação Adotada__: A equipe de gerencia manteve-se sempre proximo da 
+da equipe de desenvolvimento. Realizando dojos de linguagem, Treinamentos
+e pareamentos entre GPP e MDS para melhorar a produtividade e para que a equipe de desenvolvimento 
+alcançar um melhor desempenho. 
+
+__resultado:__ As ações tomadas ajudaram mds a ter um melhor desempenho, porem
+acabou por gerar certa dependencia de GPP para desenvolver 
+
+## 2.3. RN03
+
+__Descrição do risco:__  Membros da equipe de GPP/MDS ficarem ausentes por muito 
+tempo sem relatar a equipe quando estarão disponiveis  para a realização 
+do projeto, gerando sobrecarga de trabalho aos demais membros restantes
+
+__A￼ção Adotada:__ A equipe de GPP primeiramente manteve-se o mais coesa possivel
+para que os membros não estarem ausentes e estarem sempre integrados
+uns com os outros, quanto a MDS, a equipe de GPP manteve reuniões periodicas para
+sempre ter um feedback quanto a produtividade de cada membro da equipe de MDS
+os membros que aconteceram de se ausentar, foram marcadas reuniões não oficiais
+e muitas vezes não presenciais para poder entender o motivo da ausencia e tentar
+reentregar o membro ao desenvolvimento.
+
+__resultado:__ A equipe de GPP/MDS no geral se manteve coesa e ficaram sempre proximas
+existindo apenas um caso isolado de um membro de mds que se manteve boa parte do projeto
+ausente se apresentando apenas algumas vezes e contribuindo muito pouco pro desenvolvimento
+do projeto
+
+## 2.4. RN04
+
+__Descrição do risco:__ A existencia de uma má comunicação entre a equipe de gerencia
+e a equipe de desenvolvimento pode resultar em falta de alinhamento quanto ao 
+projeto e também resultar em atrasos no projeto.
+
+__Ação Adotada:__ A equipe de GPP optou pelo uso de ferramentas que auxiliassem 
+na realização de uma boa comunicação levando em consideração as
 
 ## 3. Riscos Positivos
 
