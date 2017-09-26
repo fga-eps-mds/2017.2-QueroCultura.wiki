@@ -4,7 +4,7 @@ O plano de projeto se encontra [aqui](https://github.com/fga-gpp-mds/2017.2-Quer
 
 # 2.Plano de Medição
 
-## 2.1.Definir objetivos
+## 2.1. Objetivos
 
 ### 2.1.1. Qualidade de Produto
 
