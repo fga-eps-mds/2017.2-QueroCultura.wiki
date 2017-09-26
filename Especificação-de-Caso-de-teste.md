@@ -10,7 +10,8 @@ Data|Versão|Descrição|Autor(es)
 11/09/2017 | 1.5 | Criação do Sumário | Caio Oliveira de Moraes
 11/09/2017 | 1.6 | CT14 | Matheus rodrigues do Nascimento
 11/09/2017 | 1.7 | CT2 e CT3 | Iago Neres Oliveira
-12/09/2017 | 1.8 | Adição das Referências Bibliográficas e atualização do sumário | Lucas Pereira de Andrade Macêdo 
+12/09/2017 | 1.8 | Adição das Referências Bibliográficas e atualização do sumário | Lucas Pereira de Andrade Macêdo
+26/09/2017 | 1.9 | Atualização CT2 e remoção de casos de testes não necessários | Lucas Siqueira Rodrigues
 
 ## Sumário
 ---
@@ -24,11 +25,8 @@ Data|Versão|Descrição|Autor(es)
 8. [**UC08: Visualizar indicadores de Museus**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-teste#uc08-visualizar-indicadores-de-museus)
 9. [**UC09: Visualizar indicadores de Bibliotecas**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-teste#uc09-visualizar-indicadores-de-bibliotecas)
 10. [**UC10: Visualizar indicadores de Agentes Culturais**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-teste#uc10-visualizar-indicadores-de-agentes-culturais)
-11. [**UC11: Visualizar indicadores nacionais**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-teste#uc11-visualizar-indicadores-nacionais)
-12. [**UC12: Visualizar indicadores estaduais**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-teste#uc12-visualizar-indicadores-estaduais)
-13. [**UC13: Visualizar indicadores municipais**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-teste#uc13-visualizar-indicadores-municipais)
-14. [**UC14: Visualizar indicadores mistos**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-teste#uc14-visualizar-indicadores-mistos)
-15. [**Referências Bibliográficas**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-teste#15-refer%C3%AAncias-bibliogr%C3%A1ficas)
+11. [**UC14: Visualizar indicadores mistos**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-teste#uc14-visualizar-indicadores-mistos)
+12. [**Referências Bibliográficas**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-teste#15-refer%C3%AAncias-bibliogr%C3%A1ficas)
 
 ## UC01 Visualizar o mapa de atualizações culturais em tempo real
 
@@ -42,14 +40,14 @@ Data|Versão|Descrição|Autor(es)
 
 **Dados requeridos:** Dados contindos na plataforma Mapas Culturais.
 
-## UC02 Atualizar dados brutos do sistema
+## UC02 Requisitar dados brutos para o sistema
 
-### CT002_01: Verificar de os dados brutos do sistema foram atualizados.
-**Descrição:** Esse caso de teste verifica se os dados da API Mapas Culturais foram atualizados.
+### CT002_01: Verificar se os dados brutos do sistema foram requisitados com sucesso.
+**Descrição:** Esse caso de teste verifica se os dados da API Mapas Culturais foram requisitados.
 
 **Pré condições:** Conexão com a API da plataforma mapas culturais.
 
-**Pós condições:** Dados atualizados.
+**Pós condições:** Dados requisitado.
 
 **Dados requeridos:** Dados brutos da API do mapas culturais.
 
@@ -62,7 +60,7 @@ Data|Versão|Descrição|Autor(es)
 
 **Pós condições:** Dados refinados atualizados.
 
-**Dados requeridos:** Dados brutos do QueroCultura atualizados.
+**Dados requeridos:** Dados brutos requisitados da API do mapas culturais atualizados.
 
 ## UC04 Compartilhar indicadores em redes sociais
 
@@ -209,18 +207,17 @@ Data|Versão|Descrição|Autor(es)
 
 **Dados requeridos:** Não existem dados requeridos.
 
+## UC11 Visualizar indicadores mistos
 
-## UC11 Visualizar indicadores nacionais
+### CT011_01: Clicar para visualizar os indicadores mistos.
 
-### CT011_01: Clicar para visualizar o indicadores nacionais.
+**Descrição:** Este caso de teste verificará se o usuário foi redirecionado de forma correta para a página onde serão apresentadas as informações relacionadas ás combinações de categorias.
 
-**Descrição:**  Este caso de teste verificará se o usuário foi redirecionado de forma correta para a pagina onde serão apresentadas as informações nacionais relacionadas a cultura.
+**Pré condições:** Selecionar a opção para visualizar os indicadores mistos.
 
-**Pré condições:** Selecionar a opção para visualizar os indicadores nacionais.
+**Pós condições:** O sistema exibirá informações relacionadas ás combinações de categorias.
 
-**Pós condições:** O sistema exibirá informações nacionais relacionadas a cultura.
-
-**Dados requeridos:** não existem dados requeridos.
+**Dados requeridos:** Não existem dados requeridos.
 
 ### CT011_02: Verificar se os dados foram apresentados é diferente de nulos.
 
@@ -232,74 +229,7 @@ Data|Versão|Descrição|Autor(es)
 
 **Dados requeridos:** Não existem dados requeridos.
 
-
-## UC12 Visualizar indicadores estaduais
-
-### CT012_01: Clicar para visualizar o indicadores estaduais.
-
-**Descrição:**  Este caso de teste verificará se o usuário foi redirecionado de forma correta para a pagina onde serão apresentadas as informações estaduais relacionadas a cultura.
-
-**Pré condições:** Selecionar a opção para visualizar os indicadores estaduais.
-
-**Pós condições:** O sistema exibirá informações estaduais relacionadas a cultura.
-
-**Dados requeridos:** não existem dados requeridos.
-
-### CT012_02: Verificar se os dados foram apresentados é diferente de nulos.
-
-**Descrição:** Este caso de teste irá verificar se todos os dados são diferentes de nulo.
-
-**Pré condições:** Não existem pré condições.
-
-**Pós condições:** O sistema deve apresentar os dados que forem diferente de nulos para o usuário.
-
-**Dados requeridos:** Não existem dados requeridos.
-
-## UC13 Visualizar indicadores municipais
-
-### CT013_01: Clicar para visualizar o indicadores municipais.
-
-**Descrição:**  Este caso de teste verificará se o usuário foi redirecionado de forma correta para a pagina onde serão apresentadas as informações municipais relacionadas a cultura.
-
-**Pré condições:** Selecionar a opção para visualizar os indicadores municipais.
-
-**Pós condições:** O sistema exibirá informações municipais relacionadas a cultura.
-
-**Dados requeridos:** não existem dados requeridos.
-
-### CT013_02: Verificar se os dados foram apresentados é diferente de nulos.
-
-**Descrição:** Este caso de teste irá verificar se todos os dados são diferentes de null.
-
-**Pré condições:** Não existem pré condições.
-
-**Pós condições:** O sistema deve apresentar os dados que forem diferente de nulos para o usuário.
-
-**Dados requeridos:** Não existem dados requeridos.
-
-## UC14 Visualizar indicadores mistos
-
-### CT014_01: Clicar para visualizar os indicadores mistos.
-
-**Descrição:** Este caso de teste verificará se o usuário foi redirecionado de forma correta para a página onde serão apresentadas as informações relacionadas ás combinações de categorias.
-
-**Pré condições:** Selecionar a opção para visualizar os indicadores mistos.
-
-**Pós condições:** O sistema exibirá informações relacionadas ás combinações de categorias.
-
-**Dados requeridos:** Não existem dados requeridos.
-
-### CT014_02: Verificar se os dados foram apresentados é diferente de nulos.
-
-**Descrição:** Este caso de teste irá verificar se todos os dados são diferentes de null.
-
-**Pré condições:** Não existem pré condições.
-
-**Pós condições:** O sistema deve apresentar os dados que forem diferente de nulos para o usuário.
-
-**Dados requeridos:** Não existem dados requeridos.
-
-## 15. Referências Bibliográficas:
+## 12. Referências Bibliográficas:
 -------------------------
 > Artefato - Documento de Casos de Uso.
 Disponível em: < https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Especifica%C3%A7%C3%A3o-de-Casos-de-Uso >
