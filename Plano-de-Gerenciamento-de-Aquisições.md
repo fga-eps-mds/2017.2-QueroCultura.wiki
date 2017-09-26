@@ -23,4 +23,4 @@ A gerencia de Aquisições será dada de acordo com o seguinte processo
 
 * Controlar: Monitoramento do desempenho das aquisições e realização de mudanças e correções, caso necessário.
 
-* Encerrarmento: O processo de finalizar cada uma das aquisições do projeto.
+* Encerramento: O processo de finalizar cada uma das aquisições do projeto.
