@@ -128,7 +128,7 @@ Pode-se repartir a visão lógica em quatro fardos sendo eles: Model, View, Temp
 
 - **View** - Vai ser incumbida de gerenciar e fazer a comunicação entre as camadas do sistema, realizar calculos gerando indicadores, alimentar o banco de dados da aplicação através da camada Model, receber dados brutos da "API connection" e apresentar informações através da camada Template.  
 
-Destacando que como estamos utilizando o framework Django para desenvolver o projeto podemos ter aplicações desenvolvidas para os casos de uso do sistema que envolvem indicadores, o que nos levaria a ter uma estrutura de fardos como a descrita a cima para cada aplicação.
+Destacando que como estamos utilizando o framework Django temos disponível os "Django Applications", os apps do django não são exatamente aplicações web no sentido que estamos acostumados, no django uma aplicação web está mais proxima de um "Django Project", no entanto é possível ter um projeto com apenas um aplicação django, mas não é algo muito usual. No nosso projeto django QueroCultura criaremos apps django para os casos de uso UC05 até o UC11 além do UC01, cada aplicativo irá possuir umas estrutura como a descrita a cima.
 
 ### 5.2. Visão de implementação
 
