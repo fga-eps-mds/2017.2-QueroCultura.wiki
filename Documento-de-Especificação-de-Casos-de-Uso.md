@@ -19,6 +19,7 @@ Data|Versão|Descrição |Autor(es)
 23/09/2017 | 2.4 | Alterações nos fluxos de exceção | Lucas Siqueira Rodrigues
 24/09/2017 | 2.5 | Alterações no UC02 e UC13 | Lucas Siqueira Rodrigues
 26/09/2017 | 2.6 | Remoção UC11 - Indicadores nacionais e UC12 - Indicadores estaduais| Matheus Rodrigues do Nascimento
+26/09/2017 | 2.7 | Atualização do sumário | Cleber José de Castro Júnior
 
 
 ## Sumário
@@ -32,8 +33,8 @@ Data|Versão|Descrição |Autor(es)
 8. [**UC08: Visualizar indicadores de Museus**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#uc08-visualizar-indicadores-de-museus)
 9. [**UC09: Visualizar indicadores de Bibliotecas**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#uc09-visualizar-indicadores-de-bibliotecas)
 10. [**UC10: Visualizar indicadores de Agentes Culturais**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#uc10-visualizar-indicadores-de-agentes-culturais)
-11. [**UC11: Visualizar indicadores mistos**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#uc14-visualizar-indicadores-mistos)
-12. [**Referências Bibliográficas**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#15-refer%C3%AAncias-bibliogr%C3%A1ficas)
+11. [**UC11: Visualizar indicadores mistos**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#uc11-visualizar-indicadores-mistos)
+12. [**Referências Bibliográficas**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#12-refer%C3%AAncias-bibliogr%C3%A1ficas)
 
 
 ## UC01: Visualizar o mapa de atualizações culturais em tempo real
