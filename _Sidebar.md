@@ -1,9 +1,5 @@
 # Quero Cultura
-
-<p align="center">
 [[images/logo_tamanho1.png]]
-</p>
-
 
 ## **Sobre**
 * [Visão Geral](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/wiki)
