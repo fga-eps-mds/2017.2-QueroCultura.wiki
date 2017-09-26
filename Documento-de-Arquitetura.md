@@ -21,6 +21,7 @@ Data|Versão|Descrição|Autor(es)
 23/09/2017 | 2.6 | Correção no diagrama de camadas | Caio Oliveira de Moraes
 24/09/2017 | 2.7 | Atualizações gerais no documento com base nas decisões arquiteturais tomadas após um maior entendimento dos requisitos e da plataforma Mapas Culturais | Lucas Pereira de Andrade Macêdo
 25/09/2017 | 2.8 | Correção no diagrama de camadas | Caio Oliveira de Moraes
+26/09/2017 | 2.9 | Atualização no diagrama de casos de uso | Lucas Siqueira Rodrigues
 
 ## Sumário
 1. [**Introdução**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Arquitetura#1-introdu%C3%A7%C3%A3o)
@@ -79,7 +80,7 @@ Ator | Descrição
 **Sistema** |O sistema será responsável por atualizar os dados obtidos na API Mapas Culturais e refiná-los.
 
 ### 3.2. Diagrama de casos de uso:
-[[images/UseCase Diagram2.png]]
+[[images/diagramacerto.png]]
 **Figura 3** - Diagrama de Casos de Uso.
 
 ### 3.3. Descrição dos casos de uso: 
