@@ -22,7 +22,7 @@ da equipe de desenvolvimento. Realizando dojos de linguagem, Treinamentos
 e pareamentos entre GPP e MDS para melhorar a produtividade e para que a equipe de desenvolvimento 
 alcançar um melhor desempenho. 
 
-__resultado:__ As ações tomadas ajudaram mds a ter um melhor desempenho, porem
+__Resultados:__ As ações tomadas ajudaram mds a ter um melhor desempenho, porem
 acabou por gerar certa dependencia de GPP para desenvolver 
 
 ## 2.3. RN03
@@ -31,7 +31,7 @@ __Descrição do risco:__  Membros da equipe de GPP/MDS ficarem ausentes por mui
 tempo sem relatar a equipe quando estarão disponiveis  para a realização 
 do projeto, gerando sobrecarga de trabalho aos demais membros restantes
 
-__A￼ção Adotada:__ A equipe de GPP primeiramente manteve-se o mais coesa possivel
+__Ação Adotada:__ A equipe de GPP primeiramente manteve-se o mais coesa possivel
 para que os membros não estarem ausentes e estarem sempre integrados
 uns com os outros, quanto a MDS, a equipe de GPP manteve reuniões periodicas para
 sempre ter um feedback quanto a produtividade de cada membro da equipe de MDS
@@ -39,7 +39,7 @@ os membros que aconteceram de se ausentar, foram marcadas reuniões não oficiai
 e muitas vezes não presenciais para poder entender o motivo da ausencia e tentar
 reentregar o membro ao desenvolvimento.
 
-__resultado:__ A equipe de GPP/MDS no geral se manteve coesa e ficaram sempre proximas
+__Resultados:__ A equipe de GPP/MDS no geral se manteve coesa e ficaram sempre proximas
 existindo apenas um caso isolado de um membro de mds que se manteve boa parte do projeto
 ausente se apresentando apenas algumas vezes e contribuindo muito pouco pro desenvolvimento
 do projeto
@@ -52,6 +52,19 @@ projeto e também resultar em atrasos no projeto.
 
 __Ação Adotada:__ A equipe de GPP optou pelo uso de ferramentas que auxiliassem 
 na realização de uma boa comunicação levando em consideração as
+
+## 2.5. RN08
+
+__Descrição do risco:__ O mau levantamento de estimativas pode levar a definições
+de prazos errôneas e com baixa confiabilidade.
+
+__Ação Adotada:__ A partir do momento em que foi detectada baixa confiabilidade das
+estimativas, nossa equipe criou uma técnica que chamamos de "estimativa das estimativas".
+Nossa técnica consiste em cada membro da equipe de gerência fazer sua própria estimativa
+para cada atividade, fazemos uma média com as estimativas dos membros e discutimos se o valor
+final é valido ou não.
+
+__Resultados:__ Nossa técnica aumentou consideravelmente a precisão das nossas estimativas.
 
 ## 3. Riscos Positivos
 
