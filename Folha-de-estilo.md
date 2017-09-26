@@ -252,12 +252,12 @@ Exemplo errado:
 
 Exemplo correto:
 
-    	if (((var_1 > var_2) && (var_1 > var_3)) ||
-            ((var_1 > 1) && (var_2 < 10)) || 
-            (var_3 = 0)):
-                do_this( )
-        else:
-            do_that( )
+    if (((var_1 > var_2) && (var_1 > var_3)) ||
+        ((var_1 > 1) && (var_2 < 10)) || 
+        (var_3 = 0)):
+            do_this( )
+    else:
+       do_that( )
 
 Exemplo errado:
 
