@@ -10,7 +10,7 @@ Data|Versão|Descrição|Autor(es)
 
 A folha de estilos é inteiramente baseada no PEP 8, que é um documento de convenções Python.
 
-## 1.Layout de Código
+## 1 Layout de Código
 
 ## 1.1 Indentação
 
