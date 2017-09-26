@@ -2,7 +2,7 @@
 |:----:|:------:|:---------:|:-----:|
 | 07/09/2017 | 1.0 | Primeira versão completa do documento | Rodrigo Oliveira Campos |
 
-# # **Sumário**
+# **Sumário**
 1. [Introdução](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-do-Projeto/#1-introdu%C3%A7%C3%A3o)
     * 1.1 [Visão geral](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-do-Projeto/#11-vis%C3%A3o-geral)
     * 1.2 [Finalidade do documento](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-do-Projeto/12-finalidade-do-documento)
