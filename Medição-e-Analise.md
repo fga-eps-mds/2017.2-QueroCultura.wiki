@@ -146,7 +146,7 @@ a sua utilização e garantir a permanência do foco sobre os objetivos
 |ORIGEM|Repositório do Github|
 
 
-### 3.4. GPA
+### 3.5. GPA
 |||
 |:---:|:---:|
 |INDICADOR|GPA|
@@ -157,7 +157,7 @@ a sua utilização e garantir a permanência do foco sobre os objetivos
 |FREQUÊNCIA|Acada interação|
 |ORIGEM|Repositório do Github|
 
-### 3.4. Code Health
+### 3.6. Code Health
 |||
 |:---:|:---:|
 |INDICADOR|CodeHealth|
