@@ -22,6 +22,7 @@ Data|Versão|Descrição|Autor(es)
 20/09/2017|2.7|Atualização dos tópicos 3 e 4.1|Caio Oliveira de Moraes
 24/09/2017|2.8|Atualização do tópico 3|Lucas Siqueira Rodrigues
 26/09/2017|2.9|Atualização do tópico 2.2|Matheus Rodrigues do Nascimento
+26/09/2017|3.0|Atualização do tópico 5 | Lucas Siqueira Rodrigues
 
 
 ## Sumário
@@ -152,7 +153,7 @@ A tabela abaixo mostra a posição do produto:
 
 **Compartilhar indicadores em redes sociais:** Essa funcionalidade permite o usuário compartilhar informações sobre um indicador cultural.
 
-**Visualizar indicadores:** Essa funcionalidade permite ao usuário visualizar informações relacionadas aos projetos, espaços, eventos, museus, bibliotecas, agentes, e também informações nacionais, estaduais e municipais relacionadas a cultura.
+**Visualizar indicadores:** Essa funcionalidade permite ao usuário visualizar informações relacionadas aos projetos, espaços, eventos, museus, bibliotecas, agentes.
  
 ## 6. Requisitos não funcionais
 --------------------------------
