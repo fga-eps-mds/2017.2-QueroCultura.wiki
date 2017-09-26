@@ -203,7 +203,7 @@ Exemplo errado:
 
 Exemplo correto:
 
-    if((name == 'Lira' and age == 10)or(name == 'Jessica' and age == 8)):
+    if((name == 'Lira' and age == 10) or (name == 'Jessica' and age == 8)):
 
  Exemplo errado:
 
