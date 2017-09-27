@@ -65,10 +65,7 @@ Na última reunião com o cliente, tínhamos planejado apresentar a proposta e d
 |UC08|Visualizar indicadores de Museus|
 |UC09|Visualizar indicadores de Bibliotecas|
 |UC10|Visualizar indicadores de Agentes Culturais|
-|UC11|Visualizar indicadores nacionais|
-|UC12|Visualizar indicadores estaduais|
-|UC13|Visualizar indicadores municipais|
-|UC14|UC14: Visualizar indicadores mistos|
+|UC11|Visualizar indicadores mistos|
 
 ## 6 - Matriz de rastreabilidade
 
@@ -101,7 +98,4 @@ Na última reunião com o cliente, tínhamos planejado apresentar a proposta e d
 |**UC08**|x | | |x |x | | |
 |**UC09**|x |X| | | | | |
 |**UC10**|x | | | | |X| |
-|**UC11**|x | | | | || |
-|**UC12**|x |X| | | | | |
-|**UC13**|x | | | | | | |
-|**UC14**|x | |x | | | | |
+|**UC11**|x | |x | | | | |
