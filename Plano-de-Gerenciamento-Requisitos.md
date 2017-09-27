@@ -1,3 +1,8 @@
+| Data | Versão | Descrição | Autor |
+|:----:|:------:|:---------:|:-----:|
+| 02/09/2017 | 1.0 | Primeira versão completa do documento | Josué Nascimento da Silva |
+
+
 ## 1 - Introdução
 
 Este documento tem como objetivo descrever como será gerenciado os requisitos do projeto quero cultura
