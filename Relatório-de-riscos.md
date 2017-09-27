@@ -29,6 +29,8 @@ __Impacto:__ Alto
 
 __Descrição do risco:__ Neste caso ocorreu atraso na definição do escopo por parte do cliente. Isso ocorreu devido a indecisão e o choque entre os tipos de metodologia do cliente(Ágil) e a disciplina (RUP), ou seja, não havia nenhum interesse, por parte do cliente, nas documentações produzidas. Esse segundo problema surgiu por falta de conhecimento em como a disciplina é organizada. Todo essa situação gerou atraso no cronograma e principalmente o levantamento ,definição do escopo e validação dos requisitos como descritos [aqui](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Rastreabilidade-de-Requisitos)
 
+__Resposta:__ Mitigar
+
 __Ação adotada:__ Como no planejamento o impacto e prioridade para este risco são altas,  a decisão foi de explicitar para o cliente mais detalhes sobre a disciplina e as necessidades da equipe. Neste novo acordo foi decidido por uma comunicação mais tradicional e menos ágil como estava acontecendo. 
 
 
@@ -39,11 +41,12 @@ __Resultado:__ Essa nova abordagem com o cliente e os requisitos permitiu  que a
 
 __Categoria na EAR:__ Tecnologia
 
-
 __Impacto:__ Muito Alto
 
 __Descrição do risco:__ A equipe de desenvolvimento apresentar
 deficiência técnica quanto ao uso da tecnologia adotada.
+
+__Resposta:__ Mitigar
 
 __Ação Adotada__: A equipe de gerencia manteve-se sempre proximo da 
 da equipe de desenvolvimento. Realizando dojos de linguagem, Treinamentos
@@ -61,8 +64,10 @@ __Categoria na EAR:__ Recursos
 __Impacto:__ Muito Alto
 
 __Descrição do risco:__  Membros da equipe de GPP/MDS ficarem ausentes por muito 
-tempo sem relatar a equipe quando estarão disponiveis  para a realização 
+tempo sem relatar a equipe quando estarão disponíveis  para a realização 
 do projeto, gerando sobrecarga de trabalho aos demais membros restantes
+
+__Resposta:__ Prevenir
 
 __Ação Adotada:__ A equipe de GPP primeiramente buscou manter-se coesa para que os membros não se tornassem ausentes e sim integrados. Quanto a MDS, a equipe de GPP manteve reuniões periódicas e quando necessário individuais, para sempre ter um feedback da produtividade de cada membro da equipe de MDS.
 Os membros que se ausentaram, foram feitas reuniões não oficiais e muitas vezes não presenciais para poder entender o motivo da ausência e tentar reintegrar o membro ao desenvolvimento.
@@ -82,6 +87,8 @@ __Descrição do risco:__ A existencia de uma má comunicação entre a equipe d
 e a equipe de desenvolvimento pode resultar em falta de alinhamento quanto ao 
 projeto e também resultar em atrasos no projeto.
 
+__Resposta:__ Prevenir 
+
 __Ação Adotada:__ A equipe de GPP optou pelo uso de ferramentas que auxiliassem 
 na realização de uma boa comunicação levando em consideração as necessidades da equipe. A gerencia de comunicação pode ser encontrada [aqui](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o) 
 
@@ -96,6 +103,8 @@ __Impacto:__ Alto
 __Descrição do risco:__ Caso o durante a execução do projeto o escopo não se estabilize.
 impossibilitando uma baseline bem definida para elaboração do projeto, dificultando o entendimento
 da equipe de desenvolvimento dos requisitos da aplicação. 
+
+__Resposta:__ Mitigar
 
 __Ação Adotada:__  Buscamos uma abordagem modular na arquitetura da aplicação para visualizar clique [aqui](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Arquitetura#5-vis%C3%B5es-arquiteturais) 
 
@@ -112,6 +121,8 @@ __Impacto:__ Médio
 
 __Descrição do risco:__ A arquitetura do software for mal desenvolvida 
 
+__Resposta:__ Mitigar
+
 __Ação Adotada:__ Foram realizados [treinamentos](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Execu%C3%A7%C3%A3o-dos-treinamentos)  de arquitetura, orientação a objetos
 e de linguagem 
 
@@ -125,6 +136,8 @@ __Categoria na EAR:__ Segurança
 __Impacto:__ Médio
 
 __Descrição do risco:__ Houver perda de equipamentos da equipe
+
+__Resposta:__ Aceitar
 
 __Ação Adotada:__ Nenhuma ação adotada
 
@@ -140,8 +153,10 @@ __Impacto:__ Médio
 __Descrição do risco:__ O mau levantamento de estimativas pode levar a definições
 de prazos errôneas e com baixa confiabilidade.
 
+__Resposta:__ Mitigar
+
 __Ação Adotada:__ A partir do momento em que foi detectada baixa confiabilidade das
-estimativas, nossa equipe utilizou uma técnica que chamamos de "estimativa das estimativas".
+estimativas, nossa equipe utilizou uma técnica que chamamos de ["estimativa das estimativas"](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Custos).
 Essa técnica consiste em cada membro da equipe de gerência fazer sua própria estimativa
 para cada atividade, fazemos uma média com as estimativas dos membros e discutimos se o valor
 final é valido ou não.
@@ -153,6 +168,7 @@ __Categoria na EAR:__ Qualidade
 
 __Descrição:__ O produto de software ter uma baixa qualidade 
 
+__Resposta:__ Mitigar
 
 __Ação Adotada:__ A equipe de gerencia tomou as seguintes ações para a entrega de um produto de qualidade
 [configuração de ambiente](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o), [monitoramento de desenvolvimento continuo das métricas](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Medi%C3%A7%C3%A3o-e-Analise),[folha de estilo](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Folha-de-estilo) ,[definição de refatoração de código](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Pol%C3%ADticas-de-Code-Review), [politicas de repositorio](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Pol%C3%ADticas-de-Reposit%C3%B3rio)
@@ -166,11 +182,13 @@ __Resultado:__ Produto que respeita todas as especificações de qualidade citad
 
 __Categoria na EAR:__ Tecnologia
 
-
 __Impacto:__ Médio
+
 
 __Descrição do risco:__ Por conta do tema do projeto ser focado em *Data Science*, houve
 certa dificuldade no desenvolvimento das features do software.
+
+__Resposta:__ Mitigar
 
 __Ação Adotada:__ A equipe de gerência percebeu que a equipe de desenvolvimento estava
 com dificuldade de entender o que de fato desenvolveriam e como desenvolveriam, foi então
@@ -191,6 +209,8 @@ __Impacto:__ Médio
 __Descrição do risco:__ Alguns bugs, na API que estamos utilizando, foram encontrados e
 provocaram um pequeno atraso no desenvolvimento.
 
+__Resposta:__ Mitigar
+
 __Ação Adotada:__ Entramos em contato com a equipe que desenvolveu e mantém a API, para informar
 os bugs e se possível consertá-los.
 
@@ -200,8 +220,9 @@ __Resultados:__ Os bugs não foram resolvidos, mas a equipe da API nos deu uma s
 
 __Categoria na EAR:__ Requisitos
 
-
 __Impacto:__ Médio
+
+__Resposta:__ Mitigar
 
 __Descrição do risco:__ Por conta da abordagem que o cliente utilizou, surgiu um atraso na definição
 de um escopo.
