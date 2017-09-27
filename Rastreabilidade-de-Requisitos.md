@@ -1,3 +1,10 @@
+| Data | Versão | Descrição | Autor |
+|:----:|:------:|:---------:|:-----:|
+| 23/09/2017 | 1.0 | Primeira versão completa do documento | Josué Nascimento da Silva |
+| 25/09/2017 | 1.1 | Adicionando Aplicação das Técnicas de Elicitação | Rodrigo Oliveira |
+
+
+
 Histórico de Revisão
 
 
