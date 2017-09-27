@@ -9,6 +9,7 @@
 * [Contatos](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/wiki/Contatos)
 * [Atas de Reunião](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Atas-de-Reuni%C3%A3o)
 * [Post mortem](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Post-mortem)
+* [Acesse a plataforma](http://104.131.0.49:8000)
 
 ## **Gerência de Projeto**
 
