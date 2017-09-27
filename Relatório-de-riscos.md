@@ -49,18 +49,12 @@ __Descrição do risco:__  Membros da equipe de GPP/MDS ficarem ausentes por mui
 tempo sem relatar a equipe quando estarão disponiveis  para a realização 
 do projeto, gerando sobrecarga de trabalho aos demais membros restantes
 
-__Ação Adotada:__ A equipe de GPP primeiramente manteve-se o mais coesa possivel
-para que os membros não estarem ausentes e estarem sempre integrados
-uns com os outros, quanto a MDS, a equipe de GPP manteve reuniões periodicas para
-sempre ter um feedback quanto a produtividade de cada membro da equipe de MDS
-os membros que aconteceram de se ausentar, foram marcadas reuniões não oficiais
-e muitas vezes não presenciais para poder entender o motivo da ausencia e tentar
-reentregar o membro ao desenvolvimento.
+__Ação Adotada:__ A equipe de GPP primeiramente buscou manter-se coesa para que os membros não se tornassem ausentes e sim integrados. Quanto a MDS, a equipe de GPP manteve reuniões periódicas e quando necessário individuais, para sempre ter um feedback da produtividade de cada membro da equipe de MDS.
+Os membros que se ausentaram, foram feitas reuniões não oficiais e muitas vezes não presenciais para poder entender o motivo da ausência e tentar reintegrar o membro ao desenvolvimento.
+Alguns membros de acordo com suas grades horárias obtidas no [planejamento de recursos humanos](), foram monitorados com maior foco durante as reuniões e alinhamentos da equipe pela falta de horários disponíveis de trabalho.
 
-__Resultados:__ A equipe de GPP/MDS no geral se manteve coesa e ficaram sempre proximas
-existindo apenas um caso isolado de um membro de mds que se manteve boa parte do projeto
-ausente se apresentando apenas algumas vezes e contribuindo muito pouco pro desenvolvimento
-do projeto
+__Resultados:__ A equipe de GPP/MDS no geral se manteve coesa e mantiveram-se próximos. Existindo apenas um membro de MDS que se manteve ausente apesar das tentativas de reintegração, como se esperava através das poucas disponibilidades de horário e motivação, se apresentando apenas algumas vezes e contribuindo muito pouco pro desenvolvimento do projeto.
+Uma surpresa encontrada para nosso planejamento de disponibilidades foi o membro com a menor disponibilidade de horários se tornar um dos mais produtivos da equipe de desenvolvimento, contrariando nossas expectativas.
 
 ## 2.4. RN04
 
