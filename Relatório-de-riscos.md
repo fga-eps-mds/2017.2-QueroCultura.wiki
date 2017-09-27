@@ -2,19 +2,25 @@
 |:----:|:------:|:---------:|:-----:|
 | 25/09/2017 | 1.0 | Primeira versão do documento | Hugo Neves de Carvalho |
 | 26/09/2017 | 1.1 | Adicionando alguns riscos | Rodrigo Oliveira|
+|26/09/2017|1.2| Adicionando todos os riscos restantes| Josué Nascimento da Silva
+|27/09/2017|1.3| Adicionando atributos dos riscos| Josué Nascimento da Silva
 
 # Sumário
 
 1. [Introdução](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Relat%C3%B3rio-de-riscos#1-introdu%C3%A7%C3%A3o)
 2. [Riscos Negativos](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Relat%C3%B3rio-de-riscos#2-riscos-negativos)
-    * 2.1. [RN01](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Relat%C3%B3rio-de-riscos#21-rn01)
-    * 2.2. [RN02](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Relat%C3%B3rio-de-riscos#22-rn02)
-    * 2.3. [RN03](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Relat%C3%B3rio-de-riscos#23-rn03)
-    * 2.4. [RN04](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Relat%C3%B3rio-de-riscos#24-rn04)
-    * 2.5. [RN08](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Relat%C3%B3rio-de-riscos#25-rn08)
-    * 2.6. [RN10](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Relat%C3%B3rio-de-riscos#26-rn10)
-    * 2.7. [RN11](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Relat%C3%B3rio-de-riscos#27-rn11)
-    * 2.1. [RN12](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Relat%C3%B3rio-de-riscos#28-rn12)
+    * 2.1.  [RN01](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Relat%C3%B3rio-de-riscos#21-rn01)
+    * 2.2.  [RN02](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Relat%C3%B3rio-de-riscos#22-rn02)
+    * 2.3.  [RN03](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Relat%C3%B3rio-de-riscos#23-rn03)
+    * 2.4.  [RN04](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Relat%C3%B3rio-de-riscos#24-rn04)
+    * 2.5.  [RN05](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Relat%C3%B3rio-de-riscos/_edit#25-rn05)
+    * 2.6.  [RN06](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Relat%C3%B3rio-de-riscos/_edit#26-rn06)
+    * 2.7.  [RN07](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Relat%C3%B3rio-de-riscos/_edit#27-rn07)
+    * 2.8.  [RN08](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Relat%C3%B3rio-de-riscos/_edit#28-rn08)
+    * 2.9.  [RN09](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Relat%C3%B3rio-de-riscos/_edit#29-rn09)
+    * 2.10. [RN10](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Relat%C3%B3rio-de-riscos/_edit#210-rn10)
+    * 2.11. [RN11](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Relat%C3%B3rio-de-riscos/_edit#211-rn11)
+    * 2.12. [RN12](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Relat%C3%B3rio-de-riscos/_edit#212-rn12)
 
 ## 1. Introdução
   Este relatório tem como objetivo explicitar a aplicação do planejamento nos riscos ocorridos durante o projeto. Para maior clareza serão utilizados os IDs estabelecidos no [Plano de Gerenciamento de Riscos](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Riscos).
