@@ -8,7 +8,7 @@
 2. [Relato](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Relat%C3%B3rio-de-Riscos#2-relato)
     * 2.1. [Definição de escopo](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Relat%C3%B3rio-de-Riscos#21-defini%C3%A7%C3%A3o-de-escopo)
     * 2.2. [Outras fases do projeto](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Relat%C3%B3rio-de-Riscos#22-outras-fases-do-projeto)
-    * 2.3. []()
+    * 2.3. [Sentimentos quanto a execução do projeto](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Post-mortem#23-sentimentos-quanto-a-execu%C3%A7%C3%A3o-do-projeto)
 3. [Conclusão](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Relat%C3%B3rio-de-Riscos#3-conclus%C3%A3o)
 
 
