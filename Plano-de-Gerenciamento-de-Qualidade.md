@@ -81,7 +81,7 @@ levando em consideração os objetivos da equipe de GPP/MDS
 
 * **Definir Questões e Hipótese:**
   Nesta Atividade com base nos objetivos, são definidos as questões a
-serem respondidas com medidas e os possiveis resultados esperados hipotese
+serem respondidas com medidas e os possíveis resultados esperados hipótese
 
 * **Definir métricas**
 Definição de métricas que serão colhidas e que também serão usadas
@@ -91,7 +91,6 @@ para responder as questões definidas
      - Definição formal de medições diretas
      - descrição de medições diretas
      - Definir possíveis resultados
-     - Definir o momento de coleta
      - Definir o momento de coleta
      - Definir ferramentas de coleta
 
@@ -117,7 +116,6 @@ para responder as questões definidas
 [clique aqui para ampliar](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-QueroCultura/processo_medicao4.png)
 
 ### 3.2.1.5 Atividades da fase de Interpretação
-
 
 
 * **Sessão de feedback:**
