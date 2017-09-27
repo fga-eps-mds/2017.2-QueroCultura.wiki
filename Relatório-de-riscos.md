@@ -239,3 +239,15 @@ passamos para outra fase do processo.
 
 __Resultados:__ Faltou um alinhamento sobre a visão do projeto em alguns momentos pela equipe e o escopo
 do projeto ficou meio genérico.
+
+
+## 3. Riscos inesperados
+
+Os riscos inesperados, foram os riscos que estavam fora do planejamento inicial do projeto, e foram identificados ao longo da execução do projeto
+
+__1.Risco:__ Dependência de MDS em relação a GPP para produzir o código:
+As ações tomada com treinamentos para melhor capacitação de MDS, gerou uma dependência em que MDS onde a produtividade só era maior quando havia alguém de GPP próximo, em muitos momentos não ouve produção de código devido a impossibilidade de GPP está presente, com isso existiu atraso no desenvolvimento do código 
+
+
+__2.Risco:__ Dificuldade da configuração do Dockers com o mongoDB
+A configuração do container para uso do mongoDB atrasou bastante o desenvolvimento, pois o método que efetuava a conexão não especificava qual era o host, com isso a conexão chamava por padrão o 'localhost', sendo que deveria invocar como host o container 'mongo'. A equipe de GPP e a equipe de MDS demoram muito para chegar a uma solução, resultando no atraso do desenvolvimento
