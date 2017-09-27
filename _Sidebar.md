@@ -24,7 +24,6 @@
     * [Execução dos treinamentos](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Execu%C3%A7%C3%A3o-dos-treinamentos)
 * [Comunicação](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o)
 * [Custos](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/wiki/Plano-de-Gerenciamento-de-Custos)
-* [Aquisições](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/wiki/Plano-de-Gerenciamento-de-Aquisi%C3%A7%C3%B5es)
 * [Qualidade](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/wiki/Plano-de-Gerenciamento-de-Qualidade)
     * [Relatório de Medição e Análise](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/wiki/Medição-e-Analise)
     * [Políticas de Code Review](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Pol%C3%ADticas-de-Code-Review)
