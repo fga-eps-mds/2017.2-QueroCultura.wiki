@@ -118,7 +118,7 @@ __Descrição:__ O produto de software ter uma baixa qualidade
 
 
 __Ação Adotada:__ A equipe de gerencia tomou as seguintes ações para a entrega de um produto de qualidade
-[configuração de ambiente](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o), [monitoramento de desenvolvimento continuo das métricas](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Medi%C3%A7%C3%A3o-e-Analise), [definição de refatoração de código](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Pol%C3%ADticas-de-Code-Review), [politicas de repositorio](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Pol%C3%ADticas-de-Reposit%C3%B3rio)
+[configuração de ambiente](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o), [monitoramento de desenvolvimento continuo das métricas](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Medi%C3%A7%C3%A3o-e-Analise),[folha de estilo](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Folha-de-estilo) ,[definição de refatoração de código](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Pol%C3%ADticas-de-Code-Review), [politicas de repositorio](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Pol%C3%ADticas-de-Reposit%C3%B3rio)
 
 
 
