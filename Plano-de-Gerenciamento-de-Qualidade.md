@@ -47,10 +47,11 @@ ao contexto das disciplina de GPP/MDS
 
 ## 3.1 Processo geral de medição
 
-[[images/processo1.png| height = 800px |width = 1000px]]]
+![](![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-QueroCultura/processo_medicao.png)
+
 ### 3.2.1 Processo fase de Planejamento
 
-[[images/processo.png| height = 400px |width = 1000px]]
+![](![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-QueroCultura/processo_medicao.png)
 
 ### 3.2.1.2 Atividades da fase de planejamento
 
