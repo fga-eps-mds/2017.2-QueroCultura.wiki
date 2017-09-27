@@ -48,3 +48,6 @@ Para os casos de atraso na entrega, a tarefa em questão deverá ser replanejada
 | 29/09/2017 e 30/09/2017 | 4 | Release 1 |
 
 ## 4. Cronograma
+
+Acompanhamento das versões do cronograma podem ser encontradas [aqui](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Cronograma)
+
