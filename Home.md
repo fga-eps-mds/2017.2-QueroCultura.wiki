@@ -1,6 +1,7 @@
 <p align="center">
 [[images/logo_tamanho1.png]]
 </p>
+
 ## Sobre o Mapas Culturais do Ministério da Cultura
 
 O Mapa da Cultura é um espaço para integrar e dar visibilidade para projetos, artistas, espaços, eventos culturais e seus produtores. Ele é a principal base de informações e indicadores do Ministério da Cultura, se constituindo o pilar principal do SNIIC.
