@@ -32,5 +32,12 @@ Já estávamos bastante atrasados no cronograma, já tinham se passado 3 semanas
 
 Por conta dos atrasos na definição de escopo, demoramos a definir as tecnologias utilizadas e por consequência alguns treinamentos atrasaram também. Isto fez com que tivéssemos que definir tudo de maneira rápida, sem muito tempo para pensar nas possibilidades. Além disso, vale ressaltar que nossa equipe possuía horários bastante conflitantes, sendo possível uma reunião presencial, com todos os membros somente as quartas-feiras.
 
+## 2.3. Sentimentos quanto a execução do projeto
+
+Por Josué:
+
+Esse sentimento de que sempre estamos atrasados, que a execução do processo está constantemente fora do cronograma, de que tudo ta pegando e até o extintor que você usa pra apagar o incêndio também está em chamas, esse é o sentimento que compartilho  até o momento, espero que até a execução final do projeto eu não estar em chamas. 
+[[images/gpp_unb.jpg]]
+
 # 3. Conclusão
 Fomos bastante prejudicados pela definição de escopo conturbada, porém devíamos ter gerenciado melhor os riscos, tentado algumas abordagens diferentes em alguns aspectos. A equipe de gerência tentou ao máximo passar confiança para a equipe de desenvolvimento, sempre mantendo a calma, porém houve uma certa onda de desânimo na equipe por conta dos problemas que ocorreram.
