@@ -38,7 +38,7 @@ Tendo em vista a falta de domínio de alguns dos membros da equipe sobre as tecn
 ### 4.1 Planejamento de Encontros
 O tamanho da equipe foi fator decisivo para o planejamento das reuniões presenciais, pois quanto maior o número de pessoas, maior a probabilidade de horários conflitantes e compromissos marcados. Assim, foi necessário encontrar quais os horários seriam ótimos para a equipe.
 
-Realizamos a coleta das [grades horárias](https://docs.google.com/spreadsheets/d/15ZyrgpYGCWcVUYzxBWXbxLTDM13ruzTrd_diUMhLLJA/edit?usp=sharing) da equipe e uma sobreposição de todas elas separadas em blocos de 2 horas para todos os dias da semana das 8h às 22h, de forma que fosse possível identificar os horários com maior número de disponibilidades, onde seriam realizados os treinamentos e alinhamentos mais decisivos.
+Realizou-se a coleta das [grades horárias](https://docs.google.com/spreadsheets/d/15ZyrgpYGCWcVUYzxBWXbxLTDM13ruzTrd_diUMhLLJA/edit?usp=sharing) da equipe e uma sobreposição de todas elas separadas em blocos de 2 horas para todos os dias da semana das 8h às 22h, de forma que fosse possível identificar os horários com maior número de disponibilidades, onde seriam realizados os treinamentos e alinhamentos mais decisivos.
 
 <p align="center" text-align="center">[[images/rh-images/grades-somadas.png]]</p>
 
