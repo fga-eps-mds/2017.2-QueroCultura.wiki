@@ -35,16 +35,16 @@ Para os casos de atraso na entrega, a tarefa em questão deverá ser replanejada
 ### 3.1 Principais Marcos
 | Data | Iteração | Atividade |
 | :---: | :---: | :---: |
-| xxxxx | 1 | Definir Tema de Atuação |
-| xxxxx | 1 | Termo de Abertura de Projeto |
-| xxxxx | 2 | Documento de Arquitetura |
-| xxxxx | 2 | Elaborar Cronograma |
-| xxxxx | 3 | Especificação de Caso de Uso |
-| xxxxx | 3 | Especificação de Caso de Teste |
-| xxxxx | 4 | Desenvolvimento de UC 01 |
-| xxxxx | 4 | Desenvolvimento de UC 02 |
-| xxxxx | 4 | Desenvolvimento de UC 03 |
-| xxxxx | 4 | Publicação da aplicação |
+| 15/08/17 | 1 | Definir Tema de Atuação |
+| 15/08/17 | 1 | Termo de Abertura de Projeto |
+| 01/09/17 | 2 | Documento de Arquitetura |
+| 29/08/17 | 2 | Elaborar Cronograma |
+| 23/08/17 | 3 | Especificação de Caso de Uso |
+| 11/09/17 | 3 | Especificação de Caso de Teste |
+| 08/09/17 | 4 | Desenvolvimento de UC 01 |
+| 08/09/17 | 4 | Desenvolvimento de UC 02 |
+| 08/09/17 | 4 | Desenvolvimento de UC 03 |
+| 23/09/17 | 4 | Publicação da aplicação |
 | 29/09/2017 e 30/09/2017 | 4 | Release 1 |
 
 ## 4. Cronograma
