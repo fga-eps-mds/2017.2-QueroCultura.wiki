@@ -1,3 +1,11 @@
+| Data | Versão | Descrição | Autor |
+|:----:|:------:|:---------:|:-----:|
+| 04/09/2017 | 1.0 | Abertura do documento |Josué Nascimento da Silva |
+|05/09/2017|1.1| Adicionando processo de medição|Josué Nascimento da Silva|
+|26/09/2017|1.2.|Atualização do processo de medição| Josué Nascimento da Silva|
+|27/09/2017|1.3|Mudança das Imagens do processo|Rodrigo Oliveira|
+
+
 
 # Plano de qualidade
 
