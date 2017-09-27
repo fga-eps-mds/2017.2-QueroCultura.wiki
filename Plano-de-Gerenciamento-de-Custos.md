@@ -19,7 +19,7 @@ Para estimarmos os custos de cada atividade será utilizada a técnica de 3 pont
 
 Este processo permite através da experiência e do conhecimento diminuir as incertezas e riscos relacionados aos custos, as atividades e do projeto.
 
-Para aprimorar a precisão deste planejamento, serão coletadas estimativas individualmente para cada membro da equipe de Gestão de Portifólio e Projetos (GPP), utilizando então a média do grupo para representar as estimativas do grupo para os custos e duração de cada atividade.
+Para aprimorar a precisão deste planejamento, serão coletadas estimativas individualmente para cada membro da equipe de Gestão de Portifólio e Projetos (GPP), utilizando então uma média para representar as estimativas do grupo para os custos e duração de cada atividade.
 
 A estimativa de duração das atividades será calculada utilizando a <b>PERT</b> (Técnica de Revisão e Avaliação de Programa), através da fórmula : </p>
 
