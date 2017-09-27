@@ -46,6 +46,6 @@ As reuniões acontecerão de duas formas presenciais e online
 
 |Envolvidos|Comunicação|
 |:----:|:------:|
-|Nitai/Minc|É feita via Telegram e reuniões presencias |
+|Nitai|É feita via Telegram e reuniões presencias |
 |Professora Carla Rocha|Durante as aulas e os artefatos produzidos|
 |Caches|É feita nos horarios de monitoria e reuniões agendadas|
