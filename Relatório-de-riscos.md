@@ -38,7 +38,7 @@ __Descrição do risco:__ Neste caso ocorreu atraso na definição do escopo por
 
 __Resposta:__ Mitigar
 
-__Ação adotada:__ Como no planejamento o impacto e prioridade para este risco são altas,  a decisão foi de explicitar para o cliente mais detalhes sobre a disciplina e as necessidades da equipe. Neste novo acordo foi decidido por uma comunicação mais tradicional e menos ágil como estava acontecendo. 
+__Ação adotada:__ Como no planejamento o impacto e prioridade para este risco são altas,  a decisão foi de explicitar para o cliente mais detalhes sobre a disciplina e as necessidades da equipe. Neste novo acordo foi decidido por uma comunicação mais tradicional e menos ágil como estava acontecendo, para cumprirmos as exigências da disciplina e manter o valor agregado ao cliente. 
 
 
 __Resultado:__ Essa nova abordagem com o cliente e os requisitos permitiu  que a equipe amadurecesse tecnicamente para enfrentar a adaptabilidade ágil e manter-se dentro da metodologia proposta da disciplina. 
@@ -55,13 +55,13 @@ deficiência técnica quanto ao uso da tecnologia adotada.
 
 __Resposta:__ Mitigar
 
-__Ação Adotada__: A equipe de gerencia manteve-se sempre proximo da 
+__Ação Adotada__: A equipe de gerência manteve-se sempre proximo da 
 da equipe de desenvolvimento. Realizando dojos de linguagem, Treinamentos
 e pareamentos entre GPP e MDS para melhorar a produtividade e para que a equipe de desenvolvimento 
 alcançar um melhor desempenho. os treinamentos oferecidos podem ser vistos [aqui](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Execu%C3%A7%C3%A3o-dos-treinamentos)
 
-__Resultados:__ As ações tomadas ajudaram mds a ter um melhor desempenho, porem
-acabou por gerar certa dependência de GPP para desenvolver 
+__Resultados:__ As ações tomadas ajudaram mds a ter um melhor desempenho, porém
+acabou gerando certa dependência da equipe de desenvolvimento com GPP. 
 
 ## 2.3. RN03
 
@@ -90,14 +90,14 @@ __Categoria na EAR:__ Comunicação
 
 __Impacto:__ Médio
 
-__Descrição do risco:__ A existencia de uma má comunicação entre a equipe de gerencia
+__Descrição do risco:__ A existencia de uma má comunicação entre a equipe de gerência
 e a equipe de desenvolvimento pode resultar em falta de alinhamento quanto ao 
 projeto e também resultar em atrasos no projeto.
 
 __Resposta:__ Prevenir 
 
 __Ação Adotada:__ A equipe de GPP optou pelo uso de ferramentas que auxiliassem 
-na realização de uma boa comunicação levando em consideração as necessidades da equipe. A gerencia de comunicação pode ser encontrada [aqui](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o) 
+na realização de uma boa comunicação levando em consideração as necessidades da equipe. A gerência de comunicação pode ser encontrada [aqui](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o) 
 
 ## 2.5 RN05
 
@@ -113,9 +113,9 @@ da equipe de desenvolvimento dos requisitos da aplicação.
 
 __Resposta:__ Mitigar
 
-__Ação Adotada:__  Buscamos uma abordagem modular na arquitetura da aplicação para visualizar clique [aqui](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Arquitetura#5-vis%C3%B5es-arquiteturais) 
+__Ação Adotada:__  Buscamos adotar uma abordagem modular na arquitetura da aplicação, que pudesse se adaptar a novos requisitos e torna-se as funcionalidades coesas e com baixo acoplamento. Para visualizar a descrição arquitetural clique [aqui](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Arquitetura#5-vis%C3%B5es-arquiteturais) 
 
-__Resultado:__ Um projeto modular com baixo acoplamento e alto coesão.
+__Resultado:__ Um projeto modular com baixo acoplamento e alta coesão.
 
 
 ## 2.6 RN06
@@ -130,10 +130,10 @@ __Descrição do risco:__ A arquitetura do software for mal desenvolvida
 
 __Resposta:__ Mitigar
 
-__Ação Adotada:__ Foram realizados treinamentos  de [arquitetura](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Execu%C3%A7%C3%A3o-dos-treinamentos#assunto-documento-de-arquitetura), [orientação a objetos](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Relat%C3%B3rio-de-riscos/_edit#212-rn12)
+__Ação Adotada:__ Foram realizados treinamentos  de [arquitetura](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Execu%C3%A7%C3%A3o-dos-treinamentos#assunto-documento-de-arquitetura), [Orientação à Objetos](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Relat%C3%B3rio-de-riscos/_edit#212-rn12)
 e de [linguagem](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Execu%C3%A7%C3%A3o-dos-treinamentos#assunto-pythondjango) 
 
-__Resultado:__ A arquitetura foi bem implementada 
+__Resultado:__ A arquitetura foi bem implementada pela equipe de desenvolvimento sem muita interferência de GPP. 
 
 ## 2.7 RN07
 
@@ -146,9 +146,9 @@ __Descrição do risco:__ Houver perda de equipamentos da equipe
 
 __Resposta:__ Aceitar
 
-__Ação Adotada:__ Nenhuma ação adotada
+__Ação Adotada:__ Marcar reuniões durante o dia na faculdade, e após as 18h apenas através de Hangouts.
 
-__Resultado:__ Nenhum
+__Resultado:__ Ninguém perdeu nenhum equipamento.
 
 ## 2.8. RN08
 
@@ -177,7 +177,7 @@ __Descrição:__ O produto de software ter uma baixa qualidade
 
 __Resposta:__ Mitigar
 
-__Ação Adotada:__ A equipe de gerencia tomou as seguintes ações para a entrega de um produto de qualidade
+__Ação Adotada:__ A equipe de gerência tomou as seguintes ações para a entrega de um produto de qualidade
 [configuração de ambiente](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o), [monitoramento de desenvolvimento continuo das métricas](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Medi%C3%A7%C3%A3o-e-Analise),[folha de estilo](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Folha-de-estilo) ,[definição de refatoração de código](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Pol%C3%ADticas-de-Code-Review), [politicas de repositorio](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Pol%C3%ADticas-de-Reposit%C3%B3rio)
 
 
@@ -197,8 +197,7 @@ certa dificuldade no desenvolvimento das features do software.
 
 __Resposta:__ Mitigar
 
-__Ação Adotada:__ A equipe de gerência percebeu que a equipe de desenvolvimento estava
-com dificuldade de entender o que de fato desenvolveriam e como desenvolveriam, foi então
+__Ação Adotada:__ A equipe de gerência percebeu dificuldades da equipe de desenvolvimento para compreender o escopo e como desenvolver a solução proposta, foi então
 que realizamos algumas [reuniões](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Atas-de-Reuni%C3%A3o) presenciais, para esclarecimento e desenvolvimento, aos sábados
 com ambas equipes juntas.
 
@@ -241,21 +240,6 @@ passamos para outra fase do processo.
 __Resultados:__ Faltou um alinhamento sobre a visão do projeto em alguns momentos pela equipe e o escopo
 do projeto ficou meio genérico.
 
-## 2.13 RN13
-
-__Categoria na EAR:__ Tecnologia
-
-__Impacto:__ Alto
-
-__Resposta:__ Prevenir
-
-__Descrição do risco:__ Problemas de conflitos em versões diferentes de sistemas operacionais e das ferramentas utilizadas.
-
-__Ação Adotada:__ Utilizar a ferramenta Dockers para padronizar os ambientes de desenvolvimento.
-
-__Resultados:__ Houveram certos problemas com a utilização do MongoDB com o Dockers, onde não era possível
-o Django se conectar ao banco de dados, mas após dois dias, a equipe conseguiu resolver o problema e o 
-restante do desenvolvimento foi executado sem mais problemas de ambiente.
 
 ## 3. Riscos inesperados
 
