@@ -5,7 +5,7 @@ Para que este objetivo seja alcançado é necessário, estabelecer rastreabilida
 
 ## 2 - Requisitos
 
-Dentro do contexto do projeto os requisitos serão classificados em 5 níveis de rastreabilidade, sendo eles: , Necessidades e Não-Funcionais e por fim Casos de Uso.
+Dentro do contexto do projeto os requisitos serão classificados em 3 níveis de rastreabilidade, sendo eles: , Necessidades e Não-Funcionais e por fim Casos de Uso.
 
 Ao chegar no nivel dos casos de uso é possível notar que cada UC define uma sequência de ações realizadas pelo sistema e que produzem um resultado de valor observável para determinado ator.
 
