@@ -1,6 +1,6 @@
 # Execução dos treinamentos
 
-Abaixo apresentam-se os treinamentos executados com suas respectivas necessidades e dados da seua realização
+Abaixo apresentam-se os treinamentos executados com suas respectivas necessidades e dados da sua realização
 
 ### Assunto: MVC e OO
 * Necessidade: Mitigar o risco de problemas com orientação a objetos e arquitetura durante o desenvolvimento.
@@ -13,7 +13,7 @@ Abaixo apresentam-se os treinamentos executados com suas respectivas necessidade
 * Presencial: sim
 
 ### Assunto: RUP
-* Necessidade: 
+* Necessidade: Expor e sanar dúvidas sobre o processo de desenvolvimento, explorar suas fases e artefatos com objetivo de orientar a equipe de desenvolvimento.
 * Encontro: 2º
 * Data: 21-08
 * Descrição: O processo RUP, suas fases e artefatos
@@ -23,7 +23,7 @@ Abaixo apresentam-se os treinamentos executados com suas respectivas necessidade
 * Presencial: não
 
 ### Assunto: Git e Github
-* Necessidade: 
+* Necessidade: Garantir domínio da equipe sobre funções básicas e recorrentes no fluxo de desenvolvimento utilizando o GitHub
 * Encontro: 3º
 * Data: 23-08
 * Descrição: Controle de versão com GIT e Github
@@ -33,7 +33,7 @@ Abaixo apresentam-se os treinamentos executados com suas respectivas necessidade
 * Presencial: sim
 
 ### Assunto: Wiki e documentos
-* Necessidade:
+* Necessidade: Orientar a escrita e documentação na wiki do repositório.
 * Encontro: 4º
 * Data: 25-08
 * Descrição: Contribuindo com a wiki
@@ -43,7 +43,7 @@ Abaixo apresentam-se os treinamentos executados com suas respectivas necessidade
 * Presencial: sim
 
 ### Assunto: Documento de Visão
-* Necessidade:
+* Necessidade: Esclarecer os objetivos do documento para orientar a criação do mesmo. 
 * Encontro: 5º
 * Data: 28-08
 * Descrição: A Visão do projeto e o documento de visão
@@ -53,7 +53,7 @@ Abaixo apresentam-se os treinamentos executados com suas respectivas necessidade
 * Presencial: não
 
 ### Assunto: Python/Django
-* Necessidade:
+* Necessidade: Conhecimento das tecnologias por parte de todos os desenvolvedores.
 * Encontro: 6º
 * Data: 30-08
 * Descrição: Criando uma aplicação com Django Framework
@@ -63,7 +63,7 @@ Abaixo apresentam-se os treinamentos executados com suas respectivas necessidade
 * Presencial: sim
 
 ### Assunto: Documento de Arquitetura
-* Necessidade:
+* Necessidade: Esclarecer os objetivos do documento e sua realização.
 * Encontro: 7º
 * Data: 30-08
 * Descrição: Conceitos de Arquitura
@@ -74,6 +74,7 @@ Abaixo apresentam-se os treinamentos executados com suas respectivas necessidade
 
 
 ### Assunto: Python/Django
+* Necessidade: Conhecimento das tecnologias por parte de todos os desenvolvedores
 * Encontro: 8º
 * Data: 01-09
 * Descrição: Praticando Python e Django
@@ -83,7 +84,7 @@ Abaixo apresentam-se os treinamentos executados com suas respectivas necessidade
 * Presencial: não
 
 ### Assunto: Casos de uso
-* Necessidade:
+* Necessidade: Esclarecer a crição e especificação de casos de uso.
 * Encontro: 9º
 * Data: 01-09
 * Descrição: Criação e especificando de casos usos
@@ -93,7 +94,7 @@ Abaixo apresentam-se os treinamentos executados com suas respectivas necessidade
 * Presencial: não
 
 ### Assunto: Docker/Docker Compose
-* Necessidade:
+* Necessidade: Configuração do ambiente de desenvolvimento e aprendizado do uso da ferramenta.
 * Encontro: 10º
 * Data: 06-09
 * Descrição: Conheceitos de Docker e Docker Compose, instalação e uso
@@ -103,7 +104,7 @@ Abaixo apresentam-se os treinamentos executados com suas respectivas necessidade
 * Presencial: sim
 
 ### Assunto: Testes de software
-* Necessidade:
+* Necessidade: Adquirir conhecimento sobre as ferramentas e realização de testes.
 * Encontro: 11º
 * Data: 20-09
 * Descrição: Iniciando com testes em Pyhton

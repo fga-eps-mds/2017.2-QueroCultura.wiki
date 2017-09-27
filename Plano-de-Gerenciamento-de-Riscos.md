@@ -118,58 +118,58 @@ Após a documentação dos riscos, eles devem ser avaliados quanto seu *impacto*
 
 |ID| Impacto | Probabilidade | Prioridade | Estratégia | Responsável | Monitoramento | Resposta |
 |:--:|:-------:|:-------------:|:----------:|:----------:|:-----------:|:------------:|:-------:|
-|RN01|Alto|Média|Alta|Mitigar|Pablo|Estar sempre atento aos prazos da disciplina|Tentar guiar o cliente da melhor maneira possível|
+|RN01|Alto|Média|Alta|Mitigar|Equipe de GPP|Estar sempre atento aos prazos da disciplina|Tentar guiar o cliente da melhor maneira possível|
 
 
 |ID| Impacto | Probabilidade | Prioridade | Estratégia | Responsável |Monitoramento|Resposta|
 |:--:|:-------:|:-------------:|:----------:|:----------:|:-----------:|:------------:|:-------:|
-|RN02|Muito Alto|Média|Muito Alta|Mitigar|Josué|Verificar a quantidade de horas, dos membros de gerência, dedicadas a atividades de capacitação|Indicar a ajuda dos coachs para a equipe de desenvolvimento|
+|RN02|Muito Alto|Média|Muito Alta|Mitigar|Equipe de GPP|Verificar a quantidade de horas, dos membros de gerência, dedicadas a atividades de capacitação|Indicar a ajuda dos coachs para a equipe de desenvolvimento|
 
 |ID| Impacto | Probabilidade | Prioridade | Estratégia | Responsável |Monitoramento|Resposta|
 |:--:|:-------:|:-------------:|:----------:|:----------:|:-----------:|:------------:|:-------:|
-|RN03|Muito Alto|Média|Muito Alta|Prevenir|Jeferson|Verificar a presença em reuniões e vídeo-chamadas| Manter um nível de conhecimento parelho entre todos os integrantes, de maneira que minimize a perda de um membro|
+|RN03|Muito Alto|Média|Muito Alta|Prevenir|Equipe de GPP|Verificar a presença em reuniões e vídeo-chamadas| Manter um nível de conhecimento parelho entre todos os integrantes, de maneira que minimize a perda de um membro|
 
 |ID| Impacto | Probabilidade | Prioridade | Estratégia | Responsável |Monitoramento|Resposta|
 |:--:|:-------:|:-------------:|:----------:|:----------:|:-----------:|:------------:|:-------:|
-|RN04|Médio|Média|Média|Mitigar|Josué|Assegurar que todos os membros estejam nos canais de comunicação|Manter a comunicação de acordo com o plano de gerenciamento de comunicação|
+|RN04|Médio|Média|Média|Mitigar|Equipe de GPP|Assegurar que todos os membros estejam nos canais de comunicação|Manter a comunicação de acordo com o plano de gerenciamento de comunicação|
 
 |ID| Impacto | Probabilidade | Prioridade | Estratégia | Responsável |Monitoramento|Resposta|
 |:-:|:-------:|:-------------:|:----------:|:----------:|:-----------:|:------------:|:-------:|
-|RN05|Alto|Média|Alta|Aceitar|Hugo|Manter sempre contato com o cliente, assegurando a validação do escopo|Acatar as mudanças requeridas pelo cliente, mas sempre seguindo o plano de gerenciamento de escopo|
+|RN05|Alto|Média|Alta|Aceitar|Equipe de GPP|Manter sempre contato com o cliente, assegurando a validação do escopo|Acatar as mudanças requeridas pelo cliente, mas sempre seguindo o plano de gerenciamento de escopo|
 
 |ID| Impacto | Probabilidade | Prioridade | Estratégia | Responsável |Monitoramento|Resposta|
 |:--:|:-------:|:-------------:|:----------:|:----------:|:-----------:|:------------:|:-------:|
-|RN06|Médio|Média|Média|Mitigar|Hugo|Verificar se todos os membros estão alinhados a respeito da arquitetura do sistema|Manter o documento de arquitetura atualizado e entedido pela equipe de desenvolvimento|
+|RN06|Médio|Média|Média|Mitigar|Equipe de GPP|Verificar se todos os membros estão alinhados a respeito da arquitetura do sistema|Manter o documento de arquitetura atualizado e entedido pela equipe de desenvolvimento|
 
 |ID| Impacto | Probabilidade | Prioridade | Estratégia | Responsável |Monitoramento|Resposta|
 |:--:|:-------:|:-------------:|:----------:|:----------:|:-----------:|:------------:|:-------:|
-|RN07|Médio|Baixa|Baixa|Prevenir|Rodrigo|Acompanhar se os equipamentos dos membros forem roubados ou extraviados|Priorização de reuniões diurnas ou remotas|
+|RN07|Médio|Baixa|Baixa|Prevenir|Equipe de GPP|Acompanhar se os equipamentos dos membros forem roubados ou extraviados|Priorização de reuniões diurnas ou remotas|
 
 |ID| Impacto | Probabilidade | Prioridade | Estratégia | Responsável |Monitoramento|Resposta|
 |:--:|:-------:|:-------------:|:----------:|:----------:|:-----------:|:------------:|:-------:|
-|RN08|Médio|Médio|Médio|Mitigar|Pablo|Acompanhar se os prazos reais estão próximos dos estimados|Reestimar futuros prazos e alocamentos com base nos passados|
+|RN08|Médio|Médio|Médio|Mitigar|Equipe de GPP|Acompanhar se os prazos reais estão próximos dos estimados|Reestimar futuros prazos e alocamentos com base nos passados|
 
 |ID| Impacto | Probabilidade | Prioridade | Estratégia | Responsável |Monitoramento|Resposta|
 |:--:|:-------:|:-------------:|:----------:|:----------:|:-----------:|:------------:|:-------:|
-|RN09|Médio|Alta|Alta|Prevenir|Rodrigo|Monitorar as métricas definidas|Sugerir alterações com base nas métricas|
+|RN09|Médio|Alta|Alta|Prevenir|Equipe de GPP|Monitorar as métricas definidas|Sugerir alterações com base nas métricas|
 
 |ID| Impacto | Probabilidade | Prioridade | Estratégia | Responsável |Monitoramento|Resposta|
 |:--:|:-------:|:-------------:|:----------:|:----------:|:-----------:|:------------:|:-------:|
-|RN10|Médio|Alta|Alta|Mitigar|Jeferson|Monitorar o grau de entendimento da equipe sobre o tema do projeto|Promover reuniões gerais para esclarecimentos|
+|RN10|Médio|Alta|Alta|Mitigar|Equipe de GPP|Monitorar o grau de entendimento da equipe sobre o tema do projeto|Promover reuniões gerais para esclarecimentos|
 
 |ID| Impacto | Probabilidade | Prioridade | Estratégia | Responsável |Monitoramento|Resposta|
 |:--:|:-------:|:-------------:|:----------:|:----------:|:-----------:|:----------:|:-----:|
-|RN11|Médio|Média|Média|Transferir|Josué|Monitorar bugs da API utilizada|Informar aos desenvolvedores da API|
+|RN11|Médio|Média|Média|Transferir|Equipe de GPP|Monitorar bugs da API utilizada|Informar aos desenvolvedores da API|
 
 |ID| Impacto | Probabilidade | Prioridade | Estratégia | Responsável |Monitoramento|Resposta|
 |:--:|:-------:|:-------------:|:----------:|:----------:|:-----------:|:---------:|:------:|
-|RN12|Médio|Baixa|Baixa|Aceitar|Pablo|Verificar os prazos da disciplina para definição de escopo|Fazer reuniões de brainstorming|
+|RN12|Médio|Baixa|Baixa|Aceitar|Equipe de GPP|Verificar os prazos da disciplina para definição de escopo|Fazer reuniões de brainstorming|
 
 ### 4.2.2. Riscos Positivos
 
 |ID| Impacto | Probabilidade | Prioridade | Estratégia | Responsável |Monitoramento|Resposta|
 |:--:|:-------:|:-------------:|:----------:|:----------:|:-----------:|:--------:|:-------:|
-|RP01|Médio|Baixa|Baixa|Aceitar|Pablo|Acompanhar interesse do cliente|Utilizar um abiente de fácil replicação usando a ferramenta Dockers|
+|RP01|Médio|Baixa|Baixa|Aceitar|Equipe de GPP|Acompanhar interesse do cliente|Utilizar um abiente de fácil replicação usando a ferramenta Dockers|
 
 # 5. Análise qualitativa dos Riscos
 A análise qualitativa dos riscos consiste no processo de priorização de riscos para que seja possível relaciona-los com a sua probabilidade de ocorrência e impacto. Com a sua aplicação os gerentes do projeto podem reduzir o nível de incerteza e focar os ricos de alta prioridade. Essa análise é vista nas tabelas definidas anteriormente.

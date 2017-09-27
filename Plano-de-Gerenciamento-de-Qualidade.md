@@ -81,29 +81,20 @@ levando em consideração os objetivos da equipe de GPP/MDS
 
 * **Definir Questões e Hipótese:**
   Nesta Atividade com base nos objetivos, são definidos as questões a
-serem respondidas com medidas e os possiveis resultados esperados hipotese
+serem respondidas com medidas e os possíveis resultados esperados hipótese
 
 * **Definir métricas**
 Definição de métricas que serão colhidas e que também serão usadas
 para responder as questões definidas
 
-* E**Subprocesso Definir Planos:**
-
-Nesta atividade de Definir os planos, são definidos os planos de GQM,
-medição e analise
-
-  * **GQM:** O plano de GQM contem os objetivos, questões, metricas e HIpotese
-definidas nos passo anteriores.
-
- * **Medição:** O plano de medição prove:
+ * **Plano de medição :** O plano de medição prove:
      - Definição formal de medições diretas
      - descrição de medições diretas
      - Definir possíveis resultados
      - Definir o momento de coleta
-     - Definir o momento de coleta
      - Definir ferramentas de coleta
 
-* **Analise:** simula a interpretação dos dados de acordo com GQM da medição
+* **Plano de Analise :** simula a interpretação dos dados de acordo com GQM da medição
   acontecer
 
 ### 3. 2 .2 Processo fase de Coleta
@@ -125,7 +116,6 @@ definidas nos passo anteriores.
 [clique aqui para ampliar](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-QueroCultura/processo_medicao4.png)
 
 ### 3.2.1.5 Atividades da fase de Interpretação
-
 
 
 * **Sessão de feedback:**

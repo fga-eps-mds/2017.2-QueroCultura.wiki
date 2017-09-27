@@ -55,18 +55,18 @@ Outro fator importante levantado pelo planejamento de horários foi a quantidade
 ### 4.2. Planejamento de treinamento e capacitação
 Os membros com o papel de gestor possuem a responsabilidade de elaborar treinamentos e dojôs para os demais integrantes da equipe. Os treinamentos são planejados para acontecer em encontros presenciais ou em vídeo conferências nos horários mais adequados, cada qual com uma tecnologia ou processo como assunto, sendo os mais importantes preferêncialmente presenciais. A duração planejada é de 1:30h, além desse tempo os membros da equipe se encontram disponíveis em tempo integral para solucionar dúvidas e fornecer ajuda. Apresenta-se abaixo o planejamento do projeto para capacitação dos recursos humanos para que obtenham as habilidades necessárias para o êxito do projeto.
 
-|Encontro|Assunto|Descrição|Responsável|
-|--|---|---------|-----------|
-|1º|Git e Github|Controle de versão com GIT e Github|Rodrigo Oliveira Campos|
-|2º|RUP|O processo RUP, suas fases e artefatos|Josué Nascimento|
-|3º|MVC|A arquitetura MVC|Pablo Diego Silva da Silva|
-|4º|Doc. de Visão|A Visão do projeto e o documento de visão|Josué Nascimento|
-|5º|Python/Django|Criando uma aplicação com Django Framework|Hugo neves de Carvalho|
-|6º|Doc. de Arquitetura|Conceitos de Arquitura|Josué Nascimento|
-|7º|Python/Django|Praticando Python e Django|Hugo neves de Carvalho|
-|8º|Casos de uso|Criação e especificando de casos usos|Josué Nascimento|
-|9º|Docker/Docker Compose|Conheceitos de Docker e Docker Compose, instalação e uso|Jeferson Alves Ferreira|
-|10º|Testes de software|Iniciando com testes no framework Django|Hugo neves de Carvalho|
+|Assunto|Descrição|Responsável|
+|---|---------|-----------|
+|Git e Github|Controle de versão com GIT e Github|Rodrigo Oliveira Campos|
+|RUP|O processo RUP, suas fases e artefatos|Josué Nascimento|
+|MVC|A arquitetura MVC|Pablo Diego Silva da Silva|
+|Doc. de Visão|A Visão do projeto e o documento de visão|Josué Nascimento|
+|Python/Django|Criando uma aplicação com Django Framework|Hugo neves de Carvalho|
+|Doc. de Arquitetura|Conceitos de Arquitura|Josué Nascimento|
+|Python/Django|Praticando Python e Django|Hugo neves de Carvalho|
+|Casos de uso|Criação e especificando de casos usos|Josué Nascimento|
+|Docker/Docker Compose|Conheceitos de Docker e Docker Compose, instalação e uso|Jeferson Alves Ferreira|
+|Testes de software|Iniciando com testes no framework Django|Hugo neves de Carvalho|
 
 ## 5. Controle e Acompanhamento da equipe
 
