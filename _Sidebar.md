@@ -20,7 +20,7 @@
 * [Partes Interessadas](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/wiki/Plano-de-Gerenciamento-das-Partes-Interessadas)
 * [Requisitos](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/wiki/Plano-de-Gerenciamento-Requisitos)
     * [Rastreabilidade de Requisitos](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Rastreabilidade-de-Requisitos)
-* [Recursos Humanos](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-dos-Recusrsos-Humanos)
+* [Recursos Humanos](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos)
     * [Execução dos treinamentos](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Execu%C3%A7%C3%A3o-dos-treinamentos)
 * [Comunicação](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o)
 * [Custos](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/wiki/Plano-de-Gerenciamento-de-Custos)
