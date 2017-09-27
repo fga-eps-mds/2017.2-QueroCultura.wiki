@@ -3,7 +3,6 @@
 
 [16/08/2017<br/>](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/16-08-2017)
 [22/08/2017<br/>](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/22-08-2017)
-[23/08/2017<br/>]()
 [29/08/2017<br/>](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/29-08-2017)
 [31/08/2017<br/>](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/31-08-2017)
 [06/09/2017<br/>](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/06-09-2017)
