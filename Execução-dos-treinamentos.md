@@ -1,15 +1,113 @@
 # Execução dos treinamentos
 
-|Encontro|Data|Assunto|Descrição|Responsável|Material|
-|--|--|---|---------|-----------|-----|
-|1º|18-08|MVC e OO|A arquitetura MVC e princípios de Orientação a Objetos|Pablo Diego Silva da Silva|-|
-|2º|21-08|RUP|O processo RUP, suas fases e artefatos|Josué Nascimento|[link](https://docs.google.com/presentation/d/1o-QjF_nNxxvcAPYIotr_gLewsjDQSSYZCD5D98_PDls/edit#slide=id.p)|
-|3º|23-08|Git e Github|Controle de versão com GIT e Github|Rodrigo Oliveira Campos|[link](https://docs.google.com/presentation/d/1npeQvf0Qzu2eF9AprF9yWqTt1B5G0z52wcMLtvZ9t7A/edit#slide=id.p)|
-|4º|25-08|Wiki e documentos|Contribuindo com a wiki|Pablo|-|
-|5º|28-08|Doc. de Visão|A Visão do projeto e o documento de visão|Josué Nascimento|-|
-|6º|30-08|Python/Django|Criando uma aplicação com Django Framework|Hugo neves de Carvalho|[link](https://docs.google.com/presentation/d/1CKcEzxtPY0aIS9BuPTKdhSA6hoF1iiOBMwoVLCeX_Ds/edit#slide=id.p)|
-|7º|30-08|Doc. de Arquitetura|Conceitos de Arquitura|Josué Nascimento|-|
-|8º|01-09|Python/Django|Praticando Python e Django|Hugo neves de Carvalho|-|
-|9º|01-09|Casos de uso|Criação e especificando de casos usos|Josué Nascimento|-|
-|10º|06-09|Docker/Docker Compose|Conheceitos de Docker e Docker Compose, instalação e uso|Jeferson Alves Ferreira|[link](https://docs.google.com/presentation/d/1mco3NqHlTalvm3iSnhBE1rHj8EnrTRgdcNY_JcTgEy0/edit#slide=id.g267b73cdcc_3_18)|
-|11º|20-09|Testes de software|Iniciando com testes em Pyhton|Hugo neves de Carvalho|-|
+Abaixo apresentam-se os treinamentos executados com suas respectivas necessidades e dados da seua realização
+
+### Assunto: MVC e OO
+* Necessidade: Mitigar o risco de problemas com orientação a objetos e arquitetura durante o desenvolvimento.
+* Encontro: 1º
+* Data: 18-08
+* Descrição: A arquitetura MVC e princípios de Orientação a Objetos
+* Responsável: Pablo Diego Silva da Silva
+* Material: - 
+* Duração: 1:30h
+* Presencial: sim
+
+### Assunto: RUP
+* Necessidade: 
+* Encontro: 2º
+* Data: 21-08
+* Descrição: O processo RUP, suas fases e artefatos
+* Responsável: Josué Nascimento
+* Material: [link](https://docs.google.com/presentation/d/1o-QjF_nNxxvcAPYIotr_gLewsjDQSSYZCD5D98_PDls/edit#slide=id.p)
+* Duração: 1:30h
+* Presencial: não
+
+### Assunto: Git e Github
+* Necessidade: 
+* Encontro: 3º
+* Data: 23-08
+* Descrição: Controle de versão com GIT e Github
+* Responsável: Rodrigo Oliveira Campos
+* Material: [link](https://docs.google.com/presentation/d/1npeQvf0Qzu2eF9AprF9yWqTt1B5G0z52wcMLtvZ9t7A/edit#slide=id.p)
+* Duração: 1:30h
+* Presencial: sim
+
+### Assunto: Wiki e documentos
+* Necessidade:
+* Encontro: 4º
+* Data: 25-08
+* Descrição: Contribuindo com a wiki
+* Responsável: Pablo
+* Material: -
+* Duração: 1:30h
+* Presencial: sim
+
+### Assunto: Documento de Visão
+* Necessidade:
+* Encontro: 5º
+* Data: 28-08
+* Descrição: A Visão do projeto e o documento de visão
+* Responsável: Josué Nascimento
+* Material: -
+* Duração: 1:30h
+* Presencial: não
+
+### Assunto: Python/Django
+* Necessidade:
+* Encontro: 6º
+* Data: 30-08
+* Descrição: Criando uma aplicação com Django Framework
+* Responsável: Hugo neves de Carvalho
+* Material: [link](https://docs.google.com/presentation/d/1CKcEzxtPY0aIS9BuPTKdhSA6hoF1iiOBMwoVLCeX_Ds/edit#slide=id.p)
+* Duração: 1:30h
+* Presencial: sim
+
+### Assunto: Documento de Arquitetura
+* Necessidade:
+* Encontro: 7º
+* Data: 30-08
+* Descrição: Conceitos de Arquitura
+* Responsável: Josué Nascimento
+* Material: -
+* Duração: 1:30h
+* Presencial: não
+
+
+### Assunto: Python/Django
+* Encontro: 8º
+* Data: 01-09
+* Descrição: Praticando Python e Django
+* Responsável: Hugo neves de Carvalho
+* Material: -
+* Duração: 1:30h
+* Presencial: não
+
+### Assunto: Casos de uso
+* Necessidade:
+* Encontro: 9º
+* Data: 01-09
+* Descrição: Criação e especificando de casos usos
+* Responsável: Josué Nascimento
+* Material: -
+* Duração: 1:30h
+* Presencial: não
+
+### Assunto: Docker/Docker Compose
+* Necessidade:
+* Encontro: 10º
+* Data: 06-09
+* Descrição: Conheceitos de Docker e Docker Compose, instalação e uso
+* Responsável: Jeferson Alves Ferreira
+* Material: [link](https://docs.google.com/presentation/d/1mco3NqHlTalvm3iSnhBE1rHj8EnrTRgdcNY_JcTgEy0/edit#slide=id.g267b73cdcc_3_18)
+* Duração: 1:30h
+* Presencial: sim
+
+### Assunto: Testes de software
+* Necessidade:
+* Encontro: 11º
+* Data: 20-09
+* Descrição: Iniciando com testes em Pyhton
+* Responsável: Hugo neves de Carvalho
+* Material: -
+* Duração: 1:30h
+* Presencial: sim
