@@ -4,6 +4,7 @@
 | 26/09/2017 | 1.1 | Adicionando alguns riscos | Rodrigo Oliveira|
 |26/09/2017|1.2| Adicionando todos os riscos restantes| Josué Nascimento da Silva
 |27/09/2017|1.3| Adicionando atributos dos riscos| Josué Nascimento da Silva
+|28/09/2017|1.3| Adicionando riscos não planejados| Josué Nascimento da Silva
 
 # Sumário
 
