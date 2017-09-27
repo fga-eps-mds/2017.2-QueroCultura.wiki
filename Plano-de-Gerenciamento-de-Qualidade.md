@@ -47,11 +47,13 @@ ao contexto das disciplina de GPP/MDS
 
 ## 3.1 Processo geral de medição
 
-![](![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-QueroCultura/processo_medicao.png)
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-QueroCultura/processo_medicao.png)
+[clique aqui para ampliar](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-QueroCultura/processo_medicao.png)
 
 ### 3.2.1 Processo fase de Planejamento
 
-![](![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-QueroCultura/processo_medicao.png)
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-QueroCultura/processo_medicao1.png)
+[clique aqui para ampliar](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-QueroCultura/processo_medicao1.png)
 
 ### 3.2.1.2 Atividades da fase de planejamento
 
@@ -67,7 +69,9 @@ para a atividade de medição
 ### 3.2.2 Processo fase de Definição
 
 
-[[images/precesso2.png| height = 500px |width = 1000px]]
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-QueroCultura/processo_medicao2.png)
+[clique aqui para ampliar](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-QueroCultura/processo_medicao2.png)
+
 ### 3.2.1.3 Atividades da fase de Definição
 
 * **Definir objetivos**
@@ -104,7 +108,8 @@ definidas nos passo anteriores.
 
 ### 3. 2 .2 Processo fase de Coleta
 
-[[images/processo5.png| height = 300px |width = 800px]]
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-QueroCultura/processo_medicao3.png)
+[clique aqui para ampliar](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-QueroCultura/processo_medicao3.png)
 
 ### 3.2.1.4 Atividades da fase de Coleta
 
@@ -116,7 +121,9 @@ definidas nos passo anteriores.
 
 ### 3. 2 .2 Processo fase de Interpretação
 
-[[images/preocesso3.png| height = 300px |width = 800px]]
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-QueroCultura/processo_medicao4.png)
+[clique aqui para ampliar](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-QueroCultura/processo_medicao4.png)
+
 ### 3.2.1.5 Atividades da fase de Interpretação
 
 
