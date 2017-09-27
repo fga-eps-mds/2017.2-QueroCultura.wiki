@@ -36,7 +36,7 @@ Por conta dos atrasos na definição de escopo, demoramos a definir as tecnologi
 
 Por Josué:
 
-Esse sentimento de que sempre estamos atrasados, que a execução do processo está constantemente fora do cronograma, de que tudo ta pegando e até o extintor que você usa pra apagar o incêndio também está em chamas, esse é o sentimento que compartilho  até o momento, espero que até a execução final do projeto eu não estar em chamas. 
+Esse sentimento de que sempre estamos atrasados, que a execução do processo está constantemente fora do cronograma, de que tudo ta pegando fogo e até o extintor que você usa pra apagar o incêndio também está em chamas, esse é o sentimento que compartilho  até o momento, espero que até a execução final do projeto eu não esteja em chamas. 
 [[images/gpp_unb.jpg]]
 
 # 3. Conclusão
