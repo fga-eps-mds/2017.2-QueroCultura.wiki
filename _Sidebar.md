@@ -3,9 +3,10 @@
 
 ## **Sobre**
 * [Visão Geral](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/wiki)
+* [Políticas do Repositório](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Pol%C3%ADticas-de-Reposit%C3%B3rio)
 * [Lincença](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/blob/master/LICENSE)
+* [Notas sobre a Release](https://github.com/fga-gpp-mds/2017.2-QueroCultura/blob/devel/RELEASE.md)
 * [Contatos](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/wiki/Contatos)
-* [Políticas de Repositório](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Pol%C3%ADticas-de-Reposit%C3%B3rio)
 * [Atas de Reunião](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Atas-de-Reuni%C3%A3o)
 * [Post mortem](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Post-mortem)
 
