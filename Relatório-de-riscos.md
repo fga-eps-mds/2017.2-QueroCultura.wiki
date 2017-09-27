@@ -240,6 +240,22 @@ passamos para outra fase do processo.
 __Resultados:__ Faltou um alinhamento sobre a visão do projeto em alguns momentos pela equipe e o escopo
 do projeto ficou meio genérico.
 
+## 2.13 RN13
+
+__Categoria na EAR:__ Tecnologia
+
+__Impacto:__ Alto
+
+__Resposta:__ Prevenir
+
+__Descrição do risco:__ Problemas de conflitos em versões diferentes de sistemas operacionais e das ferramentas utilizadas.
+
+__Ação Adotada:__ Utilizar a ferramenta Dockers para padronizar os ambientes de desenvolvimento.
+
+__Resultados:__ Houveram certos problemas com a utilização do MongoDB com o Dockers, onde não era possível
+o Django se conectar ao banco de dados, mas após dois dias, a equipe conseguiu resolver o problema e o 
+restante do desenvolvimento foi executado sem mais problemas de ambiente.
+
 
 ## 3. Riscos inesperados
 
