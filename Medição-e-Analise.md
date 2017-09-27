@@ -1,3 +1,10 @@
+| Data | Versão | Descrição | Autor |
+|:----:|:------:|:---------:|:-----:|
+| 25/09/2017 | 1.0 | Abertura do Documento | Josué Nascimento da Silva |
+
+
+
+
 # 1.Plano de Medição
 Utilizamos para o processo de medição o framework Goal Question Metric(GQM). A abordagem GQM baseia-se na idéia de especificar primeiro os objetivos da medição para então fazer o acompanhamento desses objetivos com os dados que o definem. Abaixo, apresentam-se os objetivos de medição.
 
