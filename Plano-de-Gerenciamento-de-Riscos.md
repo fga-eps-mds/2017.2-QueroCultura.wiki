@@ -167,6 +167,10 @@ Após a documentação dos riscos, eles devem ser avaliados quanto seu *impacto*
 |:--:|:-------:|:-------------:|:----------:|:----------:|:-----------:|:---------:|:------:|
 |RN12|Médio|Baixa|Baixa|Aceitar|Equipe de GPP|Verificar os prazos da disciplina para definição de escopo|Fazer reuniões de brainstorming|
 
+|ID| Impacto | Probabilidade | Prioridade | Estratégia | Responsável |Monitoramento|Resposta|
+|:--:|:-------:|:-------------:|:----------:|:----------:|:-----------:|:---------:|:------:|
+|RN13|Alto|Média|Alta|Prevenir|Equipe de GPP|Acompanhar problemas relatados pela equipe de desenvolvimento|Utilizar a ferramenta Dockers para padronizar o ambiente de desenvolvimento e deploy|
+
 ### 4.2.2. Riscos Positivos
 
 |ID| Impacto | Probabilidade | Prioridade | Estratégia | Responsável |Monitoramento|Resposta|
