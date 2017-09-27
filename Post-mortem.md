@@ -41,4 +41,5 @@ Esse sentimento de que sempre estamos atrasados, que a execução do processo es
 [[images/gpp_unb.jpg]]
 
 # 3. Conclusão
-Fomos bastante prejudicados pela definição de escopo conturbada, porém devíamos ter gerenciado melhor os riscos, tentado algumas abordagens diferentes em alguns aspectos. A equipe de gerência tentou ao máximo passar confiança para a equipe de desenvolvimento, sempre mantendo a calma, porém houve uma certa onda de desânimo na equipe por conta dos problemas que ocorreram.
+Fomos bastante prejudicados pela definição de escopo conturbada, porém devíamos ter gerenciado melhor os riscos das negociações com o cliente, tentado algumas abordagens diferentes em alguns aspectos de escopo e metodologia, sendo menos flexiveis e mais incisivos com os requisitos, pois este talvez tenha sido nosso maior risco encontrado que acabou atrasando a baseline de concepção. 
+A equipe de gerência tentou ao máximo passar confiança para a equipe de desenvolvimento, sempre mantendo a calma e buscando sanar dúvidas, porém houve uma certa onda de desânimo generalizado na equipe por conta dos problemas que ocorreram durante a fase inicial do projeto, que provavelmente afetou a postura de MDS e os tornou mais dependentes e reativos nas próximas atividades do projeto.
