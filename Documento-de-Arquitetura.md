@@ -24,6 +24,7 @@ Data|Versão|Descrição|Autor(es)
 26/09/2017 | 2.9 | Atualização no diagrama de casos de uso | Lucas Siqueira Rodrigues
 26/09/2017 | 3.0 | Atualização da descrição de casos de uso | Matheus Rodrigues do Nascimento
 26/09/2017 | 3.1 | Melhoria do texto do tópico Visão lógica | Lucas Pereira de Andrade Macêdo
+27/09/2017 | 3.2 | Atualizações do tópico visões arquiteturais | Cleber José de Castro Júnior
 
 ## Sumário
 1. [**Introdução**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Arquitetura#1-introdu%C3%A7%C3%A3o)
@@ -148,6 +149,9 @@ Descrição da distribuição das camadas do MVT e da nossa "API Connection" nos
 Pode ocorrer reutilização de código entre os apps do sistema, no entanto existem poucas semelhanças entre o código de requisição e geração da maioria dos indicadores, além do que, nossa intenção é manter o acoplamento entre os apps o mais baixo possível e alta coesão, para que a implementação de um não seja pré-requisito ao funcionamento de outro nos permitindo futuras ampliações do sistema sem grandes alterações nas funcionalidades já implementadas, tendo em vista que a plataforma Mapas Culturais trabalha com instâncias municipais que crescem em número a cada dia, sendo dificíl prever as abstrações futuras para novos indicadores.
 
 O mapa de atualizações será uma excessão ao padrão dos outros apps pois ele tem como requisito representar com pontos temporários novos registros ou atualizações que ocorram na plataforma Mapas Culturais do Ministério da Cultura. Tendo em vista tal requisito, exclusivamente para o mapa teremos uma controller Javascript e Ajax, que fará requisições de verificação nos registros da plataforma Mapas Culturais em pequenos intervalos de tempo passando dados diretamente para camada Template. Assim, o mapa representará um fluxo de tempo real simulado com algum pequeno delay das reais alterações da plataforma MinC.
+
+### 5.3. Diagrama de Classes
+[[images/classDiagran.png]]
 
 ## 6. Referências bibliográficas 
 --------------------------------------------------
