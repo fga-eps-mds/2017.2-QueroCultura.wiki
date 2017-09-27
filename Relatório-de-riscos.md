@@ -129,8 +129,8 @@ __Descrição do risco:__ A arquitetura do software for mal desenvolvida
 
 __Resposta:__ Mitigar
 
-__Ação Adotada:__ Foram realizados [treinamentos](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Execu%C3%A7%C3%A3o-dos-treinamentos)  de arquitetura, orientação a objetos
-e de linguagem 
+__Ação Adotada:__ Foram realizados treinamentos  de [arquitetura](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Execu%C3%A7%C3%A3o-dos-treinamentos#assunto-documento-de-arquitetura), [orientação a objetos](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Relat%C3%B3rio-de-riscos/_edit#212-rn12)
+e de [linguagem](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Execu%C3%A7%C3%A3o-dos-treinamentos#assunto-pythondjango) 
 
 __Resultado:__ A arquitetura foi bem implementada 
 
