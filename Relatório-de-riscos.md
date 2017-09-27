@@ -250,9 +250,9 @@ __Resposta:__ Prevenir
 
 __Descrição do risco:__ Problemas de conflitos em versões diferentes de sistemas operacionais e das ferramentas utilizadas.
 
-__Ação Adotada:__ Utilizar a ferramenta Dockers para padronizar os ambientes de desenvolvimento.
+__Ação Adotada:__ Utilizar a ferramenta Docker para padronizar os ambientes de desenvolvimento e evitar problemas de versionamento.
 
-__Resultados:__ Houveram certos problemas com a utilização do MongoDB com o Dockers, onde não era possível
+__Resultados:__ Houveram certos problemas com a utilização do MongoDB com o Docker, onde não era possível
 o Django se conectar ao banco de dados, mas após dois dias, a equipe conseguiu resolver o problema e o 
 restante do desenvolvimento foi executado sem mais problemas de ambiente.
 
@@ -265,7 +265,7 @@ __1.Risco:__ **Dependência de MDS em relação a GPP para produzir o código:**
 As ações tomada com treinamentos para melhor capacitação de MDS, gerou uma dependência em que MDS onde a produtividade só era maior quando havia alguém de GPP próximo, em muitos momentos não ouve produção de código devido a impossibilidade de GPP está presente, com isso existiu atraso no desenvolvimento do código. 
 
 
-__2.Risco:__ **Dificuldade da configuração do Dockers com o mongoDB:**
+__2.Risco:__ **Dificuldade da configuração do Docker com o mongoDB:**
 A configuração do container para uso do mongoDB atrasou bastante o desenvolvimento, pois o método que efetuava a conexão não especificava qual era o host, com isso a conexão chamava por padrão o 'localhost', sendo que deveria invocar como host o container 'mongo'. A equipe de GPP e a equipe de MDS demoram muito para chegar a uma solução, resultando no atraso do desenvolvimento.
 
 __3.Risco:__ **Problema na implementação dos teste:**
