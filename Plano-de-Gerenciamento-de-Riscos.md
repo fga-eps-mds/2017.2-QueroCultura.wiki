@@ -105,6 +105,7 @@ Para a documentação dos riscos, foram definidos 5 atributos, sendo eles o *ID*
 |RN10|houver dificuldade no desenvolvimento|do tema do projeto|atraso no cronograma|1.2.Tecnologia|
 |RN11|houver problemas no desenvolvimento|de bugs na API utilizada|software com grande quantidade de bugs|1.2.Tecnologia|
 |RN12|houver dificuldade na concepção do projeto|de escopo pequeno|atraso no cronograma|1.1. Requisitos|
+|RN13|houver problemas de versionamento de ferramentas|de má configuração de ambiente|atraso no desenvolvimento|1.2. Tecnologia|
 
 ### 4.1.2. Riscos Positivos
 
