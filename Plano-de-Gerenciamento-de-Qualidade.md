@@ -87,15 +87,7 @@ serem respondidas com medidas e os possiveis resultados esperados hipotese
 Definição de métricas que serão colhidas e que também serão usadas
 para responder as questões definidas
 
-* E**Subprocesso Definir Planos:**
-
-Nesta atividade de Definir os planos, são definidos os planos de GQM,
-medição e analise
-
-  * **GQM:** O plano de GQM contem os objetivos, questões, metricas e HIpotese
-definidas nos passo anteriores.
-
- * **Medição:** O plano de medição prove:
+ * **Plano de medição :** O plano de medição prove:
      - Definição formal de medições diretas
      - descrição de medições diretas
      - Definir possíveis resultados
@@ -103,7 +95,7 @@ definidas nos passo anteriores.
      - Definir o momento de coleta
      - Definir ferramentas de coleta
 
-* **Analise:** simula a interpretação dos dados de acordo com GQM da medição
+* **Plano de Analise :** simula a interpretação dos dados de acordo com GQM da medição
   acontecer
 
 ### 3. 2 .2 Processo fase de Coleta
