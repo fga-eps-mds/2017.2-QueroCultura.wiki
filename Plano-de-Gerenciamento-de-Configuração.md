@@ -12,7 +12,7 @@ Obtiva-se com este documento orientar a todos que buscam contribuir com o reposi
 
 
 ## 2 - Itens de configuração
-Serão tratados como itens de configuração para este projeto o **código** e a **documetação** que o acompanha. Descrimina-se abaixo os itens de configuração para os quais fará-se a manutenção e gerenciamento.
+Serão tratados como itens de configuração para este projeto o **código** e a **documentação** que o acompanha. Descrimina-se abaixo os itens de configuração para os quais faremos a manutenção e gerenciamento.
 * **Documento**: Arquivo de texto contendo planejamentos, descrição do produto e projeto, relatos de reunião ou do fluxo de projeto.
 * **Código**: Artefato composto por um conjunto de arquivos de texto, contendo código de uma ou mais linguagens de programação ou marcação.
 
@@ -41,7 +41,7 @@ Atente ainda para os seguintes aspectos:
 * O commit deve iniciar com letras maiúsculas.
 * O commit deve iniciar com verbo no infinitivo.
 
-Caso o trabalho tenha sido realizado por mais de um autor. O commit deverá possuir a assinatura das pessoas envolvidas. Nestes casos deve-se utilizar a flag `--author` ou a opção `siggned-off-by`, de maneira que o trabalho de todos desenvolvedores possa ser reflletido por sua contribuição.
+Caso o trabalho tenha sido realizado por mais de um autor. O commit deverá possuir a assinatura das pessoas envolvidas. Nestes casos deve-se utilizar a flag `--author` ou a opção `signed-off-by`, de maneira que o trabalho de todos desenvolvedores possa ser refletido por sua contribuição.
 Como exemplo, veja as instruções:
 ```
 git commit --author
@@ -53,24 +53,26 @@ git commit -s
 ### 4.2 - Política de Branches
 O repositório possui uma branch `master`, que possui objetivo de manter a versão estável do projeto.
 Possui também uma branch para desenvolvimento chamada `devel`, cujo objetivo é manter-se atualizada.
-Desta forma nenhum commit deve ser efetuado diretamente nestas branchs. As alterações devem ser criadas inicialmente em branchs de funcionalidades, toda branch de funcionalidade deve ser criada a partir da branch devel. 
+Desta forma nenhum commit deve ser efetuado diretamente nestas branchs. As alterações devem ser criadas inicialmente em branchs de funcionalidades ou de configuração e correção, toda branch de funcionalidade deve ser criada a partir da branch devel. 
 
 A imagem a seguir, ilustra como deve ser a organização das branchs e os eventos de criação e merge.
-Como pode ser visto, após a etapa de desenvolvimento em uma branch de funcionalidade ser concluída, deve ser submetido um pull request antes do merge da mesma. O pull request deve ser conferido e se, estiver em conformidade e a build do Travis CI obter status passing, então o pull request é aceito. 
+Como pode ser visto, após a etapa de desenvolvimento em uma branch de funcionalidade ser concluída, deve ser submetido um pull request antes do merge da mesma. O pull request deve ser conferido e se, estiver em conformidade e a build do Travis CI obter status passing e as métricas atingirem o esperado do planejamento de code review, então o pull request é aceito. 
  
 [[images/gcs-images/branches.png]]
 
 ### 4.3 - Padrões para criação e uso das branches
-Deve-se criar novas branches para trabalho em casos de uso, issues ou histórias de usuário. Estas devem ser galhos da branch `devel`, e devem seguir a nomeclatura indicada abaixo, redigidas no idioma inglês. 
+Deve-se criar novas branches para trabalho em casos de uso, issues ou histórias de usuário seguindo padrão [GitFlow](https://datasift.github.io/gitflow/IntroducingGitFlow.html). Estas devem ser galhos da branch `devel`, e devem seguir a nomenclatura indicada abaixo, redigidas no idioma inglês. 
 #### 4.3.1 Padrões para Casos de Uso
-Branches de caso de uso devem seguir a convenção `cammel case` e usar o prefixo `UC`. Como exemplo, suponha o caso de uso para registrar usuário, deverá ser criada uma branch chamada `UC_RegisterUser`.
+Branches de caso de uso devem seguir a convenção `cammel case` e usar o prefixo `UC`. Como exemplo, suponha o caso de uso para registrar usuário, deverá ser criada uma branch chamada `UC_[NomeDoCasoDeUsoEmCamelCase]`.
 #### 4.3.2 Padrões para Histórias de Usuário:
-De forma semelhante ao padrão de casos de uso, o padrão de história de usuário segue a mesma convenção e obedece às mesmas orientações. Porém, deve-se adotar o prefixo us para criação, como segue: `US_RegisterUser`.
+De forma semelhante ao padrão de casos de uso, o padrão de história de usuário segue a mesma convenção e obedece às mesmas orientações. Porém, deve-se adotar o prefixo us para criação, como segue: `US_[NomeDaUSEmCamelCase]`.
+#### 4.3.3 Padrões para Correções e configuração
+Seguindo o padrão para as branchs de correção de algum defeito ou configuração de ferramentas novas, o padrão para nomenclatura será `FIX_[NomeDaCorreçãoOuConfiguracao]`
 #### 4.3.3 - Padrões para Issues
 Issues devem ser criadas para tarefas que não estejam inclusas nos casos de uso ou histórias de usuário. Caso uma issue não esteja implícita em uma história ou caso de uso e sua complexidade justifique a criação de uma nova branch, esta deve ser criada obedecendo a convenção `cammel case` com o prefixo `ISSUE` seguida de seu número. Como exemplo, suponha uma issue cujo objetivo seja corrigir a conexão com o banco de dados e seu número seja 8, uma branch para tratar esta issue teria um nome como: `ISSUE_08_FixConnectionWithDatabase`.
 
 ### 4.4 - Política de aprovação
-A aprovação dos commities serão feitos de forma automatizada. Os serviços do Travis CI, Code Climate e Landscape serão configurados nas branchs de desevolvimento. Caso falhe algum teste unitário, caso a folha de estilo não seja seguida, a build não obtenha o status desejado ou as métricas não se adequem a nossas a nossas [métricas](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Medi%C3%A7%C3%A3o-e-Analise), o commit não será aceito. A aprovação de pull requests depende, além da aprovação do Travis CI e das ferramentas de coleta de métricas, da aprovação de um desenvolvedor da equipe diferente daquele que o submeteu.
+A aprovação dos commits serão feitos de forma automatizada. Os serviços do Travis CI, Code Climate e Landscape serão configurados nas branchs de desevolvimento. Caso falhe algum teste unitário, caso a folha de estilo não seja seguida, a build não obtenha o status desejado ou as métricas não se adequem a nossas a nossas [métricas](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Medi%C3%A7%C3%A3o-e-Analise), o commit não será aceito. A aprovação de pull requests depende, além da aprovação do Travis CI e das ferramentas de coleta de métricas, da aprovação de um desenvolvedor da equipe diferente daquele que o submeteu.
 
 ## 5 - Repositório de documentação
 O repositório de documentação é encontrado na [wiki](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki) do projeto. Seu objetivo é armazenar a documentação proveniente do projeto, bem como, as práticas adotadas pela equipe de desenvolvimento. Este repositório segue especificações semelhantes ao repositório de código. Os commits devem seguir o mesmo padrão. Porém, os documentos devem ser mantidos na branch master e não há instruções a respeito da criações de novas branches.
