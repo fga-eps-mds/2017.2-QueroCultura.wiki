@@ -4,6 +4,7 @@
 |03/09/2017|1.0|Criando o documento|Jeferson Alves|
 |03/09/2017|1.1|Adicionando papéis e responsabilidades|Jeferson Alves|
 |05/09/2017|1.2|Adicionando necessidades de treinamento|Jeferson Alves|
+|06/09/2017|1.3|Planejamento de Horários| Pablo Diego |
 
 ## 1. Introdução
 Este documento possui o objetivo de aprensentar e descrever os envolvidos, seus papéis e responsabilidades. Bem como, fornecer informações do processo de recursos humanos, mobilização de pessoal e necessidades de treinamentos dos envolvidos.
@@ -33,8 +34,26 @@ Matheus Rodrigues do Nascimento| Desenvolvedor
 
 ## 4. Necessidades de Treinamento
 Tendo em vista a falta de domínio de alguns dos membros da equipe sobre as tecnologias requeridas para projeto, elaborou-se treinamentos com a intenção de disseminar o conhecimento. Os treinamentos são praticados por membros da própria equipe, que possuem conhecimento ou experiência de uso da tecnologia em questão.
-### 4.1. Planejameto de treinamento e capacitação
-Os membros com o papel de gestor possuem a responsabilidade de elaborar treinamentos e dojôs para os demais integrantes da equipe. Os treinamentos são planejados para acontecer em encontros presenciais ou em vídeo conferências, cada qual com uma tecnologia ou processo como assunto. A duração planajada é de 1:30h, além desse tempo os membros da equipe se encontram disponíveis em tempo integral para solucionar dúvidas e fornecer ajuda. Apresenta-se abaixo o planejamento do projeto para capacitação dos recursos humanos para que obtenham as habilidades necessárias para o êxito do projeto.
+
+### 4.1 Planejamento de Encontros
+O tamanho da equipe foi fator decisivo para o planejamento das reuniões presenciais, pois quanto maior o número de pessoas, maior a probabilidade de horários conflitantes e compromissos marcados. Assim, foi necessário encontrar quais os horários seriam ótimos para a equipe.
+
+Realizamos a coleta das [grades horárias](https://docs.google.com/spreadsheets/d/15ZyrgpYGCWcVUYzxBWXbxLTDM13ruzTrd_diUMhLLJA/edit?usp=sharing) da equipe e uma sobreposição de todas elas separadas em blocos de 2 horas para todos os dias da semana das 8h às 22h, de forma que fosse possível identificar os horários com maior número de disponibilidades, onde seriam realizados os treinamentos e alinhamentos mais decisivos.
+
+<p align="center" text-align="center">[[images/rh-images/grades-somadas.png]]</p>
+
+<p align="center" text-align="center">Número de Pessoas Disponíveis por Horário</p>
+
+Essa intersecção de horários mostrou que os horários mais propícios para treinamentos e realizar os alinhamentos da equipe seriam as quartas e quintas-feiras às 12h, todos os dias após as 20h e aos sábados a tarde. Ficando definido nestes então, nossos horários de trabalho conjunto.
+  
+<p align="center" text-align="center">[[images/rh-images/media-horarios.png]]</p>
+
+<p align="center" text-align="center">Total de Horas Livres para Trabalho durante a Semana</p>
+
+Outro fator importante levantado pelo planejamento de horários foi a quantidade de horários disponíveis durante a semana por cada membro, pois o planejado de esforço para cada pessoa para as disciplinas é de 10 horas semanais. Assim, membros com pouco mais de 10 horas disponíveis durante a semana, poderiam se tornar um risco para a equipe pela falta de disponibilidade e provável ausência, estes devem então ser monitorados com maior critério no planejamento de riscos. 
+
+### 4.2. Planejamento de treinamento e capacitação
+Os membros com o papel de gestor possuem a responsabilidade de elaborar treinamentos e dojôs para os demais integrantes da equipe. Os treinamentos são planejados para acontecer em encontros presenciais ou em vídeo conferências nos horários mais adequados, cada qual com uma tecnologia ou processo como assunto, sendo os mais importantes preferêncialmente presenciais. A duração planejada é de 1:30h, além desse tempo os membros da equipe se encontram disponíveis em tempo integral para solucionar dúvidas e fornecer ajuda. Apresenta-se abaixo o planejamento do projeto para capacitação dos recursos humanos para que obtenham as habilidades necessárias para o êxito do projeto.
 
 |Encontro|Assunto|Descrição|Responsável|
 |--|---|---------|-----------|
