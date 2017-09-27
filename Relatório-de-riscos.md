@@ -22,6 +22,11 @@
 ## 2. Riscos Negativos
 
 ### 2.1. RN01
+
+__Categoria na EAR:__ Cliente
+
+__Impacto:__ Alto
+
 __Descrição do risco:__ Neste caso ocorreu atraso na definição do escopo por parte do cliente. Isso ocorreu devido a indecisão e o choque entre os tipos de metodologia do cliente(Ágil) e a disciplina (RUP), ou seja, não havia nenhum interesse, por parte do cliente, nas documentações produzidas. Esse segundo problema surgiu por falta de conhecimento em como a disciplina é organizada. Todo essa situação gerou atraso no cronograma e principalmente o levantamento ,definição do escopo e validação dos requisitos como descritos [aqui](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Rastreabilidade-de-Requisitos)
 
 __Ação adotada:__ Como no planejamento o impacto e prioridade para este risco são altas,  a decisão foi de explicitar para o cliente mais detalhes sobre a disciplina e as necessidades da equipe. Neste novo acordo foi decidido por uma comunicação mais tradicional e menos ágil como estava acontecendo. 
@@ -32,8 +37,13 @@ __Resultado:__ Essa nova abordagem com o cliente e os requisitos permitiu  que a
 
 ## 2.2. RN02 
 
+__Categoria na EAR:__ Tecnologia
+
+
+__Impacto:__ Muito Alto
+
 __Descrição do risco:__ A equipe de desenvolvimento apresentar
-deficiencia tecnica quanto ao uso da tecnologia adotada.
+deficiência técnica quanto ao uso da tecnologia adotada.
 
 __Ação Adotada__: A equipe de gerencia manteve-se sempre proximo da 
 da equipe de desenvolvimento. Realizando dojos de linguagem, Treinamentos
@@ -41,9 +51,14 @@ e pareamentos entre GPP e MDS para melhorar a produtividade e para que a equipe 
 alcançar um melhor desempenho. os treinamentos oferecidos podem ser vistos [aqui](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Execu%C3%A7%C3%A3o-dos-treinamentos)
 
 __Resultados:__ As ações tomadas ajudaram mds a ter um melhor desempenho, porem
-acabou por gerar certa dependencia de GPP para desenvolver 
+acabou por gerar certa dependência de GPP para desenvolver 
 
 ## 2.3. RN03
+
+__Categoria na EAR:__ Recursos
+
+
+__Impacto:__ Muito Alto
 
 __Descrição do risco:__  Membros da equipe de GPP/MDS ficarem ausentes por muito 
 tempo sem relatar a equipe quando estarão disponiveis  para a realização 
@@ -58,6 +73,11 @@ Uma surpresa encontrada para nosso planejamento de disponibilidades foi o membro
 
 ## 2.4. RN04
 
+__Categoria na EAR:__ Comunicação
+
+
+__Impacto:__ Médio
+
 __Descrição do risco:__ A existencia de uma má comunicação entre a equipe de gerencia
 e a equipe de desenvolvimento pode resultar em falta de alinhamento quanto ao 
 projeto e também resultar em atrasos no projeto.
@@ -66,6 +86,12 @@ __Ação Adotada:__ A equipe de GPP optou pelo uso de ferramentas que auxiliasse
 na realização de uma boa comunicação levando em consideração as necessidades da equipe. A gerencia de comunicação pode ser encontrada [aqui](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o) 
 
 ## 2.5 RN05
+
+
+__Categoria na EAR:__ Requisitos
+
+
+__Impacto:__ Alto
 
 __Descrição do risco:__ Caso o durante a execução do projeto o escopo não se estabilize.
 impossibilitando uma baseline bem definida para elaboração do projeto, dificultando o entendimento
@@ -79,6 +105,11 @@ __Resultado:__ Um projeto modular com baixo acoplamento e alto coesão.
 ## 2.6 RN06
 
 
+__Categoria na EAR:__ Desempenho e confiabilidade
+
+
+__Impacto:__ Médio
+
 __Descrição do risco:__ A arquitetura do software for mal desenvolvida 
 
 __Ação Adotada:__ Foram realizados [treinamentos](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Execu%C3%A7%C3%A3o-dos-treinamentos)  de arquitetura, orientação a objetos
@@ -88,6 +119,11 @@ __Resultado:__ A arquitetura foi bem implementada
 
 ## 2.7 RN07
 
+__Categoria na EAR:__ Segurança
+
+
+__Impacto:__ Médio
+
 __Descrição do risco:__ Houver perda de equipamentos da equipe
 
 __Ação Adotada:__ Nenhuma ação adotada
@@ -95,6 +131,11 @@ __Ação Adotada:__ Nenhuma ação adotada
 __Resultado:__ Nenhum
 
 ## 2.8. RN08
+
+__Categoria na EAR:__ Estimativas
+
+
+__Impacto:__ Médio
 
 __Descrição do risco:__ O mau levantamento de estimativas pode levar a definições
 de prazos errôneas e com baixa confiabilidade.
@@ -107,6 +148,8 @@ final é valido ou não.
 
 
 ## 2.9 RN09 
+
+__Categoria na EAR:__ Qualidade
 
 __Descrição:__ O produto de software ter uma baixa qualidade 
 
@@ -121,6 +164,11 @@ __Resultado:__ Produto que respeita todas as especificações de qualidade citad
 
 ## 2.10 RN10
 
+__Categoria na EAR:__ Tecnologia
+
+
+__Impacto:__ Médio
+
 __Descrição do risco:__ Por conta do tema do projeto ser focado em *Data Science*, houve
 certa dificuldade no desenvolvimento das features do software.
 
@@ -134,6 +182,12 @@ desenvolvimento.
 
 ## 2.11 RN11
 
+
+__Categoria na EAR:__ Tecnologia
+
+
+__Impacto:__ Médio
+
 __Descrição do risco:__ Alguns bugs, na API que estamos utilizando, foram encontrados e
 provocaram um pequeno atraso no desenvolvimento.
 
@@ -143,6 +197,11 @@ os bugs e se possível consertá-los.
 __Resultados:__ Os bugs não foram resolvidos, mas a equipe da API nos deu uma solução momentânea.
 
 ## 2.12 RN12
+
+__Categoria na EAR:__ Requisitos
+
+
+__Impacto:__ Médio
 
 __Descrição do risco:__ Por conta da abordagem que o cliente utilizou, surgiu um atraso na definição
 de um escopo.
