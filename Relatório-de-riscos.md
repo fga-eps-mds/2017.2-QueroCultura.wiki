@@ -38,7 +38,7 @@ deficiencia tecnica quanto ao uso da tecnologia adotada.
 __Ação Adotada__: A equipe de gerencia manteve-se sempre proximo da 
 da equipe de desenvolvimento. Realizando dojos de linguagem, Treinamentos
 e pareamentos entre GPP e MDS para melhorar a produtividade e para que a equipe de desenvolvimento 
-alcançar um melhor desempenho. 
+alcançar um melhor desempenho. os treinamentos oferecidos podem ser vistos [aqui](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Execu%C3%A7%C3%A3o-dos-treinamentos)
 
 __Resultados:__ As ações tomadas ajudaram mds a ter um melhor desempenho, porem
 acabou por gerar certa dependencia de GPP para desenvolver 
@@ -69,7 +69,7 @@ e a equipe de desenvolvimento pode resultar em falta de alinhamento quanto ao
 projeto e também resultar em atrasos no projeto.
 
 __Ação Adotada:__ A equipe de GPP optou pelo uso de ferramentas que auxiliassem 
-na realização de uma boa comunicação levando em consideração as
+na realização de uma boa comunicação levando em consideração as necessidades da equipe. A gerencia de comunicação pode ser encontrada [aqui](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o) 
 
 ## 2.5 RN05
 
@@ -87,8 +87,8 @@ __Resultado:__ Um projeto modular com baixo acoplamento e alto coesão.
 
 __Descrição do risco:__ A arquitetura do software for mal desenvolvida 
 
-__Ação Adotada:__ Foram realizados treinamentos de arquitetura, orientação a objetos
-e de linguagem ()
+__Ação Adotada:__ Foram realizados [treinamentos](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Execu%C3%A7%C3%A3o-dos-treinamentos)  de arquitetura, orientação a objetos
+e de linguagem 
 
 __Resultado:__ A arquitetura foi bem implementada 
 
@@ -132,7 +132,7 @@ certa dificuldade no desenvolvimento das features do software.
 
 __Ação Adotada:__ A equipe de gerência percebeu que a equipe de desenvolvimento estava
 com dificuldade de entender o que de fato desenvolveriam e como desenvolveriam, foi então
-que realizamos algumas reuniões presenciais, para esclarecimento e desenvolvimento, aos sábados
+que realizamos algumas [reuniões](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Atas-de-Reuni%C3%A3o) presenciais, para esclarecimento e desenvolvimento, aos sábados
 com ambas equipes juntas.
 
 __Resultados:__ As reuniões foram produtivas e serviu para amadurecer, em parte, a equipe der
