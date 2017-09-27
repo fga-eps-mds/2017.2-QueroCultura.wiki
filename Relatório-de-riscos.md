@@ -13,14 +13,14 @@
     * 2.2.  [RN02](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Relat%C3%B3rio-de-riscos#22-rn02)
     * 2.3.  [RN03](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Relat%C3%B3rio-de-riscos#23-rn03)
     * 2.4.  [RN04](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Relat%C3%B3rio-de-riscos#24-rn04)
-    * 2.5.  [RN05](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Relat%C3%B3rio-de-riscos/_edit#25-rn05)
-    * 2.6.  [RN06](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Relat%C3%B3rio-de-riscos/_edit#26-rn06)
-    * 2.7.  [RN07](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Relat%C3%B3rio-de-riscos/_edit#27-rn07)
-    * 2.8.  [RN08](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Relat%C3%B3rio-de-riscos/_edit#28-rn08)
-    * 2.9.  [RN09](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Relat%C3%B3rio-de-riscos/_edit#29-rn09)
-    * 2.10. [RN10](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Relat%C3%B3rio-de-riscos/_edit#210-rn10)
-    * 2.11. [RN11](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Relat%C3%B3rio-de-riscos/_edit#211-rn11)
-    * 2.12. [RN12](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Relat%C3%B3rio-de-riscos/_edit#212-rn12)
+    * 2.5.  [RN05](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Relat%C3%B3rio-de-riscos#25-rn05)
+    * 2.6.  [RN06](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Relat%C3%B3rio-de-riscos#26-rn06)
+    * 2.7.  [RN07](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Relat%C3%B3rio-de-riscos#27-rn07)
+    * 2.8.  [RN08](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Relat%C3%B3rio-de-riscos#28-rn08)
+    * 2.9.  [RN09](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Relat%C3%B3rio-de-riscos#29-rn09)
+    * 2.10. [RN10](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Relat%C3%B3rio-de-riscos#210-rn10)
+    * 2.11. [RN11](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Relat%C3%B3rio-de-riscos#211-rn11)
+    * 2.12. [RN12](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Relat%C3%B3rio-de-riscos#212-rn12)
 
 ## 1. Introdução
   Este relatório tem como objetivo explicitar a aplicação do planejamento nos riscos ocorridos durante o projeto. Para maior clareza serão utilizados os IDs estabelecidos no [Plano de Gerenciamento de Riscos](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Riscos).
