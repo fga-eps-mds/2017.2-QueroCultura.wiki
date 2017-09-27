@@ -56,7 +56,7 @@ Na última reunião com o cliente, tínhamos planejado apresentar a proposta e d
 |Identificador|Nome|
 |-------------|----|
 |UC01|Visualizar o mapa de atualizações culturais em tempo real|
-|UC02|Atualizar dados brutos do sistema|
+|UC02|Requisitar dados brutos para o sistema|
 |UC03|Atualizar dados refinados|
 |UC04|Compartilhar indicadores em redes sociais|
 |UC05|Visualizar indicadores de Projetos culturais|
