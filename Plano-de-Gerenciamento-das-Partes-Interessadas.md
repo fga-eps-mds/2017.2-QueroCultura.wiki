@@ -1,6 +1,6 @@
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
-| 23/09/2017 | 1.0 | Primeira versão do documento | Hugo Neves de Carvalho |
+| 20/08/2017 | 1.0 | Primeira versão do documento | Hugo Neves de Carvalho |
 
 # **Sumário**
 1. [Introdução](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-das-Partes-Interessadas#1-introdu%C3%A7%C3%A3o)
