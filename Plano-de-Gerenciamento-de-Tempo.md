@@ -1,7 +1,7 @@
 # Plano de Gerenciamento de Cronograma
 | Data | Versão | Descrição | Autores |
 | :---: | :---: | :---: | :---: |
-| 23/09/2017 | 1.0 | Criação do Documento | Pablo Diego |
+| 05/09/2017 | 1.0 | Criação do Documento | Pablo Diego |
 
 ## 1. Objetivo
 O planejamento de Cronograma tem como foco a organização do tempo e das atividades do projeto, para que fique estabelecido formas de gerenciar, controlar e monitorar o cronograma da equipe.
