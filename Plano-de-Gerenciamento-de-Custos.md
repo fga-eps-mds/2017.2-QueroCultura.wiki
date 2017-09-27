@@ -2,8 +2,8 @@
 
 | Data | Versão | Descrição | Autor(es) |
 | :---: | :---: | --- | :---: |
-| 21/09/17 | 1.0 | Criação do documento| Pablo Diego Silva da Silva|
-| 21/09/17 | 1.1 | Adição de controle de atividades| Rodrigo Oliveira|
+| 22/08/17 | 1.0 | Criação do documento| Pablo Diego Silva da Silva|
+| 24/08/17 | 1.1 | Adição de controle de atividades| Rodrigo Oliveira|
 
 # 1. Objetivo
 ["Custo é tudo aquilo que incide e afeta diretamente no preço de aquisição e/ou produção de um produto."](https://consulting.blog.br/wp/demonstrativo-do-resultado-do-exercicio/)  
