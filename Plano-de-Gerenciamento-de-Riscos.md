@@ -2,6 +2,7 @@
 |:----:|:------:|:---------:|:-----:|
 | 20/09/2017 | 0.1 | Versão inicial | Rodrigo Oliveira Campos |
 | 23/09/2017 | 1.0 | Primeira Versão Completa | Rodrigo Oliveira Campos |
+| 28/09/2017 | 1.1 | Mudança de responsáveis por riscos |Josué Nascimento da Silva |
 
 # **Sumário**
 1. [Introdução](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Riscos#1-introdu%C3%A7%C3%A3o)
