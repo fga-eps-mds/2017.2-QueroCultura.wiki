@@ -22,12 +22,12 @@
 ## 2. Riscos Negativos
 
 ### 2.1. RN01
-__Descrição do risco:__ Neste caso ocorreu atraso na definição do escopo por parte do cliente. Isso ocorreu devido a indecisão e o choque entre os tipos de metodologia do cliente(Ágil) e a disciplina (RUP), ou seja, não havia nenhum interesse, por parte do cliente, nas documentações produzidas. Esse segundo problema surgiu por falta de conhecimento em como a disciplina é organizada. Todo essa situação gerou atraso no cronograma e principalmente o levantamento dos requisitos.
+__Descrição do risco:__ Neste caso ocorreu atraso na definição do escopo por parte do cliente. Isso ocorreu devido a indecisão e o choque entre os tipos de metodologia do cliente(Ágil) e a disciplina (RUP), ou seja, não havia nenhum interesse, por parte do cliente, nas documentações produzidas. Esse segundo problema surgiu por falta de conhecimento em como a disciplina é organizada. Todo essa situação gerou atraso no cronograma e principalmente o levantamento ,definição do escopo e validação dos requisitos como descritos [aqui](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Rastreabilidade-de-Requisitos)
 
-__Ação adotada:__ Como no planjemento o impacto e prioridade para este risco são altas, o responsável por gerenciar esse risco entrou em contato com a professora da disciplina para informar da discordância metodológica do cliente. A orientação foi explicitar para o mesmo quais os objetivos que a disciplina deveria atingir na Release 1. Após informar, houve um acordo com o cliente. Ficou decidido que a comunicação seria restabelicida depois da Release 1, pois nesse ponto a equipe já seria madura tecnicamente para enfrentar as mudanças exigidas.
+__Ação adotada:__ Como no planejamento o impacto e prioridade para este risco são altas,  a decisão foi de explicitar para o cliente mais detalhes sobre a disciplina e as necessidades da equipe. Neste novo acordo foi decidido por uma comunicação mais tradicional e menos ágil como estava acontecendo. 
 
 
-__Resultado:__ 
+__Resultado:__ Essa nova abordagem com o cliente e os requisitos permitiu  que a equipe amadurecesse tecnicamente para enfrentar a adaptabilidade ágil e manter-se dentro da metodologia proposta da disciplina. 
 
 
 ## 2.2. RN02 
