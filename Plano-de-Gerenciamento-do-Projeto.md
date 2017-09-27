@@ -61,7 +61,7 @@ Ter uma estimativa dos custos do projeto é de suma importância para a equipe d
 # 9. Planos auxiliares
 * [Plano de Gerenciamento de Escopo](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Escopo)
 * [Plano de Gerenciamento das Partes Interessadas](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-das-Partes-Interessadas)
-* [Plano de Gerenciamento de Recursos Humanos](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-dos-Recursos-Humanos)
+* [Plano de Gerenciamento de Recursos Humanos](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos)
 * [Plano de Gerenciamento de Comunicação](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o)
 * [Plano de Gerenciamento de Custos](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Custos)
 * [Plano de Gerenciamento de Qualidade
