@@ -1,12 +1,9 @@
-# 1.Plano de Projeto
+# 1.Plano de Medição
+Utilizamos para o processo de medição o framework Goal Question Metric(GQM). A abordagem GQM baseia-se na idéia de especificar primeiro os objetivos da medição para então fazer o acompanhamento desses objetivos com os dados que o definem. Abaixo, apresentam-se os objetivos de medição.
 
-O plano de projeto se encontra [aqui](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-do-Projeto)
+## 1.1. Objetivos do GQM
 
-# 2.Plano de Medição
-
-## 2.1. Objetivos
-
-### 2.1.1. Qualidade de Produto
+### 1.1.1. Qualidade de Produto
 
 Tendo em vista que o software será mantido pela a equipe
 de desenvolvimento do ministério da cultura , temos que priorizar
@@ -19,22 +16,22 @@ na produção de um código com alta manutenibilidade
 |Aobre o ponto de vista do | desenvolvedor|
 |No contexto do | projeto quero cultura|
 
-## 2.2. Questões
+## 1.2. Questões
 
 Os objetivos da medição são definidos em termos da entidade, propósito, atributos de qualidade, ponto de vista e ambiente. Cada objetivo é refinado em um conjunto de perguntas que representam uma definição operacional do objetivo.
 
-### 2.2.1. Abstraction Sheet
+### 1.2.1. Abstraction Sheet
 
 |||
 |:---:|:---:|
 |**Foco na qualidade** <br/> **- Q.1.1** O produto apresenta uma boa manutenibilidade? <br/> **- Q.1.2** O produto é confiável?|**Fatores de variação** <br/> - A produtividade não atender a expectativa; <br/> - Conhecimento da equipe limitado;|
 |**Hipótese de baseline** <br/> - 30% de cobertura de teste até a primeira release; <br/> - 90% de cobertura de teste até a segunda release; <br/>Falta de coesão <br/>|**Impacto das hipóteses de base line**<br/> - Baixa qualidade do produto de software;<br/> - Baixa manutenibilidade.|
 
-## 2.3. Métricas
+## 1.3. Métricas
 
 Nesta seção iremos apresentar as métricas que serão aplicadas ao projeto
 
-### 2.3.1. Ferramentas
+### 1.3.1. Ferramentas
 
 |Ferramenta|
 |:---:|
@@ -42,7 +39,7 @@ Nesta seção iremos apresentar as métricas que serão aplicadas ao projeto
 |Landscape.io|
 |Cloc|
 
-### 2.3.1. Loc por método
+### 1.3.1. Loc por método
 |||
 |:---:|:---:|
 |Objetivo da | Melhorar a manutenibilidade|
@@ -52,7 +49,7 @@ Nesta seção iremos apresentar as métricas que serão aplicadas ao projeto
 
  
 
-### 2.3.2. Complexidade ciclomática 
+### 1.3.2. Complexidade ciclomática 
 |||
 |:---:|:---:|
 |Objetivo da | Melhorar a documentação do codigo|
@@ -60,7 +57,7 @@ Nesta seção iremos apresentar as métricas que serão aplicadas ao projeto
 |Coleta|<p>**Responsável**: Jeferson Alves <br/>**Periodicidade**:Semanal<br/>**Procedimentos:** Clonar o repositorio do github</p>|
 |Analise|**Responsavel:** Jeferson Alves<br/>|
 
-### 2.3.3. Cloc
+### 1.3.3. Cloc
 |||
 |:---:|:---:|
 |Objetivo da |Melhorar a documentação do código|
@@ -69,7 +66,7 @@ Nesta seção iremos apresentar as métricas que serão aplicadas ao projeto
 |Analise|Responsável: Pablo Diego<br/>|
 
 
-### 2.3.4. Cobertura de teste
+### 1.3.4. Cobertura de teste
 |||
 |:---:|:---:|
 |Objetivo da |Garantir a qualidade do produto|
@@ -77,7 +74,7 @@ Nesta seção iremos apresentar as métricas que serão aplicadas ao projeto
 |Coleta|<p>**Responsável:** Hugo Neves<br/>**Periodicidade:** Semanal<br/>P**rocedimentos:** Clonar o repositório do github</p>|
 |Analise|**Responsavel:** Hugo Neves<br/>|
 
-### 2.3.5. GPA
+### 1.3.5. GPA
 |||
 |:---:|:---:|
 |Objetivo da |Garantir qualidade do produto|
@@ -85,7 +82,7 @@ Nesta seção iremos apresentar as métricas que serão aplicadas ao projeto
 |Coleta|<p>**Responsável:** Pablo Diego<br/>**Periodicidade:** Semanal<br/>P**rocedimentos:** Acessar o CodeClimate e anotar os resultados</p>|
 |Analise|**Responsavel:** Pablo Diego<br/>|
 
-### 2.3.6. Code Health
+### 1.3.6. Code Health
 |||
 |:---:|:---:|
 |Objetivo da |Garantir qualidade do produto|
@@ -94,13 +91,13 @@ Nesta seção iremos apresentar as métricas que serão aplicadas ao projeto
 |Analise|**Responsavel:** Rodrigo Oliveira<br/>|
 
 
-# 3. Plano de Analise
+# 2. Plano de Analise
 
 O plano de Analise é um documento que simula a interpretação dos dados, para a definição das métricas,
 ele fornece orientação sobre como as informações a serem coletadas precisam ser organizada para facilitar
 a sua utilização e garantir a permanência do foco sobre os objetivos
 
-### 3.1. Complexidade Ciclomática
+### 2.1. Complexidade Ciclomática
 |||
 |:---:|:---:|
 |INDICADOR|Complexidade ciclomática|
@@ -111,7 +108,7 @@ a sua utilização e garantir a permanência do foco sobre os objetivos
 |FREQUÊNCIA|Acada interação|
 |ORIGEM|Repositório do Github|
 
-### 3.2. LOC
+### 2.2. LOC
 |||
 |:---:|:---:|
 |INDICADOR|Loc por método|
@@ -122,7 +119,7 @@ a sua utilização e garantir a permanência do foco sobre os objetivos
 |FREQUÊNCIA|Acada interação|
 |ORIGEM|Repositório do Github|
 
-### 3.3. Cloc
+### 2.3. Cloc
 |||
 |:---:|:---:|
 |INDICADOR|Cloc|
@@ -134,7 +131,7 @@ a sua utilização e garantir a permanência do foco sobre os objetivos
 |ORIGEM|Repositório do Github|
 
 
-### 3.4. Cobertura de Teste
+### 2.4. Cobertura de Teste
 |||
 |:---:|:---:|
 |INDICADOR|Corbetura de Teste|
@@ -146,7 +143,7 @@ a sua utilização e garantir a permanência do foco sobre os objetivos
 |ORIGEM|Repositório do Github|
 
 
-### 3.5. GPA
+### 2.5. GPA
 |||
 |:---:|:---:|
 |INDICADOR|GPA|
@@ -157,7 +154,7 @@ a sua utilização e garantir a permanência do foco sobre os objetivos
 |FREQUÊNCIA|Acada interação|
 |ORIGEM|Repositório do Github|
 
-### 3.6. Code Health
+### 2.6. Code Health
 |||
 |:---:|:---:|
 |INDICADOR|CodeHealth|
@@ -168,4 +165,4 @@ a sua utilização e garantir a permanência do foco sobre os objetivos
 |FREQUÊNCIA|Acada interação|
 |ORIGEM|Repositório do Github|
 
-## 4.Coleta das métricas
+## 3.Coleta das métricas
