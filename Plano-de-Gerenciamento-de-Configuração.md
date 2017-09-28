@@ -5,7 +5,7 @@
 |08/09/2017|1.0|Adicionando template|Jeferson Alves|
 |09/09/2017|1.1|Adicionando uso das ferramentas|Jeferson Alves|
 |13/09/2017|1.2|Adicionando políticas do repositório|Jeferson Alves|
-|15/09/2017|1.3|Adicionando orientações aos contribuidores|Jeferson Alves|
+|15/09/2017|1.3|Adicionando orientações aos contribuintes|Jeferson Alves|
 
 ## Sumário
 1. [Introdução](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o#1---introdu%C3%A7%C3%A3o)
