@@ -18,7 +18,7 @@
         * 4.3.1. [Padrões para Casos de Uso](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o#431-padr%C3%B5es-para-casos-de-uso)
         * 4.3.2. [Padrões para Histórias de Usuário](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o#432-padr%C3%B5es-para-hist%C3%B3rias-de-usu%C3%A1rio)
         * 4.3.3. [Padrões para Correções e configuração](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o#433-padr%C3%B5es-para-corre%C3%A7%C3%B5es-e-configura%C3%A7%C3%A3o)
-        * 4.3.3. [Padrões para Issues](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o#433---padr%C3%B5es-para-issues)
+        * 4.3.4. [Padrões para Issues](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o#433---padr%C3%B5es-para-issues)
     * 4.4. [Política de aprovação](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o#44---pol%C3%ADtica-de-aprova%C3%A7%C3%A3o)
 5. [Repositório de documentação](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o#5---reposit%C3%B3rio-de-documenta%C3%A7%C3%A3o)
     * 5.1. [Versionamento de documentos](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o#53---versionamento-de-documentos)
