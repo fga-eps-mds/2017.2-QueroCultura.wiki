@@ -10,6 +10,7 @@ Utilizamos para o processo de medição o framework Goal Question Metric(GQM). A
 
 [[images/ear.PNG]]
 
+<p align="center">GQM definido para a equipe.</p>
 
 ## 1.1. Objetivos do GQM
 
