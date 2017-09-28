@@ -12,6 +12,8 @@ Utilizamos para o processo de medição o framework Goal Question Metric(GQM). A
 
 ### 1.1.1. Qualidade de Produto
 
+[[images/ear.PNG]]
+
 Tendo em vista que o software será mantido pela a equipe
 de desenvolvimento do ministério da cultura , temos que priorizar
 na produção de um código com alta manutenibilidade
