@@ -173,3 +173,14 @@ a sua utilização e garantir a permanência do foco sobre os objetivos
 |ORIGEM|Repositório do Github|
 
 ## 3.Coleta das métricas
+
+## GPA
+
+[[images/gpa.PNG]]
+
+## Cobertura de Testte
+
+[[images/teste.PNG]]
+
+## Code Health
+[[images/code_health.PNG]]
