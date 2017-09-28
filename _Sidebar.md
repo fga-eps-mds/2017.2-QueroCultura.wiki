@@ -10,6 +10,8 @@
 * [Atas de Reunião](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Atas-de-Reuni%C3%A3o)
 * [Post mortem](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Post-mortem)
 * [Acesse a plataforma](http://104.131.0.49:8000)
+* [Apresentação R1](https://docs.google.com/presentation/d/1_OugGIppKJ6RQ_87CSWejuX1m98a76YS5RD1RSDO8TQ/edit#slide=id.p)
+
 
 ## **Gerência de Projeto**
 
