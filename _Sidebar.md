@@ -45,7 +45,6 @@
 * [Documento de Arquitetura](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/wiki/Documento-de-Arquitetura)
 * [Especificação Suplementar](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/wiki/Especifica%C3%A7%C3%A3o-Suplementar)
 * [Especificação de Caso de Teste](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-teste)
-* [Relatório de Testes](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/wiki/Relat%C3%B3rio-de-Testes)
 * [Protótipo](https://marvelapp.com/jhd3296/screen/32436400)
 * [Folha de Estilo](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Folha-de-estilo)
 
