@@ -12,12 +12,17 @@
 * [Acesse a plataforma](http://104.131.0.49:8000)
 * [Post mortem](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Post-mortem)
 
-## **Gerência de Projeto**
+## **Release 2**
+### **Sprint 0**
+* [Planejamento](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Sprint-0---planejamento)
+
+## **Release 1**
+### **Gerência de Projeto**
 
 * [Termo de Abertura](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/wiki/Termo-de-Abertura-do-Projeto)
 * [Cronograma](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/wiki/Cronograma)
 * [Estrutura Analítica do Projeto](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Estrutura-Anal%C3%ADtica-do-Projeto)
-### Planos de Gerenciamento
+#### Planos de Gerenciamento
 * [Projeto](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/wiki/Plano-de-Gerenciamento-do-Projeto)
 * [Escopo](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/wiki/Plano-de-Gerenciamento-de-Escopo)
 * [Partes Interessadas](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/wiki/Plano-de-Gerenciamento-das-Partes-Interessadas)
@@ -37,7 +42,7 @@
 * [Configuração de Software](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o)
 * [Integração](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/wiki/Plano-de-Gerenciamento-Integra%C3%A7%C3%A3o)
 
-## **Desenvolvimento de Software**
+### **Desenvolvimento de Software**
 
 * [Documento de Visão](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/wiki/Documento-de-Vis%C3%A3o)
 * [Especificação de Casos de Uso](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/wiki/Documento-de-Especifica%C3%A7%C3%A3o-de-Casos-de-Uso)
