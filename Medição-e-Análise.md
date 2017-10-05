@@ -120,7 +120,7 @@ a sua utilização e garantir a permanência do foco sobre os objetivos
 |FREQUÊNCIA|Acada interação|
 |ORIGEM|Repositório do Github|
 
-### 2.2. LOC
+### 2.2. AMLOC
 |||
 |:---:|:---:|
 |INDICADOR|Loc por método|
