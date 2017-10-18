@@ -16,6 +16,9 @@
 ### **Sprint 0**
 * [Planejamento](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Sprint-0---planejamento)
 
+### **Sprint 1**
+* [Planejamento](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Sprint-1-Planejamento)
+
 ## **Release 1**
 ### **Gerência de Projeto**
 
