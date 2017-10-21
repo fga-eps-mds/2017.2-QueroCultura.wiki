@@ -1,0 +1,26 @@
+# Pontos Positivos:
+
+As pessoas reviveram
+Cliente feliz com trabalho
+* Scrum master presente
+* Ninguém Trancou a disciplina  
+# Pontos Negativos:
+
+* Falta de comunicação
+* Início do desenvolvimento tardio
+* Finalização de História mas não o fechamento da issue
+* Falta de aplicação de tecprog
+* Sem folha de estilo de javascript
+# Melhorias:
+* Daily automatizadas
+* Fazer quadro de sentimentos  
+* Fechar a issue ao terminar 
+* Melhor aproveitamento do pareamento mds GPP
+* Buscar ferramenta de folha de estilo de javascript 
+ 
+# BurnDown
+
+[[]]
+
+# Velocity
+[[images/sprint-images/sprint1/velocity1.png]]
