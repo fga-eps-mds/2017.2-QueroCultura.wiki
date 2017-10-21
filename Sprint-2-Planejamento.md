@@ -17,7 +17,8 @@ Para essa sprint foram planejadas as seguintes histórias técnicas:
 **Total de pontos** = **31**
 
 ## 1.2. Quadro de pareamento
+[[images/sprint-images/sprint2/pareamento_sprint0.png]]
 
-[Quadro de Pareamento]
+## 1.3. Quadro de Conhecimento 
 
-[Quadro de Conhecimento]
+[[images/sprint-images/sprint2/conhecimento_sprint2.png]]
