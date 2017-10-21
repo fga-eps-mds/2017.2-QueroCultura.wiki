@@ -18,3 +18,8 @@ Para essa sprint foram planejadas as seguintes histórias técnicas:
 
 ## 1.2. Quadro de pareamento
 ![Quadro de Pareamento](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-QueroCultura/images/sprint-images/sprint0/quadro0.png)
+
+
+
+## 1.3. Quadro de Conhecimento 
+[[images/sprint-images/sprint0/conhecimento_sprint0.png]]
