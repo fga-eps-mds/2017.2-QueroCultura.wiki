@@ -28,7 +28,7 @@
 * [Resultados](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Resultados-Sprint-2)
 
 ### **Sprint 3**
-* [Dinâmica da última salvação]()
+* [Dinâmica da última salvação](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Din%C3%A2mica-da-%C3%BAltima-salva%C3%A7%C3%A3o)
 * [Planejamento](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Sprint-3-Planejamento)
 * [Resultados]
 
