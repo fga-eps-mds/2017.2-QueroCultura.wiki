@@ -28,7 +28,7 @@
 
 ### **Sprint 3**
 * [Planejamento](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Sprint-3-Planejamento)
-* [Resultados]()
+* [Resultados]
 
 ## **Release 1**
 ### **Gerência de Projeto**
