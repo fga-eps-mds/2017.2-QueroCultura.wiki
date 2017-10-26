@@ -14,6 +14,7 @@
 * [Post mortem](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Post-mortem)
 
 ## **Release 2**
+
 ### **Sprint 0**
 * [Planejamento](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Sprint-0---planejamento)
 * [Resultados](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Resultados-Sprint-0)
@@ -27,6 +28,7 @@
 * [Resultados](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Resultados-Sprint-2)
 
 ### **Sprint 3**
+* [Dinâmica da última salvação]()
 * [Planejamento](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Sprint-3-Planejamento)
 * [Resultados]
 
