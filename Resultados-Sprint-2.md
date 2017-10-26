@@ -1,1 +1,32 @@
-.
+# Pontos Positivos:
+
+* É possível testar os JS
+* O Django e o Frontend funcionaram juntos
+* Pareamentos mais efetivos
+* Pessoas utilizando melhor o Zenhub
+
+# Pontos Negativos:
+
+* Dificuldades na alteração do Docker atual para novas integrações por falta de suporte e conhecimento
+* Não manter um product backlog de reserva
+* Não documentação da divisão de histórias no git
+* Pouca participação do P.O
+* Membro que conhecia as bibliotecas de JS para gráficos ficou doente e sumiu
+* Faltou coleta das métricas
+* Quadro de sentimentos não foi feito
+
+# Melhorias
+
+* Configuração do Docker para o Karma
+* Tentar documentar mais histórias a frente
+* Não dividir histórias no meio da sprint, graças ao backlog maior
+* Rotacionar P.O em semanas atarefadas previstas
+* Disseminar mais o conhecimento através de apresentações de código e programação conjunta da equipe
+* Buscar dailies automatizadas mais integradas que promovam soluções de grupo para os problemas dos pareamentos
+
+# BurnDown
+
+[[]]
+
+# Velocity
+[[]]
