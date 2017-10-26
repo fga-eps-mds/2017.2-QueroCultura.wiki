@@ -6,7 +6,7 @@
 O scrum master irá cronometrar os tempos de troca e fiscalizará o andamento dos pareamentos, afim de garantir que todos estejam agindo como o esperado.</div>
 
 ## Dicas de questionamentos
-**Por que começar por aqui?**
-**Será que não tem um jeito melhor?**
-**Não está muito confuso?**
-**Se outra pessoa olhar esse código, ela irá entender?**
+**Por que começar por aqui?** <br>
+**Será que não tem um jeito melhor?** <br>
+**Não está muito confuso?** <br>
+**Se outra pessoa olhar esse código, ela irá entender?** <br>
