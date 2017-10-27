@@ -22,4 +22,4 @@ Para essa sprint foram planejadas as seguintes histórias técnicas:
 
 
 ## 1.3. Quadro de Conhecimento 
-[[images/sprint-images/sprint0/conhecimento_sprint0.png]]
+[[images/sprint-images/sprint0/conhecimento_sprint00.png]]
