@@ -26,7 +26,7 @@
 
 # Burndown
 
-[[]]
+[[images/sprint-images/sprint1/burndown_sprint02.png]]
 
 # Velocity
 [[]]
