@@ -18,9 +18,9 @@ Cliente feliz com trabalho
 * Melhor aproveitamento do pareamento mds GPP
 * Buscar ferramenta de folha de estilo de javascript 
  
-# BurnDown
+# Burndown
 
-[[]]
+[[images/sprint-images/sprint1/burndown_sprint01.png]]
 
 # Velocity
 [[images/sprint-images/sprint1/velocity1.png]]
