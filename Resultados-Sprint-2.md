@@ -24,7 +24,7 @@
 * Disseminar mais o conhecimento através de apresentações de código e programação conjunta da equipe
 * Buscar dailies automatizadas mais integradas que promovam soluções de grupo para os problemas dos pareamentos
 
-# BurnDown
+# Burndown
 
 [[]]
 
