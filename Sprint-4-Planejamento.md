@@ -1,0 +1,23 @@
+# 1. Planejamento da Sprint
+Para essa sprint espera-se concluir indicadores de duas categorias, projetos e museus, além de acionar uma opção de filtragem de exibição de dados por instância e fazer o redirecionamento dos marcadores do mapa para a instância local.
+
+**Scrum Master**: Rodrigo
+
+**Duração:** 31 de outubro à 7 de novembro.
+
+
+## 1.1. Backlog da Sprint
+Para essa sprint foram planejadas as seguintes histórias:
+
+- [US13 - Indicadores de Museus](https://github.com/fga-gpp-mds/2017.2-QueroCultura/issues/67)
+- [US14 - Relacionar o Link dos marcadores com suas respectivas Instâncias](https://github.com/fga-gpp-mds/2017.2-QueroCultura/issues/39)
+- [US15 - Indicadores de Projeto](https://github.com/fga-gpp-mds/2017.2-QueroCultura/issues/68)
+- [US16 - Filtros de gráficos dos Indicadores](https://github.com/fga-gpp-mds/2017.2-QueroCultura/issues/69)
+
+**Total de pontos** = **29**
+
+## 1.2. Quadro de pareamento
+[[images/sprint-images/sprint3/pareamento_sprint3.png]]
+
+## 1.3. Quadro de Conhecimento 
+[[images/sprint-images/sprint3/conhecimento_sprint03.png]]
