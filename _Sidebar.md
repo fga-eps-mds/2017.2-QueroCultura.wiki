@@ -18,7 +18,7 @@
 ### **Sprint 0**
 * [Planejamento](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Sprint-0---planejamento)
 * [Resultados](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Resultados-Sprint-0)
-* [Métricas]()
+* [Métricas](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/M%C3%A9tricas-Sprint-0)
 
 ### **Sprint 1**
 * [Planejamento](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Sprint-1-Planejamento)
