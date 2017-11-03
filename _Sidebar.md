@@ -23,15 +23,18 @@
 ### **Sprint 1**
 * [Planejamento](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Sprint-1-Planejamento)
 * [Resultados](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Resultados-Sprint-1)
+* [Métricas](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/M%C3%A9tricas-Sprint-1)
 
 ### **Sprint 2**
 * [Planejamento](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Sprint-2-Planejamento)
 * [Resultados](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Resultados-Sprint-2)
+* [Métricas](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/M%C3%A9tricas-Sprint-2)
 
 ### **Sprint 3**
 * [Dinâmica da última salvação](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Din%C3%A2mica-da-%C3%BAltima-salva%C3%A7%C3%A3o)
 * [Planejamento](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Sprint-3-Planejamento)
 * [Resultados](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Resultados-Sprint-3)
+* [Métricas](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/M%C3%A9tricas-Sprint-3)
 
 ### **Sprint 4**
 * [Planejamento](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Sprint-4-Planejamento)
