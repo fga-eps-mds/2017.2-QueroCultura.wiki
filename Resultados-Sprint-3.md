@@ -26,3 +26,6 @@
 [[images/sprint-images/sprint3/burndown_sprint03.png]]
 
 # Velocity
+
+
+[[images/sprint-images/sprint3/velocity_sprint03.png]]
