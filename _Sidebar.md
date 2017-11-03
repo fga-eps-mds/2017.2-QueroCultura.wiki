@@ -15,11 +15,10 @@
 
 ## **Release 2**
 
-* [Roadmap](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Roadmap)
-
 ### **Sprint 0**
 * [Planejamento](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Sprint-0---planejamento)
 * [Resultados](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Resultados-Sprint-0)
+* [Métricas]()
 
 ### **Sprint 1**
 * [Planejamento](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Sprint-1-Planejamento)
