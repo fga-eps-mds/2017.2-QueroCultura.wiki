@@ -8,7 +8,7 @@
         3. Anotar a complexidade média que aparece na última linha do output. Se a média estiver acima de A, verificar os arquivos com maior complexidade e anotar na planilha de métricas do drive. <br>
          [[images/radon.png]] <br>
         **OBS:** F, C, M, ao lado esquerdo de cada linha, significam respectivamente Função, Classe e Método. <br>
-        4º Para mais informações [Clique Aqui](http://radon.readthedocs.io/en/latest/commandline.html)
+        4º Para mais informações [clique aqui](http://radon.readthedocs.io/en/latest/commandline.html)
          
 ### Para a coleta de CLOC usa-se a ferramenta CLOC:
 
