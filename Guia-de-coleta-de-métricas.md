@@ -8,7 +8,6 @@
         3. Anotar a complexidade média que aparece na última linha do output. Se a média estiver acima de A, verificar os arquivos com maior complexidade e anotar na planilha de métricas do drive. <br>
          [[images/radon.png]] <br>
         **OBS:** F, C, M, ao lado esquerdo de cada linha, significam respectivamente Função, Classe e Método. <br>
-
         4º Para mais informações [Clique Aqui](http://radon.readthedocs.io/en/latest/commandline.html)
          
 ### Para a coleta de CLOC usa-se a ferramenta CLOC:
@@ -20,5 +19,5 @@
        **OBS:** o ponto faz parte do comando<br>
          [[images/cloc.png]] <br>
         3. Anotar as a quantidade de linhas da linguagem **Python** e **JavaScript**, na coluna **code**.<br>
-        4. Para mais informações [Clique Aqui](http://cloc.sourceforge.net/) 
+        4. Para mais informações [clique aqui](http://cloc.sourceforge.net/) 
 
