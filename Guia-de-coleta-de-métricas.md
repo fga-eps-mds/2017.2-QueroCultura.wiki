@@ -6,7 +6,7 @@
         2. Executar o radon: `$ radon cc -s -a .` <br>
        **OBS:** o ponto faz parte do comando <br>
         3. Anotar a complexidade média que aparece na última linha do output. Se a média estiver acima de A, verificar os arquivos com maior complexidade e anotar na planilha de métricas do drive. <br>
-         [[images/radon.png]]
+         [[images/radon.png]] <br>
         **OBS:** F, C, M, ao lado esquerdo de cada linha, significam respectivamente Função, Classe e Método. <br>
 
         4º - Para mais informações [Clique Aqui](http://radon.readthedocs.io/en/latest/commandline.html)
