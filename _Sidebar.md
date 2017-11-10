@@ -42,6 +42,12 @@
 ### **Sprint 4**
 * [Planejamento](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Sprint-4-Planejamento)
 * [Resultados]()
+* [Métricas]()
+
+### **Sprint 5**
+* [Planejamento]()
+* [Resultados]()
+* [Métricas]()
 
 ## **Release 1**
 ### **Gerência de Projeto**
