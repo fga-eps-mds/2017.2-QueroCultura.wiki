@@ -41,13 +41,13 @@
 
 ### **Sprint 4**
 * [Planejamento](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Sprint-4-Planejamento)
-* [Resultados]()
-* [Métricas]()
+* [Resultados](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Resultados-Sprint-4)
+* [Métricas](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/M%C3%A9tricas-Sprint-4)
 
 ### **Sprint 5**
-* [Planejamento]()
-* [Resultados]()
-* [Métricas]()
+* [Planejamento](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Sprint-5-Planejamento)
+* [Resultados](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Resultados-Sprint-5)
+* [Métricas](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/M%C3%A9tricas-Sprint-5)
 
 ## **Release 1**
 ### **Gerência de Projeto**
