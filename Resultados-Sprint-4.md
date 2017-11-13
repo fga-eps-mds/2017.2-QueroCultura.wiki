@@ -1,8 +1,19 @@
 # Pontos Positivos:
+* Um membro voltou
+O aprendizado melhorou
+* Pareamentos no geral eficazes
+* Histórias não planejadas foram feitas
 
 # Pontos Negativos:
+* Faltou comunicação entre os pareamentos
+* Histórias planejadas não foram feitas
+* Subestimamos as Histórias definidas
+* Subestimamos refatorações
+* Histórias ficaram de última hora
+* O cliente sentiu falta da documentação
 
-# Melhorias
+# Melhorias: 
+* Documentar o sistema melhor para o cliente
 
 # Burndown
 
