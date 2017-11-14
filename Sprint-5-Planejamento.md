@@ -20,4 +20,4 @@
 
 ## 1.3. Quadro de Conhecimento 
 
-[[images/sprint-images/sprint4/conhecimento_sprint05.png]]
+[[images/sprint-images/sprint5/conhecimento_sprint05.png]]
