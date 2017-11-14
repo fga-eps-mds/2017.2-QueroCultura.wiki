@@ -17,4 +17,8 @@ O aprendizado melhorou
 
 # Burndown
 
+[[images/sprint-images/sprint4/burndown_sprint04.png]]
+
 # Velocity
+
+[[images/sprint-images/sprint4/velocity_sprint04.png]]
