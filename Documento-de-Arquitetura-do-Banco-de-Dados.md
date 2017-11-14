@@ -1,6 +1,6 @@
 # Arquitetura do Banco de Dados
 O banco da aplicação quero cultura é usada exclusivamente para guardar os dados dos indicadores.
-A opção de usar um banco não relacional se deve pois, os dados coletados de cada indicador não tem relação entre si, por isso optamos por usar o  MongoDB, com mongoengine.
+A opção de usar um banco não relacional se deve pois, os dados coletados de cada indicador não tem relação entre si, por isso optamos por usar o  [mongoDB](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Arquitetura-do-Banco-de-Dados#mongo-db), com [mongoengine](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Arquitetura-do-Banco-de-Dados#mongoengine).
 
 ### Models
 As models são os locais onde é feito a modelagem e a persistência dos dados. Como o mongoDB não possui esquemas então é possível fazer a remodelagem dos dados quando necessário, por isso usamos a mongoenine  que faz  com que classes das models se tornem uma coleção. 
