@@ -1,1 +1,1 @@
-## Sprint em andamento
+[[images/sprint-images/sprint5/metrics_sprint5.png]]
