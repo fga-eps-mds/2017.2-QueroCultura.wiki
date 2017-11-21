@@ -30,3 +30,9 @@
 
 # Velocity
 [[images/sprint-images/sprint2/velocity2.png]]
+
+# Commits diários 
+
+Os commits diários demonstram a proatividade de equipe no desenvolvimento do projeto ao longo da sprint
+
+[[images/commits/sprint 2.png]]
