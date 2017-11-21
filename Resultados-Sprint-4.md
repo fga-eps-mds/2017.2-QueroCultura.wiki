@@ -18,7 +18,7 @@ O aprendizado melhorou
 # Historias não entregues
 
 - [US13- Indicadores de Museus](https://github.com/fga-gpp-mds/2017.2-QueroCultura/issues/67)
-- [us16 - Filtro de graficos dos indicadores](https://github.com/fga-gpp-mds/2017.2-QueroCultura/issues/69)
+- [US16 - Filtro de graficos dos indicadores](https://github.com/fga-gpp-mds/2017.2-QueroCultura/issues/69)
 
 # Burndown
 
