@@ -20,7 +20,7 @@ Cliente feliz com trabalho
  
 # Histórias não entregues
 
--[TS04- Testar Mapa]
+-[TS04- Testar Mapa](https://github.com/fga-gpp-mds/2017.2-QueroCultura/issues/16)
 
 # Burndown
 
