@@ -49,6 +49,11 @@
 * [Resultados](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Resultados-Sprint-5)
 * [Métricas](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/M%C3%A9tricas-Sprint-5)
 
+### **Sprint 6**
+* [Planejamento]
+* [Resultados]
+* [Métricas]
+
 ## **Release 1**
 ### **Gerência de Projeto**
 
