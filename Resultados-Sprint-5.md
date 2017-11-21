@@ -11,3 +11,7 @@
 # Velocity
 
 [[images/sprint-images/sprint5/velocity_sprint05.png]]
+
+# Commits diários 
+
+[[images/commits/sprint 5.png]]
