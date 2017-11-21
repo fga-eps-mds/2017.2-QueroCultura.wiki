@@ -22,3 +22,7 @@ O aprendizado melhorou
 # Velocity
 
 [[images/sprint-images/sprint4/velocity_sprint04.png]]
+
+# Commits diários
+
+[[images/commits/sprint 4.png]] 
