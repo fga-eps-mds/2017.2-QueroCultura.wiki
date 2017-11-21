@@ -15,6 +15,10 @@ O aprendizado melhorou
 # Melhorias: 
 * Documentar o sistema melhor para o cliente
 
+# Historias não entregues
+
+- [US13- Indicadores de Museus](https://github.com/fga-gpp-mds/2017.2-QueroCultura/issues/67)
+
 # Burndown
 
 [[images/sprint-images/sprint4/burndown_sprint04.png]]
