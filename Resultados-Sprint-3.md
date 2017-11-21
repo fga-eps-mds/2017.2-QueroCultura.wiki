@@ -29,3 +29,7 @@
 
 
 [[images/sprint-images/sprint3/velocity_sprint03.png]]
+
+# Commits diários
+
+[[images/commits/sprint 3.png]]
