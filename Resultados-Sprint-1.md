@@ -24,3 +24,9 @@ Cliente feliz com trabalho
 
 # Velocity
 [[images/sprint-images/sprint1/velocity1.png]]
+
+# Commits diários
+
+Os commits diários demonstram a proatividade de equipe no desenvolvimento do projeto ao longo da sprint
+
+[[images/commits/sprint 1.png]] 
