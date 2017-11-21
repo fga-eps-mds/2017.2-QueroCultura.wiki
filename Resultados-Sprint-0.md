@@ -20,6 +20,11 @@
 * Acompanhamento de todo mundo na criação das histórias e melhor documentação das issues de cada sprint
 * Colocar resolved #issueNumber no comentário dos pull request para que haja fechamento automático das issues quando o pull request for aceito
 
+# Histórias não entregues
+
+- [TS01-Refatorar Models](https://github.com/fga-gpp-mds/2017.2-QueroCultura/issues/15)
+- [TS04 - Testar Mapa](https://github.com/fga-gpp-mds/2017.2-QueroCultura/issues/16)
+
 # Burndown
 
 [[images/sprint-images/sprint0/burndown_sprint00.PNG]]
