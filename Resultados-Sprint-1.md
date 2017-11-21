@@ -18,6 +18,10 @@ Cliente feliz com trabalho
 * Melhor aproveitamento do pareamento mds GPP
 * Buscar ferramenta de folha de estilo de javascript 
  
+# Histórias não entregues
+
+-[TS04- Testar Mapa]
+
 # Burndown
 
 [[images/sprint-images/sprint1/burndown_sprint01.png]]
