@@ -39,3 +39,6 @@
 Os commits diários demonstram a proatividade de equipe no desenvolvimento do projeto ao longo da sprint
 
 [[images/commits/Sprint 0.png]]
+
+
+# Resultados da Sprint
