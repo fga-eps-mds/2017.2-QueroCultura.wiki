@@ -36,3 +36,12 @@
 Os commits diários demonstram a proatividade de equipe no desenvolvimento do projeto ao longo da sprint
 
 [[images/commits/sprint 2.png]]
+
+# Resultados 
+
+<p>
+Nessa Sprint conseguimos finalmente testa o JS e concluimos essa historia, também conseguimos pela primeira entregar todos os pontos planejados.
+</p>
+<p>
+Só que a equipe se apresentou deficiente quanto a queima dos pontos, sendo todos entregues apenas ao final da sprint
+</p>
