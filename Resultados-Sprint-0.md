@@ -22,7 +22,7 @@
 
 # Histórias não entregues
 
-- [TS01-Refatorar Models](https://github.com/fga-gpp-mds/2017.2-QueroCultura/issues/15)
+- [TS01 - Refatorar Models](https://github.com/fga-gpp-mds/2017.2-QueroCultura/issues/15)
 - [TS04 - Testar Mapa](https://github.com/fga-gpp-mds/2017.2-QueroCultura/issues/16)
 
 # Burndown
@@ -41,6 +41,11 @@ Os commits diários demonstram a proatividade de equipe no desenvolvimento do pr
 [[images/commits/Sprint 0.png]]
 
 # Acompanhamento individual durante a Sprint
+
 [[images/commits/contribuicao.png]]
-[[images/commits/Legenda.png]]
 # Resultados da Sprint
+<p align="justify">
+A sprint contava com dividas da referente a release 1, com a introdução da nova metodologia essa sprint foi utilizada para resolve-las e apresentar como será o decorre dessa segunda fazer, para essa primeira sprint não foi definido scrum master, pois a equipe de GPP decidiu primeiro introduzir os conceitos da metodologia para MDS, essa sprint teve duração de 2 semanas por só termos contanto com o cliente a cada 15 dias, porem com essa sprint longa não se mostrou eficaz pois em vários momentos a equipe se mostrou ociosa e não realizou o trabalho que havia sido solicitado um outro fator agravante durante a execução dessa sprint foi o trancamento de um membro de MDS.
+Quanto a realização das historias que haviam sido planejadas, ficaram duas de divida a TS01 não foi concluída devido a grande quantidade de models existentes e o pareamento não concluiu por faltar realizar os testes de todas as models refatoras, a outra historias não foi concluidas devido a dificuldade de compreender como seria realizado testes em javascript, pois até o momento os membros da equipe não encontraram meios de executar, mesmo com algumas tecnologias encontradas foi o docker se mostrou um grande empecilho para a equipe conseguir configurar essas ferramentas.
+Outro fator agravante nessa sprint foi após a R1 um leve desanimo dos membros quanto a continuidade do projeto isso sendo refletido nos momentos de ociosidade da equipe.
+</p>
