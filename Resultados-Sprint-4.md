@@ -30,7 +30,7 @@ O aprendizado melhorou
 
 # Commits diários
 
-[[images/commits/sprint4.png]]
+[[images/commits/sprint 4.png]]
 
 # Acompanhamento individual 
 
