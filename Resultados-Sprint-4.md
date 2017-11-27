@@ -22,18 +22,17 @@ O aprendizado melhorou
 
 # Burndown
 
-[[images/sprint-images/sprint4/burndown_sprint04.png]]
+[[images/sprint-images/sprint6/burndown.png]]
 
 # Velocity
 
-[[images/sprint-images/sprint4/velocity_sprint04.png]]
+[[images/sprint-images/sprint6/velocity.png]]
 
 # Commits diários
 
-[[images/commits/sprint 4.png]] 
 
 # Acompanhamento individual 
 
-[[images/commits/contribuicao4.png]]
+[[images/commits/contribuicao6.png]]
 
-
+# Resultados 
