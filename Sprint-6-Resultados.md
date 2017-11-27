@@ -1,1 +1,27 @@
-.
+# Pontos Positivos:
+
+* Aplicação do Metabase para todos os indicadores
+* Cliente entusiasmado 
+
+# Pontos Negativos:
+
+* Final de semestre
+* 5 membros com prova de fac
+* Trabalho final de bancos para MDS
+* Prova final de Desenho
+* não conclusão do cache
+* MDS disperso
+* Baixa produtividade
+* falta de monitoramento de GPP
+* Má ou não realização dos rituais do scrum
+* GPP trabalhando mais com desenvolvedor que MDS
+* Má utilização dos comentários da issue e mudança de estados das atividade no zenhub
+* Histórias com alta complexidade de implementação técnica
+
+# Melhorias:
+* Tentar reintegrar todos os membros no desenvolvimento do projeto.
+* Foco de GPP maior no monitoramento das atividades tanto em relação a MDS. quanto ao controle que é 
+responsabilidade de GPP.
+* Passar a utilizar as ferramentas de monitoramento de atividades.
+* Melhor integração dos membros tanto de MDS quanto GPP em relação ao andamento do projeto e voltar a dar atenção aos rituais existentes no scrum.
+* Desafio de concluir a cache, devido a complexidade de implementação e falta de conhecimento da equipe.
