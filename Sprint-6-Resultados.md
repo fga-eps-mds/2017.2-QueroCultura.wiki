@@ -42,3 +42,5 @@ responsabilidade de GPP.
 # Acompanhamento individual 
 
 [[images/commits/contribuicao6.png]]
+
+# Resultados
