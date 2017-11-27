@@ -17,7 +17,7 @@
 
 ## 1.2. Quadro de pareamento
 
-[[images/sprint-images/sprint5/sprint6.png]]
+[[images/sprint-images/sprint6/sprint6.png]]
 
 ## 1.3. Quadro de Conhecimento 
 
