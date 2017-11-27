@@ -13,6 +13,7 @@
 - [US-7 Integração com Jenkins](https://github.com/fga-gpp-mds/2017.2-QueroCultura/issues/32)
 - [US-24 Thumbnails dos indicadores](https://github.com/fga-gpp-mds/2017.2-QueroCultura/issues/86)
 
+
 **Total de pontos** = **34**
 
 ## 1.2. Quadro de pareamento
