@@ -25,3 +25,20 @@ responsabilidade de GPP.
 * Passar a utilizar as ferramentas de monitoramento de atividades.
 * Melhor integração dos membros tanto de MDS quanto GPP em relação ao andamento do projeto e voltar a dar atenção aos rituais existentes no scrum.
 * Desafio de concluir a cache, devido a complexidade de implementação e falta de conhecimento da equipe.
+
+# Historias não entregues
+
+# Burndown
+
+[[images/sprint-images/sprint6/burndown.png]]
+
+# Velocity
+
+[[images/sprint-images/sprint6/velocity.png]]
+
+# Commits diários
+
+
+# Acompanhamento individual 
+
+[[images/commits/contribuicao6.png]]
