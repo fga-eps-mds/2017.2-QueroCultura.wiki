@@ -28,6 +28,11 @@ responsabilidade de GPP.
 
 # Historias não entregues
 
+- [US-24 Thumbnails dos indicadores](https://github.com/fga-gpp-mds/2017.2-QueroCultura/issues/86)
+- [TS-21 - Redis + Celery](https://github.com/fga-gpp-mds/2017.2-QueroCultura/issues/72)
+- [US13 - Indicadores de Museus](https://github.com/fga-gpp-mds/2017.2-QueroCultura/issues/67)
+
+
 # Burndown
 
 [[images/sprint-images/sprint6/burndown.png]]
