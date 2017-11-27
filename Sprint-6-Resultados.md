@@ -44,3 +44,5 @@ responsabilidade de GPP.
 [[images/commits/contribuicao6.png]]
 
 # Resultados
+
+O final do semestre junto com a grande complexidade das historias contribuíram negativamente para o desenvolver dessa sprint 
