@@ -7,11 +7,11 @@
 
 ## 1.1. Backlog da Sprint
 
-- [US_21 - Redis + Celery]
-- [US_22 - MetabaseForAll](https://github.com/fga-gpp-mds/2017.2-QueroCultura/issues/77)
-- [US_23 - Refatorar URLS](https://github.com/fga-gpp-mds/2017.2-QueroCultura/issues/84)
-- [US_7 Integração com Jenkins](https://github.com/fga-gpp-mds/2017.2-QueroCultura/issues/32)
-- [US_24 Thumbnails dos indicadores](https://github.com/fga-gpp-mds/2017.2-QueroCultura/issues/86)
+- [TS-21 - Redis + Celery](https://github.com/fga-gpp-mds/2017.2-QueroCultura/issues/72)
+- [US-22 - MetabaseForAll](https://github.com/fga-gpp-mds/2017.2-QueroCultura/issues/77)
+- [US-23 - Refatorar URLS](https://github.com/fga-gpp-mds/2017.2-QueroCultura/issues/84)
+- [US-7 Integração com Jenkins](https://github.com/fga-gpp-mds/2017.2-QueroCultura/issues/32)
+- [US-24 Thumbnails dos indicadores](https://github.com/fga-gpp-mds/2017.2-QueroCultura/issues/86)
 
 **Total de pontos** = **34**
 
