@@ -42,7 +42,7 @@ Os commits diários demonstram a proatividade de equipe no desenvolvimento do pr
 
 # Acompanhamento individual durante a Sprint
 
-[[images/commits/contribuicao.png]]
+[[images/commits/contribuicao0.png]]
 # Resultados da Sprint
 <p align="justify">
 A sprint contava com dividas da referente a release 1, com a introdução da nova metodologia essa sprint foi utilizada para resolve-las e apresentar como será o decorre dessa segunda fazer, para essa primeira sprint não foi definido scrum master, pois a equipe de GPP decidiu primeiro introduzir os conceitos da metodologia para MDS, essa sprint teve duração de 2 semanas por só termos contanto com o cliente a cada 15 dias, porem com essa sprint longa não se mostrou eficaz pois em vários momentos a equipe se mostrou ociosa e não realizou o trabalho que havia sido solicitado um outro fator agravante durante a execução dessa sprint foi o trancamento de um membro de MDS.

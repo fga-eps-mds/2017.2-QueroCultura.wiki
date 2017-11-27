@@ -35,6 +35,10 @@ Os commits diários demonstram a proatividade de equipe no desenvolvimento do pr
 
 [[images/commits/sprint 1.png]] 
 
+# Acompanhamento individual 
+
+[[images/commits/contribuicao1.png]]
+
 # Resultados
 
 <p>
