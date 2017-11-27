@@ -1,7 +1,6 @@
 # 1. Planejamento da Sprint
-Essa sprint tem como objetivo implementar histórias técnicas, afim de melhorar a qualidade das métricas, do código produzido e da experiência de usuário.
 
-**Duração:** 30 de setembro à 11 de outubro.
+**Duração:** 21 de Novembro à 28 de Novembro.
 
 
 ## 1.1. Backlog da Sprint
