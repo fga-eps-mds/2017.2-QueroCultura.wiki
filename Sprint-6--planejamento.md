@@ -2,7 +2,7 @@
 
 **Scrum Master**: Josué
 
-**Duração:** 07 de nevembro à 14 de nevembro.
+**Duração:** 14 de nevembro à 21 de nevembro.
 
 
 ## 1.1. Backlog da Sprint
