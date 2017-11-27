@@ -17,7 +17,7 @@ Para essa sprint foram planejadas as seguintes histórias técnicas:
 **Total de pontos** = **22**
 
 ## 1.2. Quadro de pareamento
-![Quadro de Pareamento](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-QueroCultura/images/sprint-images/sprint0/quadro0.png)
+[[images/sprint-images/sprint0/quadro0.png]]
 
 
 
