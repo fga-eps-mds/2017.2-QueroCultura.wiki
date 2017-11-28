@@ -44,7 +44,7 @@ Os commits diários demonstram a proatividade de equipe no desenvolvimento do pr
 # Resultados 
 
 <p>
-Nessa Sprint conseguimos finalmente testa o JS e concluimos essa historia, também conseguimos pela primeira entregar todos os pontos planejados.
+Nessa Sprint conseguimos finalmente testa o JS e concluímos a historia de teste do mapa, também conseguimos pela primeira entregar todos os pontos planejados.
 </p>
 <p>
 Só que a equipe se apresentou deficiente quanto a queima dos pontos, sendo todos entregues apenas ao final da sprint
