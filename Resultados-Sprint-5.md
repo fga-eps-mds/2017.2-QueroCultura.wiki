@@ -18,5 +18,4 @@
 
 # Acompanhamento diario
 
-[[
-[[images/commits/contribuicao5.png]]]]
+[[images/commits/contribuicao5.png]]
