@@ -33,3 +33,7 @@
 # Commits diários
 
 [[images/commits/sprint 3.png]]
+
+# Acompanhamento individual 
+
+[[images/commits/contribuicao3.png]]
