@@ -24,6 +24,10 @@
 * Disseminar mais o conhecimento através de apresentações de código e programação conjunta da equipe
 * Buscar dailies automatizadas mais integradas que promovam soluções de grupo para os problemas dos pareamentos
 
+# Histórias não entregues
+
+Todas as Histórias forem entregues 
+
 # Burndown
 
 [[images/sprint-images/sprint2/burndown_sprint02.png]]
