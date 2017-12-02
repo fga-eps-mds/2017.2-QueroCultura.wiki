@@ -2,6 +2,8 @@
 
 **Duração:** 21 de Novembro à 28 de Novembro.
 
+**Scrum Master**: Josué 
+
 
 ## 1.1. Backlog da Sprint
 Para essa sprint foram planejadas as seguintes histórias técnicas:
