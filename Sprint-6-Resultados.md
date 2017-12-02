@@ -43,6 +43,7 @@ responsabilidade de GPP.
 
 # Commits diários
 
+[[images/commits/sprint 6.png]] 
 
 # Acompanhamento individual 
 
