@@ -19,7 +19,9 @@ Para essa sprint foram planejadas as seguintes histórias técnicas:
 
 ## 1.2. Quadro de pareamento
 
-
+[[images/sprint-images/sprint7/pareamento7.png]]
 
 ## 1.3. Quadro de Conhecimento 
+
+[[images/sprint-images/sprint7/conhecimento7.png]]
 
