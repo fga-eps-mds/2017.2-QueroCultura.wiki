@@ -24,6 +24,10 @@
 
 # Commits diários
 
+[[images/commits/sprint 7.png]] 
+
 # Acompanhamento Individual
+
+[[images/commits/contribuicao7.png]]
 
 # Resultados
