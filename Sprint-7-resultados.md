@@ -2,9 +2,9 @@
 # Pontos Positivos:
 * Reggis + Celery parcialmente implementado.
 * Refatoração da wiki. 
-* Pontos Negativos:
+# Pontos Negativos:
 
-# Praticamente nenhum ponto foi entregue. 
+* Praticamente nenhum ponto foi entregue. 
 * Fim de semestre moendo. 
 * Histórias com nível de complexidade alta. 
 * Metabase bastante engessado o que dificulta o desenvolvimento de histórias que fazem uso dele.
