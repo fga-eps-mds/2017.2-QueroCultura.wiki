@@ -6,7 +6,11 @@
 
 
 ## 1.1. Backlog da Sprint
-Para essa sprint foram planejadas as seguintes histórias técnicas:
+Para essa sprint foram planejadas as seguintes histórias :
+
+- [TS-21-Spike: Redis + Celery](https://github.com/fga-gpp-mds/2017.2-QueroCultura/issues/72)  
+- [US 25-Gráficos complexos Metabase](https://github.com/fga-gpp-mds/2017.2-QueroCultura/issues/90)  
+- [US 26-Nginx e link do metabase](https://github.com/fga-gpp-mds/2017.2-QueroCultura/issues/91)
 
 
 
