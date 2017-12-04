@@ -2,6 +2,7 @@
 # Pontos Positivos:
 * Reggis + Celery parcialmente implementado.
 * Refatoração da wiki. 
+
 # Pontos Negativos:
 
 * Praticamente nenhum ponto foi entregue. 
@@ -17,6 +18,10 @@
 * Com final do semestre maior dedicação para as soluções das issues.
 
 # Historias não entregues 
+
+- [TS-21-Spike: Redis + Celery](https://github.com/fga-gpp-mds/2017.2-QueroCultura/issues/72)  
+- [US 25-Gráficos complexos Metabase](https://github.com/fga-gpp-mds/2017.2-QueroCultura/issues/90)  
+- [US 26-Nginx e link do metabase](https://github.com/fga-gpp-mds/2017.2-QueroCultura/issues/91)
 
 # Burndown
 
