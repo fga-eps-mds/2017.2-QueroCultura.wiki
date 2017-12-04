@@ -1,21 +1,42 @@
-# Pontos Positivos:
+## 1.1 Planejamento
 
-# Pontos Negativos:
+No planejamento da sprint, o cliente sugeriu mudanças arquiteturais no projeto.
+A primeira delas diz respeito à ferramenta utilizada para renderizar os gráficos exibidos na `QueroCultura`.
+Acordou-se, migrar a exibição dos gráficos para a plataforma `metabase`.
 
-# Melhorias: 
+A segunda mudança refere-se à adicição de cache na aplicação, para diminuir o número de solicitações à API do ministério.
+A sugestão do cliente sobre a ferramenta que auxiliaria nesta atividade foi o `varnish-cache`.
 
-# Burndown
+Essas mudanças, usando tecnologias desconhecidas pela equipe, explica a alta pontuação das histórias
+e consequentemente a pontuação planejada para a sprint.
+
+Uma outra demanda do cliente foi sobre uma documentação arquitetura do projeto.
+
+## 1.2 Comportamento da equipe
+Devido à falta de conhecimento, houve grande dificuldade da equipe. Especialmente em relação ao cache que se mostrou bastante complexo.
+As mudanças arquiteturais exigiram outras mudanças para suporte, gerando reação em cadeia.
+Alguns membros se desmotivaram frente às novas tecnologias a contribuição diminuiu consequentemente.
+
+Mas, apesar das dificuldades, outros se empenharam e não tiveram receio de enfretar novas tecnologias,
+usando a oportunidade para aumentar seu conhecimento.
+
+## 1.3 Entrega
+Ao final da sprint apenas a história relacionada ao `metabase` foi entregue. Porém, esta era a que mais
+gerava expectativa no cliente, que se demostrou muito contente com o resultado.
+O cliente convidou diversas pessoas do ministério para ver o funcionamento do `metabase` e discutiu-se bastante sobre o assunto.
+
+## Burndown
 
 [[images/sprint-images/sprint5/burndown_sprint05.png]]
 
-# Velocity
+## Velocity
 
 [[images/sprint-images/sprint5/velocity_sprint05.png]]
 
-# Commits diários 
+## Commits diários 
 
 [[images/commits/sprint 5.png]]
 
-# Acompanhamento diario
+## Acompanhamento diario
 
 [[images/commits/contribuicao5.png]]
