@@ -25,7 +25,12 @@
 
 # Burndown
 
+[[images/sprint-images/sprint7/burndown.png]]
+
+
 # Velocity
+
+[[images/sprint-images/sprint7/velocity.png]]
 
 # Commits diários
 
