@@ -14,6 +14,15 @@ Para essa sprint foram planejadas as seguintes histórias técnicas:
 - [US 25-Gráficos complexos Metabase](https://github.com/fga-gpp-mds/2017.2-QueroCultura/issues/90)  
 - [US 26-Nginx e link do metabase](https://github.com/fga-gpp-mds/2017.2-QueroCultura/issues/91)
 
+Com a necessidade de implementar um sistema de gerenciamento da cache a equipe se encontra com 3 possibilidades
+para a implementação, atualmente na equipe não existe nenhum membro com conhecimento tecnico para realizar a implementação de nenhuma das possibilidade, mediante isso criamos spikes que serão realizadas tentativas de implementação ao longo do das sprints.
+
+os spikes são as seguintes issues:
+* https://github.com/fga-gpp-mds/2017.2-QueroCultura/issues/95
+* https://github.com/fga-gpp-mds/2017.2-QueroCultura/issues/94
+* https://github.com/fga-gpp-mds/2017.2-QueroCultura/issues/72
+
+
 
 **Total de pontos** = **41**
 
