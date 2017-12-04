@@ -41,3 +41,6 @@
 [[images/commits/contribuicao7.png]]
 
 # Resultados
+
+Historias muito complicadas, a equipe sempre vem tendo dificuldade em realizar as historias, pois são tecnologias desconhecidas a todos os membros, os membros tem buscado estudar e entrado em contado com pessoas que possam estar vindo auxiliar com conhecido preciso para realizar as entregas.
+
