@@ -65,6 +65,8 @@
 * [Resultados](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Resultado-sprint-8)
 * [Métricas](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/M%C3%A9tricas-Sprint-8)
 
+### **Sprint 9**
+* [Planejamento](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Sprint-9-Planejamento)
 
 
 ## **Release 1**
