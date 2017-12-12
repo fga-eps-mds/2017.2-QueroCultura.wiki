@@ -38,4 +38,5 @@
 
 [[images/commits/contribuicao3.png]]
 
-# Resultados 
+# Resultados
+Essa sprint foi bem produtiva, todos os pontos planejados foram entregues e a equipe se manteve produzindo constantemente, além disso um membro que a tempos estava sumido, voltou aos trabalhos. Por outro lado, o código produzido pela equipe ainda estava com uma qualidade abaixo do esperado e sempre alguém tinha que refatorar algo.
