@@ -1,6 +1,6 @@
 # Pontos Positivos:
 * Um membro voltou
-O aprendizado melhorou
+* O aprendizado melhorou
 * Pareamentos no geral eficazes
 * Histórias não planejadas foram feitas
 
@@ -37,3 +37,4 @@ O aprendizado melhorou
 [[images/commits/contribuicao6.png]]
 
 # Resultados 
+Essa sprint teve rendimento mediano, tendo ponto positivo principal a melhora no aprendizado da equipe. Alguns erros foram cometidos no planejamento da equipe, onde algumas histórias foram subestimadas, além disso a comunicação entre os pareamentos foi fraca, deixando alguns sem sabe o que outros estavam fazendo.
