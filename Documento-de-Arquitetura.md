@@ -25,6 +25,7 @@ Data|Versão|Descrição|Autor(es)
 26/09/2017 | 3.0 | Atualização da descrição de casos de uso | Matheus Rodrigues do Nascimento
 26/09/2017 | 3.1 | Melhoria do texto do tópico Visão lógica | Lucas Pereira de Andrade Macêdo
 27/09/2017 | 3.2 | Atualizações do tópico visões arquiteturais | Cleber José de Castro Júnior
+11/12/2017 | 3.3 | Adicionando o metabase na arquitetura | Cleber José de Castro Júnior
 
 ## Sumário
 1. [**Introdução**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Arquitetura#1-introdu%C3%A7%C3%A3o)
@@ -53,7 +54,8 @@ O documento é disposto de acordo com três visões de arquitetura, sendo elas: 
 ## 2. Representação arquitetural
 ------------------------------------------
 
-O padrão arquitetural da aplicação será o MVT(Model - View - Template) tendo em vista que ela será implementada através do framework Django que é escrito e faz uso da linguagem de programação Python, contando também com um "API connection" responsável pela comunicação com a API Mapas Culturais que fornecerá dados para alimentação da aplicação QueroCultura . O banco de dados usado será o MongoDB que é NoSql e orientado a documentos, tais particularidades do MongoDB nos darão a flexibilidade que necessitamos para persistir os indicadores de forma indexada não tendo necessariamente um modelo comum a todos.
+O padrão arquitetural da aplicação será o MVT(Model - View - Template) tendo em vista que ela será implementada através do framework Django que é escrito e faz uso da linguagem de programação Python, contando também com um "API connection" responsável pela comunicação com a API Mapas Culturais que fornecerá dados para alimentação da aplicação QueroCultura . O banco de dados usado será o MongoDB que é NoSql e orientado a documentos, que será utilizado para salvar os dados necessários para os indicadores, dados esses que serão utilizados pelo Metabase, após serem processados pelo mesmo serão gerados os gráficos da aplicação. 
+
 
 Descrição das camadas de dados do MVT:
 
@@ -61,12 +63,15 @@ Descrição das camadas de dados do MVT:
 - **View** - É a camada encarregada de interpretar entradas vindas de outros sistemas ou da interface do próprio sistema(Template), distribuindo comandos que geram atualização, busca de dados ou requisições em outras partes do próprio sistema ou de outro sistema que esteja sendo consumido fazendo uso das classes definidas na camada de modelo(Model), tais comandos podem ser utilizados pela camada de visualização(Template) para realizar interação do usuário com sistema atendendo suas demandas de busca, visualização de dados, e afins.
 - **Template** - Camada incumbida de ser a interface do sistema sendo responsável por toda a comunicação entre usuário e aplicação, contém por trás de suas telas um uso intenso das camadas View e Model(De forma indireta) que podemos considerar como o "coração" e o "corpo" do sistema respectivamente. É composta de HTML, CSS e javascript, havendo possibilidade do uso de outras tecnologias menos conhecidas. Na maioria dos casos todas as tecnologias usadas nesta camada do sistema são voltadas a iteração com o usuário procurando gerar uma interface agradável, bonita e fácil de usar, um fluxo de dados leve visando um tempo de resposta curto, entre outros requisitos que uma camada de apresentação deve ter para ser considerada excelente.
 
-
 Descrição da camada "API connection":
 
-- **"API connection"** - Cuidará da comunicação com a API Mapas Culturais, gerando encapsulamento das transações e disponibilizando as outras partes do sistema os dados provenientes da API Mapas Culturais que necessitam para realizar suas funções dentro do contexto de processamento de dados, geração de indicadores e afins. Tem iteração direta com a camada View e indireta com as demais através da camada View.        
+- **"API connection"** - Cuidará da comunicação com a API Mapas Culturais, gerando encapsulamento das transações e disponibilizando as outras partes do sistema os dados provenientes da API Mapas Culturais que necessitam para realizar suas funções dentro do contexto de processamento de dados, geração de indicadores e afins. Tem iteração direta com a camada View e indireta com as demais através da camada View.
 
-[[images/diagrama_de_camadas_final.png]]
+Descrição da camada "Metabase":
+
+- **Metabase** - Camada responsável por processar as informações salvas no mongoDB, e gerar os gráficos utilizados no projeto. O metabase utiliza do banco postgres para salvar as informações respectivas à ele.
+
+[[images/arquitetura.png]]
 
 **Figura 1** - Diagrama de Camadas.
 
