@@ -27,15 +27,14 @@ Data|Versão|Descrição |Autor(es)
 1. [**UC01: Visualizar o mapa de atualizações culturais em tempo real**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#uc01-visualizar-o-mapa-de-atualiza%C3%A7%C3%B5es-culturais-em-tempo-real)
 2. [**UC02: Requisitar dados brutos para o sistema**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#uc02-requisitar-dados-brutos-para-o-sistema)
 3. [**UC03: Atualizar dados refinados**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#uc03-atualizar-dados-refinados)
-4. [**UC04: Compartilhar indicadores em redes sociais**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#uc04-compartilhar-indicadores-em-redes-sociais)
-5. [**UC05: Visualizar indicadores de Projetos culturais**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#uc05-visualizar-indicadores-de-projetos-culturais)
-6. [**UC06: Visualizar indicadores de Pontos de Cultura**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#uc06-visualizar-indicadores-de-pontos-de-cultura)
-7. [**UC07: Visualizar indicadores de Eventos**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#uc07-visualizar-indicadores-de-eventos)
-8. [**UC08: Visualizar indicadores de Museus**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#uc08-visualizar-indicadores-de-museus)
-9. [**UC09: Visualizar indicadores de Bibliotecas**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#uc09-visualizar-indicadores-de-bibliotecas)
-10. [**UC10: Visualizar indicadores de Agentes Culturais**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#uc10-visualizar-indicadores-de-agentes-culturais)
-11. [**UC11: Visualizar indicadores mistos**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#uc11-visualizar-indicadores-mistos)
-12. [**Referências Bibliográficas**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#12-refer%C3%AAncias-bibliogr%C3%A1ficas)
+4. [**UC04: Visualizar indicadores de Projetos culturais**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#uc04-visualizar-indicadores-de-projetos-culturais)
+5. [**UC05: Visualizar indicadores de Pontos de Cultura**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#uc05-visualizar-indicadores-de-pontos-de-cultura)
+6. [**UC06: Visualizar indicadores de Eventos**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#uc06-visualizar-indicadores-de-eventos)
+7. [**UC07: Visualizar indicadores de Museus**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#uc07-visualizar-indicadores-de-museus)
+8. [**UC08: Visualizar indicadores de Bibliotecas**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#uc08-visualizar-indicadores-de-bibliotecas)
+9. [**UC09: Visualizar indicadores de Agentes Culturais**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#uc09-visualizar-indicadores-de-agentes-culturais)
+10. [**UC10: Visualizar indicadores mistos**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#uc10-visualizar-indicadores-mistos)
+11. [**Referências Bibliográficas**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#11-refer%C3%AAncias-bibliogr%C3%A1ficas)
 
 
 ## UC01: Visualizar o mapa de atualizações culturais em tempo real
@@ -100,29 +99,7 @@ Data|Versão|Descrição |Autor(es)
 
 **Pós Condição:** Dados refinados atualizados.
 
-## UC04: Compartilhar indicadores em redes sociais
------------------------------------------
-**Descrição:** Este caso de uso permite ao usuário compartilhar os indicadores culturais fornecidos pela aplicação em suas redes sociais.
-
-**Ator Principal:** Cidadão.
-
-**Pré Condições:** A tela de visualização do indicador deve ter sido carregada.
-
-**Fluxo Principal:** Este caso de uso é iniciado quando o cidadão clica no botão "Compartilhar" na tela de visualização do indicador que ele deseja compartilhar.
-
-> - **1.** O sistema abre um modal de compartilhamento em redes sociais. [FA]
-> - **2.** O cidadão clica sobre o ícone da rede social que deseja usar para compartilhar o indicador cultural. [FA]
-> - **3.** O sistema abre uma nova guia ou aba redirecionando o cidadão para página da rede social já preparada para compartilhar o indicador cultural.[FE]
-> - **4.** O modal é fechado e o caso de uso é encerrado.
-  
-**Fluxo alternativo:**
- 
-> - **1.** O cidadão clica no botão "X" ou "Fechar" do modal ou clica fora da área de tela que o modal ocupa.
-> - **2.** O sistema vai para o passo 4 do fluxo principal.
-
-**Fluxo de exceção:** Não há fluxo de exceção.
-
-## UC05: Visualizar indicadores de Projetos culturais
+## UC04: Visualizar indicadores de Projetos culturais
 -----------------------------------------
 
 **Descrição:** Este caso de uso permite ao cidadão visualizar os indicadores de projetos culturais.
@@ -142,7 +119,7 @@ Data|Versão|Descrição |Autor(es)
 
 **Fluxo de exceção:** Não há fluxo de exceção.
 
-## UC06: Visualizar indicadores de Pontos de Cultura
+## UC05: Visualizar indicadores de Pontos de Cultura
 -----------------------------------------
 
 **Descrição:** Este caso de uso permite ao cidadão visualizar os indicadores de pontos de cultura.
@@ -162,7 +139,7 @@ Data|Versão|Descrição |Autor(es)
 
 **Fluxo de exceção:** Não há fluxo de exceção.
 
-## UC07: Visualizar indicadores de Eventos
+## UC06: Visualizar indicadores de Eventos
 -----------------------------------------
 
 **Descrição:** Este caso de uso permite ao cidadão visualizar os indicadores relacionados aos eventos culturais.
@@ -182,7 +159,7 @@ Data|Versão|Descrição |Autor(es)
 
 **Fluxo de exceção:** Não há fluxo de exceção.
 
-## UC08: Visualizar indicadores de Museus
+## UC07: Visualizar indicadores de Museus
 -----------------------------------------
 
 **Descrição:** Este caso de uso permite ao cidadão visualizar os indicadores relacionados aos museus.
@@ -202,7 +179,7 @@ Data|Versão|Descrição |Autor(es)
 
 **Fluxo de exceção:** Não há fluxo de exceção.
 
-## UC09: Visualizar indicadores de Bibliotecas
+## UC08: Visualizar indicadores de Bibliotecas
 -----------------------------------------
 
 **Descrição:** Este caso de uso permite ao cidadão visualizar os indicadores relacionados ás bibliotecas.
@@ -222,7 +199,7 @@ Data|Versão|Descrição |Autor(es)
 
 **Fluxo de exceção:** Não há fluxo de exceção.
 
-## UC10: Visualizar indicadores de Agentes Culturais
+## UC09: Visualizar indicadores de Agentes Culturais
 -----------------------------------------
 
 **Descrição:** Este caso de uso permite ao cidadão visualizar os indicadores relacionados aos agentes.
@@ -242,7 +219,7 @@ Data|Versão|Descrição |Autor(es)
 
 **Fluxo de exceção:** Não há fluxo de exceção.
 
-## UC11: Visualizar indicadores mistos
+## UC10: Visualizar indicadores mistos
 --------------------------------------
 **Descrição:** Este caso permite que o usuário visualize indicadores relacionados ás combinações de categorias.
 
@@ -258,7 +235,7 @@ Data|Versão|Descrição |Autor(es)
 
 **Fluxo de exceção:** Não há fluxo de exceção.
 
-## 12. Referências Bibliográficas:
+## 11. Referências Bibliográficas:
 -------------------------
 > Artefato - Documento de Casos de Uso.
 Disponível em: < https://github.com/fga-gpp-mds/2016.2-WikiLegis/wiki/Especifica%C3%A7%C3%A3o-de-caso-de-uso >
