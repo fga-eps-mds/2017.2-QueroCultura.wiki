@@ -59,5 +59,5 @@ Utilizamos _labels_ para a melhorar o entendimento das _issues_ e do que se trat
 - __Refactor__: Refatoração do código de alguma funcionalidade existente, melhorando performance ou qualidade do código com base nas métricas planejadas.
 - __Study__: A issue trata de um conhecimento não utilizado ainda na plataforma: uma nova ferramenta, biblioteca , framework ou algo relacionado. Exigindo então, estudos aprofundados para descoberta e adaptações a nossa plataforma.
 - __Test__: A issue marcada envolve os testes de código da aplicação.
-- __Technical Story_: A issue marcada é classificada como História Técnica do projeto.
+- __Technical Story__: A issue marcada é classificada como História Técnica do projeto.
 - __User Story__: A issue marcada é classificada como História de Usuário do projeto.
