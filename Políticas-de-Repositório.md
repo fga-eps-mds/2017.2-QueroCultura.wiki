@@ -48,7 +48,7 @@ Comandos do Docker Compose:
 
 ## Labels
 
-Algumas labels ajudam a melhorar o entendimento das issues e do que se trata cada uma. Esta classificação permite um planejamento de temas e gerência do conhecimento da equipe.
+Utilizamos _labels_ para a melhorar o entendimento das _issues_ e do que se trata cada uma. Esta classificação permite um planejamento de temas e gerência do conhecimento da equipe.
 
 - __Beautify__: Algo que sugere embelezamento da página e melhoria de design ou layout.
 - __Bug__: Algum erro, problema ou comportamento inesperado em uma funcionalidade já existente na aplicação.
