@@ -46,3 +46,18 @@ Comandos do Docker Compose:
 - `docker-compose logs` : Exibe saída de log dos serviços, a flag `-f` segue a saída de log. 
 - `docker-compose exec web bash` : Executa o comado `bash` no serviço `web`.
 
+## Labels
+
+Algumas labels ajudam a melhorar o entendimento das issues e do que se trata cada uma. Esta classificação permite um planejamento de temas e gerência do conhecimento da equipe.
+
+- __Beautify__: Algo que sugere embelezamento da página e melhoria de design ou layout.
+- __Bug__: Algum erro, problema ou comportamento inesperado em uma funcionalidade já existente na aplicação.
+- __Enhancement__: Sugestão ou melhoria de uma funcionalidade existente da aplicação
+- __Javascript__: A issue marcada requer conhecimentos de JavaScript.
+- __Python__: A issue marcada requer conhecimentos de Python.
+- __Question__: Uma pergunta relacionada a aplicação, funcionalidade ou do projeto.
+- __Refactor__: Refatoração do código de alguma funcionalidade existente, melhorando performance ou qualidade do código com base nas métricas planejadas.
+- __Study__: A issue trata de um conhecimento não utilizado ainda na plataforma: uma nova ferramenta, biblioteca , framework ou algo relacionado. Exigindo então, estudos aprofundados para descoberta e adaptações a nossa plataforma.
+- __Test__: A issue marcada envolve os testes de código da aplicação.
+- __Technical Story_: A issue marcada é classificada como História Técnica do projeto.
+- __User Story__: A issue marcada é classificada como História de Usuário do projeto.
