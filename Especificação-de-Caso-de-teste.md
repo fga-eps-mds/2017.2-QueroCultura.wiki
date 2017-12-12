@@ -20,14 +20,14 @@ Data|Versão|Descrição|Autor(es)
 2. [**UC02: Requisitar dados brutos para o sistema**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-teste#uc02-requisitar-dados-brutos-para-o-sistema)
 3. [**UC03: Atualizar dados refinados**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-teste#uc03-atualizar-dados-refinados)
 4. [**UC04: Compartilhar indicadores em redes sociais**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-teste#uc04-compartilhar-indicadores-em-redes-sociais)
-5. [**UC05: Visualizar indicadores de Projetos culturais**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-teste#uc05-visualizar-indicadores-de-projetos-culturais)
-6. [**UC06: Visualizar indicadores de Pontos de Cultura**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-teste#uc06-visualizar-indicadores-de-pontos-de-cultura)
-7. [**UC07: Visualizar indicadores de Eventos**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-teste#uc07-visualizar-indicadores-de-eventos)
-8. [**UC08: Visualizar indicadores de Museus**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-teste#uc08-visualizar-indicadores-de-museus)
-9. [**UC09: Visualizar indicadores de Bibliotecas**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-teste#uc09-visualizar-indicadores-de-bibliotecas)
-10. [**UC10: Visualizar indicadores de Agentes Culturais**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-teste#uc10-visualizar-indicadores-de-agentes-culturais)
-11. [**UC11: Visualizar indicadores mistos**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-teste#uc11-visualizar-indicadores-mistos)
-12. [**Referências Bibliográficas**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-teste#12-refer%C3%AAncias-bibliogr%C3%A1ficas)
+4. [**UC04: Visualizar indicadores de Projetos culturais**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-teste#uc04-visualizar-indicadores-de-projetos-culturais)
+5. [**UC05: Visualizar indicadores de Pontos de Cultura**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-teste#uc05-visualizar-indicadores-de-pontos-de-cultura)
+6. [**UC06: Visualizar indicadores de Eventos**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-teste#uc06-visualizar-indicadores-de-eventos)
+7. [**UC07: Visualizar indicadores de Museus**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-teste#uc07-visualizar-indicadores-de-museus)
+8. [**UC08: Visualizar indicadores de Bibliotecas**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-teste#uc08-visualizar-indicadores-de-bibliotecas)
+9. [**UC09: Visualizar indicadores de Agentes Culturais**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-teste#uc09-visualizar-indicadores-de-agentes-culturais)
+10. [**UC10: Visualizar indicadores mistos**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-teste#uc10-visualizar-indicadores-mistos)
+11. [**Referências Bibliográficas**](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-teste#11-refer%C3%AAncias-bibliogr%C3%A1ficas)
 
 ## UC01 Visualizar o mapa de atualizações culturais em tempo real
 
@@ -63,20 +63,9 @@ Data|Versão|Descrição|Autor(es)
 
 **Dados requeridos:** Dados brutos requisitados da API do mapas culturais atualizados.
 
-## UC04 Compartilhar indicadores em redes sociais
+## UC04 Visualizar indicadores de Projetos culturais
 
-### CT004_01: Verificar se indicadores foram compartilhado nas redes sociais.
-**Descrição:** Esse caso de teste irá verificar se o indicador foi compartilhado nas redes sociais.
-
-**Pré condições:** Selecionar opção de compartilhar o indicador desejado. 
-
-**Pós condições:**  O sistema irá compartilhar o indicador na rede social.
-
-**Dados requeridos:** Login nas redes sociais.
-
-## UC05 Visualizar indicadores de Projetos culturais
-
-### CT005_01: Clicar para visualizar o indicador de projetos.
+### CT004_01: Clicar para visualizar o indicador de projetos.
 
 **Descrição:**  Este caso de teste verificará se o usuário foi redirecionado de forma correta para a pagina onde serão apresentadas as informações a cerca de projetos.
 
@@ -86,7 +75,7 @@ Data|Versão|Descrição|Autor(es)
 
 **Dados requeridos:** não existem dados requeridos.
 
-### CT005_02: Verificar se os dados foram apresentados é diferente de nulos.
+### CT004_02: Verificar se os dados foram apresentados é diferente de nulos.
 
 **Descrição:** Este caso de teste irá verificar se todos os dados de projetos são diferentes de null.
 
@@ -97,9 +86,9 @@ Data|Versão|Descrição|Autor(es)
 **Dados requeridos:** Não existem dados requeridos.
 
 
-## UC06 Visualizar indicadores de Pontos de Cultura
+## UC05 Visualizar indicadores de Pontos de Cultura
 
-### CT006_01: Clicar para visualizar o indicador de pontos de cultura.
+### CT005_01: Clicar para visualizar o indicador de pontos de cultura.
 
 **Descrição:**  Este caso de teste verificará se o usuário foi redirecionado de forma correta para a pagina onde serão apresentadas as informações a cerca de espaços.
 
@@ -109,7 +98,7 @@ Data|Versão|Descrição|Autor(es)
 
 **Dados requeridos:** não existem dados requeridos.
 
-### CT006_02: Verificar se os dados foram apresentados é diferente de nulos.
+### CT005_02: Verificar se os dados foram apresentados é diferente de nulos.
 
 **Descrição:** Este caso de teste irá verificar se todos os dados de espaços são diferentes de null.
 
@@ -120,9 +109,9 @@ Data|Versão|Descrição|Autor(es)
 **Dados requeridos:** Não existem dados requeridos.
 
 
-## UC07 Visualizar indicadores de Eventos
+## UC06 Visualizar indicadores de Eventos
 
-### CT007_01: Clicar para visualizar o indicador de eventos.
+### CT006_01: Clicar para visualizar o indicador de eventos.
 
 **Descrição:**  Este caso de teste verificará se o usuário foi redirecionado de forma correta para a pagina onde serão apresentadas as informações a cerca de eventos.
 
@@ -132,7 +121,7 @@ Data|Versão|Descrição|Autor(es)
 
 **Dados requeridos:** não existem dados requeridos.
 
-### CT007_02: Verificar se os dados foram apresentados é diferente de nulos.
+### CT006_02: Verificar se os dados foram apresentados é diferente de nulos.
 
 **Descrição:** Este caso de teste irá verificar se todos os dados de eventos são diferentes de null.
 
@@ -142,9 +131,9 @@ Data|Versão|Descrição|Autor(es)
 
 **Dados requeridos:** Não existem dados requeridos.
 
-## UC08 Visualizar indicadores de Museus
+## UC07 Visualizar indicadores de Museus
 
-### CT008_01: Clicar para visualizar o indicador de museus.
+### CT007_01: Clicar para visualizar o indicador de museus.
 
 **Descrição:**  Este caso de teste verificará se o usuário foi redirecionado de forma correta para a pagina onde serão apresentadas as informações a cerca de museus.
 
@@ -154,7 +143,7 @@ Data|Versão|Descrição|Autor(es)
 
 **Dados requeridos:** não existem dados requeridos.
 
-### CT008_02: Verificar se os dados foram apresentados é diferente de nulos.
+### CT007_02: Verificar se os dados foram apresentados é diferente de nulos.
 
 **Descrição:** Este caso de teste irá verificar se todos os dados de museus são diferentes de null.
 
@@ -164,9 +153,9 @@ Data|Versão|Descrição|Autor(es)
 
 **Dados requeridos:** Não existem dados requeridos.
 
-## UC09 Visualizar indicadores de Bibliotecas
+## UC08 Visualizar indicadores de Bibliotecas
 
-### CT009_01: Clicar para visualizar o indicador de bibliotecas.
+### CT008_01: Clicar para visualizar o indicador de bibliotecas.
 
 **Descrição:**  Este caso de teste verificará se o usuário foi redirecionado de forma correta para a pagina onde serão apresentadas as informações a cerca de bibliotecas.
 
@@ -176,7 +165,7 @@ Data|Versão|Descrição|Autor(es)
 
 **Dados requeridos:** não existem dados requeridos.
 
-### CT009_02: Verificar se os dados foram apresentados é diferente de nulos.
+### CT008_02: Verificar se os dados foram apresentados é diferente de nulos.
 
 **Descrição:** Este caso de teste irá verificar se todos os dados de bibliotecas são diferentes de null.
 
@@ -186,9 +175,9 @@ Data|Versão|Descrição|Autor(es)
 
 **Dados requeridos:** Não existem dados requeridos.
 
-## UC10 Visualizar indicadores de Agentes Culturais
+## UC09 Visualizar indicadores de Agentes Culturais
 
-### CT010_01: Clicar para visualizar o indicador de agentes culturais.
+### CT009_01: Clicar para visualizar o indicador de agentes culturais.
 
 **Descrição:**  Este caso de teste verificará se o usuário foi redirecionado de forma correta para a pagina onde serão apresentadas as informações a cerca de agentes culturais.
 
@@ -198,7 +187,7 @@ Data|Versão|Descrição|Autor(es)
 
 **Dados requeridos:** não existem dados requeridos.
 
-### CT010_02: Verificar se os dados foram apresentados é diferente de nulos.
+### CT009_02: Verificar se os dados foram apresentados é diferente de nulos.
 
 **Descrição:** Este caso de teste irá verificar se todos os dados de agentes são diferentes de null.
 
@@ -208,9 +197,9 @@ Data|Versão|Descrição|Autor(es)
 
 **Dados requeridos:** Não existem dados requeridos.
 
-## UC11 Visualizar indicadores mistos
+## UC10 Visualizar indicadores mistos
 
-### CT011_01: Clicar para visualizar os indicadores mistos.
+### CT010_01: Clicar para visualizar os indicadores mistos.
 
 **Descrição:** Este caso de teste verificará se o usuário foi redirecionado de forma correta para a página onde serão apresentadas as informações relacionadas ás combinações de categorias.
 
@@ -220,7 +209,7 @@ Data|Versão|Descrição|Autor(es)
 
 **Dados requeridos:** Não existem dados requeridos.
 
-### CT011_02: Verificar se os dados foram apresentados é diferente de nulos.
+### CT010_02: Verificar se os dados foram apresentados é diferente de nulos.
 
 **Descrição:** Este caso de teste irá verificar se todos os dados são diferentes de null.
 
@@ -230,7 +219,7 @@ Data|Versão|Descrição|Autor(es)
 
 **Dados requeridos:** Não existem dados requeridos.
 
-## 12. Referências Bibliográficas:
+## 11. Referências Bibliográficas:
 -------------------------
 > Artefato - Documento de Casos de Uso.
 Disponível em: < https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Especifica%C3%A7%C3%A3o-de-Casos-de-Uso >
