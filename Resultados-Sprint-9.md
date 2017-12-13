@@ -5,6 +5,8 @@
 
 # Historias não entregues
 
+Todas as historias foram entregues.
+
 # Burndown
 
 [[images/sprint-images/sprint9/burndown.png]]
