@@ -67,7 +67,8 @@
 
 ### **Sprint 9**
 * [Planejamento](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Sprint-9-Planejamento)
-
+* [Resultados](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Resultados-Sprint-9)
+* [Métricas]
 
 ## **Release 1**
 ### **Gerência de Projeto**
