@@ -4,6 +4,11 @@
 
 # Melhorias
 
+# Histórias não Entregues
+- [US17 - Microserviço para queries](https://github.com/fga-gpp-mds/2017.2-QueroCultura/issues/81)
+- [US19 - Refatorar acesso a Bibliotecas e Museus](https://github.com/fga-gpp-mds/2017.2-QueroCultura/issues/82)
+- [US20 - Criar Documentação para o BD e sua Arquitetura](https://github.com/fga-gpp-mds/2017.2-QueroCultura/issues/83)
+
 ## Burndown
 
 [[images/sprint-images/sprint5/burndown_sprint05.png]]
