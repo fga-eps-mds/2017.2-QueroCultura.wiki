@@ -1,5 +1,6 @@
 # 1. Planejamento da Sprint
-Essa sprint tem como objetivo resolver as historias que ficaram de divida na sprint 0 e desenvolver as primeiras historias priorizadas pelo cliente.
+Essa sprint tem como objetivo resolver as historias que ficaram de divida na sprint 0 e desenvolver as primeiras historias priorizadas pelo cliente.  
+O avanço da equipe com os testes e refatoração do código foi baixo na sprint 0, foi priorizado então o débito e pelo cliente as histórias mais visuais do mapa de atividades, para que ganhassemos mais familiaridade com os dados e a API antes de trabalharmos com os indicadores. 
 
 **Scrum Master**: Josué 
 
