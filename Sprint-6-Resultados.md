@@ -17,6 +17,7 @@
 * GPP trabalhando mais com desenvolvedor que MDS
 * Má utilização dos comentários da issue e mudança de estados das atividade no zenhub
 * Histórias com alta complexidade de implementação técnica
+* Landscape parou de funcionar
 
 # Melhorias:
 * Tentar reintegrar todos os membros no desenvolvimento do projeto.
@@ -25,6 +26,7 @@ responsabilidade de GPP.
 * Passar a utilizar as ferramentas de monitoramento de atividades.
 * Melhor integração dos membros tanto de MDS quanto GPP em relação ao andamento do projeto e voltar a dar atenção aos rituais existentes no scrum.
 * Desafio de concluir a cache, devido a complexidade de implementação e falta de conhecimento da equipe.
+* Definir novas métricas ou ferramentas para substituir as métricas do Landscape
 
 # Historias não entregues
 
