@@ -17,6 +17,8 @@
 
 # Historias não entregues
 
+- [US 25-Gráficos complexos Metabase](https://github.com/fga-gpp-mds/2017.2-QueroCultura/issues/90)  
+
 # Burndown
 
 [[images/sprint-images/sprint8/burndown.png]]
