@@ -1,7 +1,7 @@
-#Arquitetura do Projeto
-##Introdução
+# Arquitetura do Projeto
+## Introdução
 blablabla
-##Diagrama
+## Diagrama
 ### Nginx
 ### Metabase & Postgres
 ### Celery & Redis
