@@ -21,6 +21,9 @@
 * Executar uma verificação dos códigos produzidos ao Domingo pelo P.O para verificar a aplicação de técnicas de programação e a padronização com o código já existente.
 * Não começar as histórias ao final de semana.
 
+# Histórias não Entregues
+Todas as histórias planejadas foram entregues nessa sprint
+
 # Burndown
 
 [[images/sprint-images/sprint3/burndown_sprint03.png]]
