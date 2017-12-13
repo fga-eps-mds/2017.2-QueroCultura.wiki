@@ -10,7 +10,8 @@
 * [Contatos](https://github.com/fga-gpp-mds/2017.2-Indicador-cultural/wiki/Contatos)
 * [Atas de Reunião](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Atas-de-Reuni%C3%A3o)
 * [Apresentação R1](https://docs.google.com/presentation/d/1_OugGIppKJ6RQ_87CSWejuX1m98a76YS5RD1RSDO8TQ/edit#slide=id.p)
-* [Acesse a plataforma](http://104.131.0.49)
+* [Acesse a plataforma](http://querocultura.lab.cultura.gov.br/)
+* [Link Alternativo](http://104.131.0.49/)
 * [Post mortem](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Post-mortem)
 
 ## **Release 2**
