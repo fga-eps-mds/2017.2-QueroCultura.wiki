@@ -1,19 +1,17 @@
 # Arquitetura do Banco de Dados
-O banco da aplicação quero cultura é usada exclusivamente para guardar os dados dos indicadores.
-A opção de usar um banco não relacional se deve pois, os dados coletados de cada indicador não tem relação entre si, por isso optamos por usar o  [mongoDB](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Arquitetura-do-Banco-de-Dados#mongo-db), com [mongoengine](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Documento-de-Arquitetura-do-Banco-de-Dados#mongoengine).
+Para o funcionamento correto da aplicação o dados requisitados da API dos Mapas Culturais passam para o Django que salva essas dados no MongoDB, eles são passadas para o metabase para que possa ser criados os gráficos e dados da plataforma, essas informações são salvas no Postgres.
+
+[[images/arquitetura.png]]
+**Figura 1 - Diagrama de camadas**
+
+Com a figura 1 é possível ver o fluxo de trabalho. 
 
 ### Models
 As models são os locais onde é feito a modelagem e a persistência dos dados. Como o mongoDB não possui esquemas então é possível fazer a remodelagem dos dados quando necessário, por isso usamos a mongoenine  que faz  com que classes das models se tornem uma coleção. 
 
 ### Views
-Na camada view de cada app do django é feita a coleta dos dados para os indicadores, de acordo com o diagrama de camadas a seguir pode-se  ver como é feito.
-
-[[images/diagrama_de_camadas_final.png]]
-
-**Figura 1** - Diagrama de Camadas.
-
-Após os dados serem requisitados da API dos mapas culturais e suas instancias, os dados brutos vão para a view e depois de serem refinados o valor final é passado para a model onde foi feita a modelagem dos indicadores e então é salvo no banco de dados.
-
+A camada views é responsável por popular o banco, para que as informações da página estejam sempre atualizadas é necessário que o celery faça periodicamente a chamada da função que popula o banco com os novos registros e atualizações da plataforma, assim o site se mantém atualizado.
+ 
 ## Django ORM
 ORM (object relational mapping) é uma técnica utilizada para automatizar a transferência de dados, transformando classes em tabelas e os objetos em uma tupla do banco de dados.
 As vantagens do ORM está no poder de abstração, pois permite o programador desenvolver em python e não se preocupar com as instruções SQL. 
