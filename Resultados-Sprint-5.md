@@ -1,8 +1,16 @@
 # Pontos Positivos:
-
+- Cliente feliz com a integração do metabase
+Desafios aceitos e concluídos
 # Pontos Negativos:
-
+- Histórias com alta complexidade de implementação técnica
+- Baixa produtividade
+- Membros dispersos
+- Poucas histórias entregues
+- Varnish com configuração complexa
+- Mudanças arquiteturais não previstas
 # Melhorias
+- Maior integração da equipe
+- Maior compromisso com os rituais
 
 # Histórias não Entregues
 - [US17 - Microserviço para queries](https://github.com/fga-gpp-mds/2017.2-QueroCultura/issues/81)
