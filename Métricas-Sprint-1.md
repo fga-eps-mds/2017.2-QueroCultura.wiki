@@ -1,1 +1,7 @@
 [[images/sprint-images/sprint1/metrics_sprint1.png]]
+
+* A cobertura de código subiu principalmente devido realizar a refatoração das models e realizar parte dos testes, a história ainda não foi entregue porem com as ações adotadas sobre ela a cobertura de teste aumentou bastante, a equipe ainda não conseguiu testar o javascript, assim não conseguindo alcançar uma maior cobertura de teste. 
+
+* O codehealth caiu durante a refatoração das models, mas a queda não é devido a refatoração mas devido aplicação de folha de estilo em que alguns membros da equipe de desenvolvimento não terem instalado os plugin pylint que alerta sobre a folha de estilo aplicada no projeto, isso trouxe um impacto significativo para o valor dessas métrica no projeto até então, foi solicitado que todos os membros utiliza-sem o plugin para não termos mais problemas quanto a folha de estilo e percebermos outros possíveis problemas no código do projeto 
+
+* O GPA do projeto subiu em 0,01%, esperávamos uma aumento maior pois como existem diversas models no projeto essa refatoração era esperado um aumento maior desse valor, pois diversas models que tinham atributos duplicados, foram retirados e aplicamos herança nas models com expectativa de que a métrica melhora-se mais. 
