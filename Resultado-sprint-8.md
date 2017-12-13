@@ -36,3 +36,7 @@
 [[images/commits/contribuicao8.png]]
 
 # Resultados
+
+A equipe conseguiu concluir as historias mais complicadas do projeto, as historias que para o cliente trazem maior valor para o cliente, a implementação do regis para fazer gerenciamento da cache e para a sobrecarga de requisições no servidor do Minc e implementação do nginx redirecionar as requisições.
+
+Com isso conseguimos realizar as historias mais importantes do projeto, para o projeto e com isso conseguimos em fim encaminhar a entrega fina do projeto.
