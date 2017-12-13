@@ -20,3 +20,4 @@ Para essa sprint foram planejadas as seguintes histórias :
 
 ## 1.3. Quadro de Conhecimento 
 
+[[images/sprint-images/sprint8/conhecimento_sprint08.png]]
