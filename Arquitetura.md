@@ -8,6 +8,9 @@ O documento visa apresentar as principais características arquiteturais da apli
 ### Nginx
 O Nginx é um servidor web rápido, leve, e com inúmeras possibilidades de configuração, ele é utilizado no projeto para redirecionamento das portas utilizadas pelo metabase e pelo django fazendo com que ambos utilizem a mesma porta.
 
+### API connection
+Cuidará da comunicação com a API Mapas Culturais, gerando encapsulamento das transações e disponibilizando as outras partes do sistema os dados provenientes da API Mapas Culturais que necessitam para realizar suas funções dentro do contexto de processamento de dados, geração de indicadores e afins.
+
 ### Metabase & Postgres
 O Metabase é a parte responsável por processar as informações que são salvas no MongoDB e gerar gráficos com esses dados. Para a utilização do metabase é utilizado o banco postgres para salvar as informações respectivas à ele. Após serem criados os gráficos é gerado um embedding, que é uma forma de utilizar o gráfico em outras aplicações, para a utilização no django na camada template. 
 
