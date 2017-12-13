@@ -85,7 +85,7 @@ Descrição da camada "Metabase":
 
 Ator | Descrição
 ----------|-----------------
-**Cidadão** |O cidadão pode visualizar o mapa em tempo real, visualizar indicadores de projetos, espaços, eventos, museus, bibliotecas, agentes. Visualizar indicadores nacionais,estaduais, municipais e mistos.
+**Cidadão** |O cidadão pode visualizar o mapa em tempo real, visualizar indicadores de projetos, espaços, eventos, museus, bibliotecas e agentes.
 **Sistema** |O sistema será responsável por atualizar os dados obtidos na API Mapas Culturais e refiná-los.
 
 ### 3.2. Diagrama de casos de uso:
