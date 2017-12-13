@@ -1,6 +1,6 @@
 # Arquitetura do Projeto
 ## Introdução
-O padrão arquitetural da aplicação será o MVT(Model - View - Template) tendo em vista que ela será implementada através do framework Django que é escrito e faz uso da linguagem de programação Python, contando também com um "API connection" responsável pela comunicação com a API Mapas Culturais que fornecerá dados para alimentação da aplicação QueroCultura. O banco de dados usado será o MongoDB que é NoSql e orientado a documentos, que será utilizado para salvar os dados necessários para os indicadores, dados esses que serão utilizados pelo Metabase, após serem processados pelo mesmo serão gerados os gráficos da aplicação.
+O documento visa apresentar as principais características arquiteturais da aplicação QueroCultura, com intuito de esclarecer como será modelada a arquitetura do sistema.
 
 ## Diagrama
 [[images/arquitetura.png]]
@@ -12,6 +12,7 @@ O Nginx é um servidor web rápido, leve, e com inúmeras possibilidades de conf
 O Metabase a parte responsável por processar as informações que são salvas no MongoDB e gerar gráficos com esses dados. Para a utilização do metabase é utilizado o banco postgres para salvas as informações respectivas à ele.
 
 ### Celery & Redis
-### Django & Mongo
+Celery é uma ferramenta utilizada para agendar tarefas, é responsável por chamar as funções que fazem as requisições e populam o banco. Ele utiliza o banco redis para salvar suas informações.
 
-## Funcionamento
+### Django & Mongo
+O padrão arquitetural da aplicação será o MVT(Model - View - Template) tendo em vista que ela será implementada através do framework Django que é escrito e faz uso da linguagem de programação Python, contando também com um "API connection" responsável pela comunicação com a API Mapas Culturais que fornecerá dados para alimentação da aplicação QueroCultura. O banco de dados usado será o MongoDB que é NoSql e orientado a documentos, que será utilizado para salvar os dados necessários para os indicadores.
