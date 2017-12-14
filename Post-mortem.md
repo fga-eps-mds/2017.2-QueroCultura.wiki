@@ -66,6 +66,9 @@ Outra dificuldade que o MongoDB trouxe foi a relação dele com o metabase, que 
 	O projeto começou com um rumo incerto, não tínhamos um escopo definido pelo cliente e estávamos bem perdidos quanto ao decorrer do projeto. Na fase ágil da disciplina, a situação do escopo não mudou muito, porém nosso cliente foi bem prestativo e mantemos um bom contato. A cada sprint conseguimos definir um bom escopo para a sprint e assim íamos incrementando o projeto. Apesar deste modo de operação ter funcionado, tivemos o ponto negativo de não ter uma visão a longo prazo do projeto, o que desencadeou outros pontos negativos, como não conseguir mensurar o valor entregue do projeto em cada sprint e tomar algumas decisões ruins no início do projeto.
 	Passamos por vários problemas durante a execução do projeto, lidamos com uma enxurrada de riscos, mas foi um grande aprendizado, tanto na parte técnica com deploy contínuo, micro serviços, tecnologias muito novas, quanto na parte de gerência lidando com riscos e tentando sempre manter a produtividade da equipe e a qualidade do produto.
 
+### 2.4 Fut
+       Futebol na quarta feira >>> maior que MDS
+
 ## 3. Conclusão
 	Apesar de todas as mudanças sofridas ao longo do semestre o projeto foi concluído de forma satisfatória, onde nosso maior produto é a arquitetura orientada a micro serviços auto contidos para o cliente. 
 	A solução apresenta indicadores interessantes e as atualizações recentes das bases de dados do Mapas Culturais. E ao mesmo tempo é modular suficiente para se adaptar as ferramentas em produção do cliente de forma satisfatória. 
