@@ -13,7 +13,7 @@
 * [Acesse a plataforma](http://querocultura.lab.cultura.gov.br/)
 * [Link Alternativo](http://104.131.0.49/)
 * [Post mortem](https://github.com/fga-gpp-mds/2017.2-QueroCultura/wiki/Post-mortem)
-* [Post mortem 2]()
+
 ## **Release 2**
 
 ### **Coleta de Métricas**
