@@ -1,5 +1,5 @@
 # 1. Planejamento da Sprint
-Para essa sprint espera-se concluir indicadores de duas categorias, projetos e museus, além de acionar uma opção de filtragem de exibição de dados por instância e fazer o redirecionamento dos marcadores do mapa para a instância local.
+Para essa sprint espera-se concluir indicadores de mais duas categorias: projetos e museus. Além de acionar uma opção de filtragem de exibição de dados por instância e fazer o redirecionamento dos marcadores do mapa para as instâncias locais e não apenas as instâncias centrais.
 
 **Scrum Master**: Rodrigo
 
