@@ -1,11 +1,17 @@
 # Pontos Positivos:
-
 * Projeto ACABOU
 * ACABOU O SEMESTRE
+* Histórias da sprint entregues
+* Cliente feliz
+
+# Pontos Negativos:
+* Que pena que acabou
+
+# Possíveis melhorias:
+* Implementar issues abertas
 
 # Historias não entregues
-
-Todas as historias foram entregues.
+Todas as histórias foram entregues nessa sprint
 
 # Burndown
 
