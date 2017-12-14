@@ -40,7 +40,7 @@ No planejamento da sprint, o cliente sugeriu mudanças arquiteturais no projeto.
 A primeira delas diz respeito à ferramenta utilizada para renderizar os gráficos exibidos na `QueroCultura`.
 Acordou-se, migrar a exibição dos gráficos para a plataforma `metabase`.
 
-A segunda mudança refere-se à adicição de cache na aplicação, para diminuir o número de solicitações à API do ministério.
+A segunda mudança refere-se à adição de um cache na aplicação, para diminuir o número de solicitações à API do ministério.
 A sugestão do cliente sobre a ferramenta que auxiliaria nesta atividade foi o `varnish-cache`.
 
 Essas mudanças, usando tecnologias desconhecidas pela equipe, explica a alta pontuação das histórias
