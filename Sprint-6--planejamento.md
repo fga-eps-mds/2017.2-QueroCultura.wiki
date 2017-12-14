@@ -1,4 +1,4 @@
-# 1. Planejamento da Sprint  
+># 1. Planejamento da Sprint  
 O Metabase se mostrou uma ferramenta incrível e os resultados foram extremamente satisfatórios para o cliente principalmente pela flexibilidade e possibilidade de evolução, iremos então realizar a substituição dos indicadores feitos manualmente por indicadores no Metabase.  
 Outras histórias menores foram priorizadas junto com o débito para melhorar o ambiente e o layout das páginas.
 
@@ -7,21 +7,21 @@ Outras histórias menores foram priorizadas junto com o débito para melhorar o 
 **Duração:** 14 de nevembro à 21 de nevembro.
 
 
-## 1.1. Backlog da Sprint
+>## 1.1. Backlog da Sprint
 
-- [TS-21 - Incluir cache no carregamento do Mapa de atividades](https://github.com/fga-gpp-mds/2017.2-QueroCultura/issues/72)
-- [US-22 - MetabaseForAll](https://github.com/fga-gpp-mds/2017.2-QueroCultura/issues/77)
-- [US-23 - Refatorar URLS](https://github.com/fga-gpp-mds/2017.2-QueroCultura/issues/84)
-- [US-7 Integração com Jenkins](https://github.com/fga-gpp-mds/2017.2-QueroCultura/issues/32)
-- [US-24 Thumbnails dos indicadores](https://github.com/fga-gpp-mds/2017.2-QueroCultura/issues/86)
+- `TS-21` - [Incluir cache no carregamento do Mapa de atividades](https://github.com/fga-gpp-mds/2017.2-QueroCultura/issues/72)
+- `US-22` - [MetabaseForAll](https://github.com/fga-gpp-mds/2017.2-QueroCultura/issues/77)
+- `US-23` - [Refatorar URLS](https://github.com/fga-gpp-mds/2017.2-QueroCultura/issues/84)
+- `US-07` - [Integração com Jenkins](https://github.com/fga-gpp-mds/2017.2-QueroCultura/issues/32)
+- `US-24` - [Thumbnails dos indicadores](https://github.com/fga-gpp-mds/2017.2-QueroCultura/issues/86)
 
 
 **Total de pontos** = **34**
 
-## 1.2. Quadro de pareamento
+>## 1.2. Quadro de pareamento
 
 [[images/sprint-images/sprint6/sprint6.png]]
 
-## 1.3. Quadro de Conhecimento 
+>## 1.3. Quadro de Conhecimento 
 
-[[images/sprint-images/sprint5/conhecimento_sprint05.png]]
+[[images/sprint-images/sprint5/conhecimento_sprint05.png |width = 550px]]
