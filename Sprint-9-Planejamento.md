@@ -1,5 +1,5 @@
 # 1. Planejamento da Sprint
-
+Os pontos críticos da aplicação foram solucionados enfim e buscaremos estabilizar a plataforma melhorando a usabilidade e o código que até então era altamente instável.
 **Scrum Master**: Jeferson
 
 **Duração:** 05 de dezembro à 12 de dezembro.

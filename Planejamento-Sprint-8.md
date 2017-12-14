@@ -1,4 +1,7 @@
 # 1. Planejamento da Sprint
+O cache com Redis + Celery teve um bom andamento porém ainda precisa de refinamento e provavelmente será suficiente para a aplicação, planejamos então terminar os spikes criados nesta sprint.
+Os Gráficos complexos (Gráficos utilizando várias tabelas, cumulativo separados por instância) da plataforma se mostraram um desafio utilizando Agregation do MongoDB, porém este tipo de gráfico agrega alto valor para o cliente e iremos insistir na solução do problema.
+Além disto, o proxy reverso utilizando o Nginx se mostrou mais complexo que o esperado, porém, indispensável para a plataforma, pois não é possível visualizar os gráficos embeds do metabase no deploy da aplicação.
 
 **Duração:** 28 de Novembro à 5 de Dezembro.
 
