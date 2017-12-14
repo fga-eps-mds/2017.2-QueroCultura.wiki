@@ -1,4 +1,5 @@
 # 1. Planejamento da Sprint
+A utilização do deploy realizado anteriormente apontou um problema nas URLs da aplicação nos iframes do Metabase, para solucionar isso o cliente sugeriu um proxy reverso na frente da aplicação. A solução não parece complexa e os estudos de Nginx para o cache são um incentivo para a solução do proxy.  
 
 **Duração:** 21 de Novembro à 28 de Novembro.
 
