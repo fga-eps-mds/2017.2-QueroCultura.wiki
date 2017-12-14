@@ -1,5 +1,5 @@
 # 1. Planejamento da Sprint
-A implementação do cache para as requisições gerou muitos problemas, temos três opções de solução como cache: Nginx, Varnish ou Redis + Celery.  
+A implementação do cache para as requisições gerou muitos problemas, temos três opções de solução como cache: Nginx, Varnish ou Redis + Celery. Foi priorizado uma tentativa de solução utilizando Redis + Celery pela experiência anterior da equipe com a tecnologia e a falta de conhecimentos para Varnish ou Nginx.    
 O Metabase se mostrou uma ferramenta incrível e os resultados foram extremamente satisfatórios para o cliente principalmente pela flexibilidade e possibilidade de evolução, iremos então realizar a substituição dos indicadores feitos manualmente por indicadores no Metabase.  
 Outras histórias menores foram priorizadas para melhorar o ambiente e o layout das páginas.
 
