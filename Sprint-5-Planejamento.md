@@ -1,5 +1,7 @@
 # 1. Planejamento da Sprint
-
+Para esta sprint o cliente propôs duas mudanças arquiteturais de grande impacto, sendo estes a substituição da ferramenta ChartJS pelo Metabase, e a criação de um microserviço para as queries aos servidores, de forma a reduzir ainda mais o impacto das requisições aos servidores do MinC.
+Como temos algumas sprints pela frente, iremos tentar implementar um tipo de indicador (Espaços) na ferramenta Metabase, para conhecermos a plataforma, entender o funcionamento e decidir se é possível fazer a substituição do ChartJS. Para diminuir o risco de não ser possível utilizar o metabase, melhoraremos os indicadores e a documentação enquanto um pareamento estuda o Metabase e seu contexto.
+ 
 **Scrum Master**: Jeferson
 
 **Duração:** 07 de nevembro à 14 de nevembro.
