@@ -1,1 +1,1 @@
-.
+[[images/sprint-images/sprint7/metrics_sprint7.png]]
