@@ -30,8 +30,6 @@ GPP|Pablo Diego Silva da Silva|pablodiegoss@hotmail.com|[@pablodiegoss](https://
 GPP|Rodrigo Oliveira Campos|rodrigo.redcode@gmail.com|[@rodrigocam](https://github.com/rodrigocam)
 MDS|Caio Oliveira de Moraes|caiooliv97@gmail.com|[@caiooliv](https://github.com/caiooliv)
 MDS|Cleber José de Castro Júnior|cjj.castro3@gmail.com|[@cjjcastro](https://github.com/cjjcastro)
-MDS|Iago Neres Oliveira|iagoneres100@gmail.com|[@iagoneres100](https://github.com/iagoneres100)
-MDS|Igor Guimarães Veludo|igorgvdf@gmail.com|[@IgorVeludo](https://github.com/IgorVeludo)
 MDS|Lucas Pereira de Andrade Macêdo|lpalucas.10@gmail.com|[@Lukassxp](https://github.com/Lukassxp)
 MDS|Lucas Siqueira Rodrigues|lucassiqzro@gmail.com|[@lucassiqz](https://github.com/lucassiqz)
 MDS|Matheus Rodrigues do Nascimento|matheus.1nascimento58@gmail.com|[@m7rodrigues](https://github.com/mrodrigues)
