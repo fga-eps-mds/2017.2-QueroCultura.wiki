@@ -1,5 +1,6 @@
 # 1. Planejamento da Sprint
-Para essa sprint espera-se concluir indicadores de duas categorias, bibliotecas e eventos.
+Durante a sprint anterior foi cancelada uma história e percebemos a carga da implementação dos indicadores de uma categoria (Agentes). Seguindo a experiência obtida e a satisfação do cliente com o primeiro indicador, iremos dividir os indicadores em frontend e backend, facilitando o foco em JS ou Django e seus respectivos testes.
+Para essa Sprint espera-se concluir então os indicadores de duas categorias, bibliotecas e eventos.
 
 **Scrum Master**: Rodrigo
 
