@@ -67,7 +67,7 @@ Outra dificuldade que o MongoDB trouxe foi a relação dele com o metabase, que 
 	Passamos por vários problemas durante a execução do projeto, lidamos com uma enxurrada de riscos, mas foi um grande aprendizado, tanto na parte técnica com deploy contínuo, micro serviços, tecnologias muito novas, quanto na parte de gerência lidando com riscos e tentando sempre manter a produtividade da equipe e a qualidade do produto.
 
 ### 2.4 Fut
-       Futebol na quarta feira >>> maior que MDS
+       Futebol na quarta feira >>>  MDS
 
 ## 3. Conclusão
 	Apesar de todas as mudanças sofridas ao longo do semestre o projeto foi concluído de forma satisfatória, onde nosso maior produto é a arquitetura orientada a micro serviços auto contidos para o cliente. 
