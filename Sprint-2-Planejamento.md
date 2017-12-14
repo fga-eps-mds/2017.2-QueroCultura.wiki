@@ -1,5 +1,6 @@
 # 1. Planejamento da Sprint
-Para essa sprint espera-se conseguir realizar o teste do js do mapa, e implementar o primeiro indicador priorizado pelo o cliente
+Para essa sprint espera-se conseguir realizar enfim o teste do JS do mapa, e implementar o primeiro indicador priorizado pelo o cliente.
+Foi nos apontado também que as requisições feitas pela aplicação para os servidores do MinC está tempo um impacto muito grande, devemos então refatorar a forma como requisitamos os dados, buscando diminuir o impacto nos servidores.
 
 **Scrum Master**: Josué 
 
