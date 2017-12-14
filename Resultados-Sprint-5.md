@@ -1,39 +1,41 @@
-# Pontos Positivos:
+>># Pontos Positivos:
 - Cliente feliz com a integração do metabase
 Desafios aceitos e concluídos
-# Pontos Negativos:
+
+># Pontos Negativos:
 - Histórias com alta complexidade de implementação técnica
 - Baixa produtividade
 - Membros dispersos
 - Poucas histórias entregues
 - Varnish com configuração complexa
 - Mudanças arquiteturais não previstas
-# Melhorias
+
+># Melhorias
 - Maior integração da equipe
 - Maior compromisso com os rituais
 
-# Histórias não Entregues
+># Histórias não Entregues
 - [US17 - Microserviço para queries](https://github.com/fga-gpp-mds/2017.2-QueroCultura/issues/81)
 - [US19 - Refatorar acesso a Bibliotecas e Museus](https://github.com/fga-gpp-mds/2017.2-QueroCultura/issues/82)
 - [US20 - Criar Documentação para o BD e sua Arquitetura](https://github.com/fga-gpp-mds/2017.2-QueroCultura/issues/83)
 
-## Burndown
+#># Burndown
 
-[[images/sprint-images/sprint5/burndown_sprint05.png]]
+[[images/sprint-images/sprint5/burndown_sprint05.png |width = 550px]]
 
-## Velocity
+#># Velocity
 
-[[images/sprint-images/sprint5/velocity_sprint05.png]]
+[[images/sprint-images/sprint5/velocity_sprint05.png |width = 550px]]
 
-## Commits diários 
+#># Commits diários 
 
-[[images/commits/sprint 5.png]]
+[[images/commits/sprint 5.png |width = 550px]]
 
-## Acompanhamento diario
+#># Acompanhamento diario
 
-[[images/commits/contribuicao5.png]]
+[[images/commits/contribuicao5.png |width = 650px]]
 
-# Resultados
+># Resultados
 
 
 No planejamento da sprint, o cliente sugeriu mudanças arquiteturais no projeto.

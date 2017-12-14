@@ -1,11 +1,11 @@
-# Pontos Positivos:
+># Pontos Positivos:
 
 * É possível testar os JS
 * O Django e o Frontend funcionaram juntos
 * Pareamentos mais efetivos
 * Pessoas utilizando melhor o Zenhub
 
-# Pontos Negativos:
+># Pontos Negativos:
 
 * Dificuldades na alteração do Docker atual para novas integrações por falta de suporte e conhecimento
 * Não manter um product backlog de reserva
@@ -15,7 +15,7 @@
 * Faltou coleta das métricas
 * Quadro de sentimentos não foi feito
 
-# Melhorias
+># Melhorias
 
 * Configuração do Docker para o Karma
 * Tentar documentar mais histórias a frente
@@ -24,29 +24,29 @@
 * Disseminar mais o conhecimento através de apresentações de código e programação conjunta da equipe
 * Buscar dailies automatizadas mais integradas que promovam soluções de grupo para os problemas dos pareamentos
 
-# Histórias não entregues
+># Histórias não entregues
 
 Todas as Histórias forem entregues 
 
-# Burndown
+># Burndown
 
-[[images/sprint-images/sprint2/burndown_sprint02.png]]
+[[images/sprint-images/sprint2/burndown_sprint02.png |width = 550px]]
 
-# Velocity
-[[images/sprint-images/sprint2/velocity2.png]]
+># Velocity
+[[images/sprint-images/sprint2/velocity2.png |width = 550px]]
 
-# Commits diários 
+># Commits diários 
 
 Os commits diários demonstram a proatividade de equipe no desenvolvimento do projeto ao longo da sprint
 
-[[images/commits/sprint 2.png]]
+[[images/commits/sprint 2.png |width = 550px]]
 
 
-# Acompanhamento individual 
+># Acompanhamento individual 
 
-[[images/commits/contribuicao2.png]]
+[[images/commits/contribuicao2.png |width = 650px]]
 
-# Resultados 
+># Resultados 
 
 <p>
 Nessa Sprint conseguimos finalmente testa o JS e concluímos a historia de teste do mapa, também conseguimos pela primeira entregar todos os pontos planejados.

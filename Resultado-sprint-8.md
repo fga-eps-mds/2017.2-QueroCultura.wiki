@@ -1,41 +1,41 @@
-# Pontos Positivos:
+># Pontos Positivos:
 
 * Histórias com maior valor foram entregues
 * Alto valor agregado
 * Estabilização da arquitetura
 
-# Pontos Negativos:
+># Pontos Negativos:
 
 * Poucas pessoas trabalhando na entrega das histórias
 * Menor adesão das daylies
 * Code climate alterou a avaliação de GPA para Manutenibilidade
 
-# Melhorias:
+># Melhorias:
 
 * Refatoração e melhorias de usabilidade
 * Documentação do software
 
-# Historias não entregues
+># Historias não entregues
 
 - [US 25-Gráficos complexos Metabase](https://github.com/fga-gpp-mds/2017.2-QueroCultura/issues/90)  
 
-# Burndown
+># Burndown
 
-[[images/sprint-images/sprint8/burndown.png]]
+[[images/sprint-images/sprint8/burndown.png |width = 550px]]
 
-# Velocity
+># Velocity
 
-[[images/sprint-images/sprint8/velocity.png]]
+[[images/sprint-images/sprint8/velocity.png |width = 550px]]
 
-# Commits diários
+># Commits diários
 
-[[images/commits/sprint 8.png]] 
+[[images/commits/sprint 8.png |width = 550px]] 
 
-# Acompanhamento Individual
+># Acompanhamento Individual
 
-[[images/commits/contribuicao8.png]]
+[[images/commits/contribuicao8.png |width = 650px]]
 
-# Resultados
+># Resultados
 
 A equipe conseguiu concluir as historias mais complicadas do projeto, as historias que para o cliente trazem maior valor para o cliente, a implementação do regis para fazer gerenciamento da cache e para a sobrecarga de requisições no servidor do Minc e implementação do nginx redirecionar as requisições.
 

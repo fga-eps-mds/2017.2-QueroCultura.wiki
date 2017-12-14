@@ -1,35 +1,35 @@
-# Pontos Positivos:
+># Pontos Positivos:
 * Projeto ACABOU
 * ACABOU O SEMESTRE
 * Histórias da sprint entregues
 * Cliente feliz
 
-# Pontos Negativos:
+># Pontos Negativos:
 * Que pena que acabou
 
-# Possíveis melhorias:
+># Possíveis melhorias:
 * Implementar issues abertas
 
-# Historias não entregues
+># Historias não entregues
 Todas as histórias foram entregues nessa sprint
 
-# Burndown
+># Burndown
 
-[[images/sprint-images/sprint9/burndown.png]]
+[[images/sprint-images/sprint9/burndown.png |width = 550px]]
 
-# Velocity
+># Velocity
 
-[[images/sprint-images/sprint9/velocity.png]]
+[[images/sprint-images/sprint9/velocity.png |width = 550px]]
 
-# Commits diários
+># Commits diários
 
-[[images/commits/sprint 9.png]] 
+[[images/commits/sprint 9.png |width = 550px]] 
 
-# Acompanhamento Individual
+># Acompanhamento Individual
 
-[[images/commits/contribuicao9.png]]
+[[images/commits/contribuicao9.png |width = 650px]]
 
-# Resultados
+># Resultados
 
 Nessa sprint foram planejadas majoritariarmente histórias técnicas sem grande complexida. Todas foram entregues. Agora é possível obter a cobertura de testes javascript, antes tínhamos apenas o jasmine que executava os testes e retornava o resultado. Com o novo ambiente para testes, os testes são executados pelo jasmine e a cobertura é gerada pelo karma e pode ser verificada no PhantomJs.
 
